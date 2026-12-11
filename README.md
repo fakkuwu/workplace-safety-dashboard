@@ -19,7 +19,7 @@ All results describe a simulation. The generator deliberately varies reporting v
 
 ## Explore the four pages
 
-Open the downloaded PBIX in Power BI Desktop. The imported data is embedded. Refresh requires a PostgreSQL connection. Azure Maps may require internet access and tenant permission. For an offline tour, download Dashboard.html and open it locally. Use the tabs and year selector to explore the data. The audit always covers the entire import.
+Open the downloaded PBIX in Power BI Desktop. The imported data is embedded. Refresh requires a PostgreSQL connection. The embedded US map works offline. Its eight site counts update when you select a severity. On Trends over time, choose a site to filter both charts and the monthly change table. For an offline tour, download Dashboard.html and open it locally. Use the tabs and year selector to explore the data. The audit always covers the entire import.
 
 | Site comparison | Trends over time |
 |---|---|
@@ -27,7 +27,13 @@ Open the downloaded PBIX in Power BI Desktop. The imported data is embedded. Ref
 
 ![Quality checks and reconciliation](screenshots/quality.png)
 
-Screenshots show the companion HTML dashboard built from the same PostgreSQL exports. The Power BI file was generated with pbix-mcp and read back using PBIXRay. Its embedded data and report definitions were checked programmatically. Desktop rendering, DAX execution in Desktop and live refresh have not been tested.
+These screenshots were captured directly in **Microsoft Power BI Desktop 2.160.1233.0** and cropped to the report canvas. The companion HTML dashboard has its own layout.
+
+### Desktop verification
+
+All four pages rendered with the embedded data. The overview matched PostgreSQL at 3,600 incidents, 9.01 minutes, 14.03% high or critical and −13.38% month over month. Selecting High alone returned 410 incidents across eight sites, including 115 in Phoenix. Selecting Dallas on the trends page changed December 2025 growth to −43.75% (18 reports versus 32 in November). Clearing the filters restored the overall results.
+
+The file was built with pbix-mcp. PBIXRay independently compared all six embedded tables with their PostgreSQL exports and checked the four relationships and 20 measures. Live PostgreSQL refresh was not tested in Desktop.
 
 ## From intake to reporting
 
@@ -72,6 +78,6 @@ python scripts/preview.py
 python scripts/screenshots.py
 ```
 
-The original CSV and all extracts are included. To rebuild from those extracts, skip generation and loading. The screenshot script uses installed Google Chrome. The PBIX refresh queries target localhost on port 5432, database postgres, schema safety_demo. For a different server, change the source in Power Query or the connection settings in report.py before rebuilding. No credentials are stored in the report.
+The original CSV and all extracts are included. To rebuild from those extracts, skip generation and loading. The optional screenshot script uses installed Google Chrome to write HTML previews to offline-previews/. It leaves the native Power BI screenshots untouched. The PBIX refresh queries target localhost on port 5432, database postgres, schema safety_demo. For a different server, change the source in Power Query or the connection settings in report.py before rebuilding. No credentials are stored in the report.
 
-The offline map uses [PublicaMundi US state boundaries](https://github.com/PublicaMundi/MappingAPI/blob/master/data/geojson/us-states.json) and approximate city coordinates. All incident data is synthetic.
+Both maps use [PublicaMundi US state boundaries](https://github.com/PublicaMundi/MappingAPI/blob/master/data/geojson/us-states.json) and approximate city coordinates. All incident data is synthetic.

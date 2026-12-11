@@ -6,7 +6,7 @@ import pandas as pd
 from pbixray import PBIXRay
 path='powerbi/Workplace Safety.pbix'
 b=PBIXRay(path)
-assert len(b.tables)==6 and len(b.dax_measures)==12
+assert len(b.tables)==6 and len(b.dax_measures)==20
 assert len(b.relationships)==4 and b.relationships.IsActive.sum()==4
 for table in b.tables:
     source=pd.read_csv('data/'+table.lower()+'.csv')
@@ -27,7 +27,12 @@ with ZipFile(path) as z:
     assert len(pages)==4
     for page in pages:
         for v in page['visualContainers']:
-            assert json.loads(v['config'])['singleVisual']['projections']
+            visual=json.loads(v['config'])['singleVisual']
+            if visual['visualType']=='image':
+                item=visual['objects']['general'][0]['properties']['imageUrl']['expr']['ResourcePackageItem']['ItemName']
+                assert 'Report/StaticResources/RegisteredResources/'+item in z.namelist()
+            else:
+                assert visual['projections']
 print('Model, all six table exports, KPI checks and four page definitions passed.')
 Path('powerbi/PowerQuery.m').write_text('section Safety;\n\n'+'\n\n'.join('shared '+r.TableName+' = '+r.Expression+';' for r in b.power_query.itertuples())+'\n')
 

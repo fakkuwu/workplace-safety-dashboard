@@ -25,3 +25,19 @@ Duplicate rows removed = CALCULATE([Audit rows], Quality[action] = "Duplicate ro
 Unique incidents = CALCULATE([Audit rows], Quality[action] = "Unique incidents")
 
 Missing response retained = CALCULATE([Audit rows], Quality[action] = "Missing response retained")
+
+Seattle = CALCULATE([Incident count], Sites[site] = "Seattle") + 0
+
+Oakland = CALCULATE([Incident count], Sites[site] = "Oakland") + 0
+
+Phoenix = CALCULATE([Incident count], Sites[site] = "Phoenix") + 0
+
+Denver = CALCULATE([Incident count], Sites[site] = "Denver") + 0
+
+Dallas = CALCULATE([Incident count], Sites[site] = "Dallas") + 0
+
+Chicago = CALCULATE([Incident count], Sites[site] = "Chicago") + 0
+
+Atlanta = CALCULATE([Incident count], Sites[site] = "Atlanta") + 0
+
+Boston = CALCULATE([Incident count], Sites[site] = "Boston") + 0

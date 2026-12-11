@@ -1,4 +1,5 @@
 from pathlib import Path
+Path('offline-previews').mkdir(exist_ok=True)
 from playwright.sync_api import sync_playwright
 with sync_playwright() as pw:
     browser=pw.chromium.launch(channel="chrome",headless=True)
@@ -9,7 +10,7 @@ with sync_playwright() as pw:
     for i,n in enumerate(['overview','sites','trends','quality']):
         page.locator('button').nth(i).click(timeout=3000)
         print(n,page.locator('h1').inner_text(),page.locator('.cards').inner_text()[:100])
-        page.screenshot(path='screenshots/'+n+'.png',full_page=True)
+        page.screenshot(path='offline-previews/'+n+'.png',full_page=True)
         if i<3:
             for yr in ['2024','2025','']:
                 page.locator('select').select_option(yr)
