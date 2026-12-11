@@ -1,0 +1,8 @@
+type_id,category
+1,Access violation
+2,Medical aid
+3,Near miss
+4,Property damage
+5,Slip or fall
+6,Theft
+7,Unknown

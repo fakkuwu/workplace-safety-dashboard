@@ -1,0 +1,3745 @@
+id,day,site,kind,severity,minutes
+INC-13180,2024-10-10, Chicago ,Slip or fall,Low,10.7
+INC-13596,2025-10-14,Atlanta,Slip or fall,Moderate,11.0
+INC-12837,2025-11-01,Seattle,Access violation,Moderate,9.2
+INC-12568,2025-01-06,Phoenix,Property damage,Low,3.5
+INC-13333,2025-10-19,CHICAGO,Near miss,Low,2.2
+INC-12365,2024-12-10,Atlanta,Slip or fall,,5.4
+INC-13467,2024-05-14,Boston,Property damage,Low,3.4
+INC-12069,2024-10-27,Dallas,Access violation,Low,10.9
+INC-10518,2024-01-27,Boston DC,Property damage,Low,2.9
+INC-12552,2025-01-20,DALLAS,Medical aid,Moderate,13.0
+INC-10862,2024-03-25,Dallas,Slip or fall,High,6.8
+INC-12006,2025-04-26,Phoenix,Slip or fall,Moderate,4.8
+INC-13049,2024-04-28,CHICAGO,Access violation,Low,11.6
+INC-13536,2024-03-21,Dallas,Near miss,Low,15.4
+INC-12476,2024-01-17,Phoenix,Property damage,Low,8.1
+INC-12348,2024-11-18,Denver,Slip or fall,High,7.9
+INC-12417,2024-10-07,Atlanta,Near miss,High,5.1
+INC-12664,2025-06-17,Seattle,Medical aid,Low,6.6
+INC-11446,2024-09-23,DALLAS,Near miss,Moderate,15.2
+INC-11145,2025-06-23,Seattle,Slip or fall,Low,4.1
+INC-12850,2024-08-23,DENVER,Near miss,Critical,12.1
+INC-13102,2024-06-11,Seattle,Theft,Low,8.1
+INC-10996,2025-01-04,Phoenix,Near miss,High,12.1
+INC-10995,2025-01-29,Phoenix,Near miss,Low,4.8
+INC-12578,2024-11-26,Atlanta,Slip or fall,High,9.8
+INC-13438,2024-08-15,Atlanta,Access violation,Low,10.7
+INC-13124,2025-12-03,Boston,Access violation,Moderate,13.0
+INC-13165,2024-09-08,Chicago,Access violation,,12.1
+INC-10541,2024-09-21,Oakland,Property damage,Low,5.6
+INC-12532,2025-01-05,Boston DC,Slip or fall,Moderate,2.9
+INC-12902,2025-02-22, Atlanta ,Near miss,Low,7.3
+INC-10495,2024-07-27,Atlanta,Slip or fall,Moderate,
+INC-13472,2024-03-26,Atlanta,Access violation,Moderate,8.3
+INC-10226,2025-08-25,Boston,Near miss,Moderate,13.3
+INC-13552,2024-08-16,Seattle,Property damage,Moderate,
+INC-12803,2025-05-01,Chicago DC,Medical aid,Low,8.7
+INC-10389,2025-09-28,Phoenix,Property damage,High,4.0
+INC-11903,2025-09-06,Seattle,Property damage,Moderate,5.0
+INC-12777,2024-10-14,Oakland,Slip or fall,Low,5.2
+INC-12643,2025-07-01,ATLANTA,Access violation,Moderate,7.0
+INC-12263,2025-04-01,Atlanta,Access violation,High,
+INC-12075,2025-06-13,Seattle,Slip or fall,Moderate,6.7
+INC-10315,2024-08-19,Atlanta,Access violation,Low,12.6
+INC-10116,2024-05-13,Oakland,Access violation,Moderate,5.4
+INC-13426,2024-07-09,Boston,Access violation,Low,16.8
+INC-10837,2025-08-06,Seattle,Medical aid,Moderate,7.4
+INC-10778,2024-08-30,Chicago,Near miss,Low,9.3
+INC-10249,2024-12-25,PHOENIX,Access violation,,6.3
+INC-12268,2025-02-28,Seattle DC,Property damage,Moderate,9.4
+INC-13016,2025-12-18,Boston,Near miss,Moderate,5.5
+INC-12473,2024-01-04, Dallas ,Near miss,Moderate,8.8
+INC-12814,2025-10-09,Seattle,Theft,Low,5.5
+INC-10475,2024-09-06,Seattle,Near miss,Low,10.8
+INC-11051,2025-04-02, Atlanta ,Near miss,Moderate,13.7
+INC-12668,2025-11-10,Chicago,Slip or fall,Low,5.0
+INC-12261,2025-09-25,Atlanta DC,Theft,Low,6.4
+INC-12399,2025-10-09, Atlanta ,Property damage,Moderate,21.8
+INC-13184,2024-01-16, Chicago ,Near miss,High,11.9
+INC-12645,2025-01-05,Chicago,Near miss,Moderate,9.2
+INC-13452,2024-04-06,Atlanta,Access violation,Low,7.9
+INC-12838,2025-10-23,Boston,Near miss,Low,12.9
+INC-12301,2024-10-09,Phoenix,Property damage,,4.6
+INC-12199,2024-01-04,Boston,Property damage,Low,8.2
+INC-12451,2024-08-04,Chicago,Slip or fall,Moderate,9.2
+INC-10370,2024-08-02,Chicago,Property damage,High,7.2
+INC-10558,2024-01-20,Atlanta,Near miss,Low,7.4
+INC-12378,2024-02-06,Dallas,Access violation,Low,7.2
+INC-10476,2025-12-20,Denver,Property damage,Moderate,7.3
+INC-10591,2024-09-30,Atlanta,Near miss,Low,16.6
+INC-10627,2025-04-04,Atlanta,Near miss,High,12.7
+INC-10153,2024-09-20,Oakland,,Low,6.3
+INC-10019,2025-11-06,DENVER,Slip or fall,Low,4.5
+INC-11442,2025-04-20,Dallas,Theft,High,
+INC-11799,2025-06-12,Denver,Property damage,High,8.9
+INC-13220,2025-11-14,Denver DC,Property damage,Moderate,2.3
+INC-13094,2024-08-20,Oakland,Access violation,Low,6.0
+INC-11808,2025-03-15,Phoenix,Near miss,Moderate,16.3
+INC-10761,2024-05-28, Seattle ,Theft,Critical,12.1
+INC-11053,2025-11-16,Denver,Near miss,Moderate,3.0
+INC-11162,2025-07-01, Atlanta ,Access violation,High,13.4
+INC-10157,2025-08-12,Oakland,Near miss,Moderate,7.7
+INC-12105,2024-06-28,Dallas,Near miss,Moderate,18.7
+INC-10941,2025-01-20,Chicago,Slip or fall,High,18.3
+INC-12013,2024-03-13,Seattle,Slip or fall,Low,8.0
+INC-11848,2024-02-15,Oakland,Access violation,Moderate,5.7
+INC-12043,2025-02-13,Dallas,Access violation,Moderate,14.9
+INC-12540,2024-02-09,Seattle,,Low,9.1
+INC-12834,2024-01-28,Chicago,Slip or fall,Low,7.7
+INC-12920,2025-08-10, Denver ,Near miss,Low,8.0
+INC-11773,2024-01-02,Oakland,Property damage,Low,6.1
+INC-12924,2025-06-03,Phoenix,Access violation,Low,8.0
+INC-11357,2024-05-03,Chicago DC,Property damage,Moderate,5.0
+INC-11863,2024-07-23,Chicago,Access violation,High,6.2
+INC-11398,2024-05-21,Denver,Theft,Moderate,8.1
+INC-11383,2024-04-23, Oakland ,Access violation,Low,14.8
+INC-11238,2024-07-17,Dallas DC,Slip or fall,Low,18.0
+INC-11732,2024-06-05,Chicago,Slip or fall,Low,15.5
+INC-11137,2025-07-08,Denver,Property damage,Moderate,4.4
+INC-10295,2024-06-23,Atlanta,Access violation,High,12.8
+INC-13424,2025-03-12,Phoenix,Access violation,Moderate,3.1
+INC-10638,2025-07-27,Chicago,Access violation,Low,4.9
+INC-13413,2025-06-17,BOSTON,Medical aid,Low,11.7
+INC-12619,2024-11-30,Atlanta,Theft,Low,9.7
+INC-11134,2025-10-22,Seattle,Theft,Low,9.6
+INC-10314,2024-08-02,Dallas,Near miss,Low,8.6
+INC-11256,2025-05-22,Phoenix,Property damage,Low,6.2
+INC-11444,2025-08-13,Atlanta,Property damage,Low,6.7
+INC-10124,2024-02-22,Chicago,Medical aid,Moderate,9.3
+INC-13592,2024-12-25,Chicago,Near miss,Low,8.2
+INC-13363,2024-10-15, Atlanta ,Property damage,,
+INC-12479,2025-06-03,Oakland,Slip or fall,Moderate,5.6
+INC-10559,2025-10-13,Dallas,Property damage,Low,19.8
+INC-10177,2025-08-26,Seattle,Slip or fall,Moderate,9.3
+INC-11080,2025-01-17,Phoenix,Near miss,High,17.8
+INC-10466,2024-04-30,Dallas,Slip or fall,Moderate,6.3
+INC-12254,2024-11-17,Phoenix,Medical aid,Moderate,7.3
+INC-13080,2024-04-19,Phoenix,Access violation,Low,6.0
+INC-12361,2024-04-09,Dallas,Access violation,Low,13.3
+INC-10847,2025-10-17,Phoenix,Medical aid,Low,5.6
+INC-13364,2025-07-28,Denver,Near miss,Moderate,7.9
+INC-13232,2025-05-07, Seattle ,Slip or fall,Moderate,14.9
+INC-12690,2025-09-03,Oakland,Near miss,Low,8.4
+INC-11101,2024-11-22,Seattle,Slip or fall,Low,
+INC-10252,2024-04-12,Denver,Access violation,Low,6.0
+INC-13381,2024-05-29,Oakland,Property damage,Low,8.3
+INC-12607,2025-07-09,Oakland,Near miss,Low,8.2
+INC-13254,2024-05-05,Atlanta,Access violation,Low,8.4
+INC-10700,2025-08-27,Chicago,Access violation,Moderate,10.8
+INC-10611,2024-11-09,Atlanta,Near miss,,12.6
+INC-13007,2024-11-28,Denver,Access violation,Moderate,3.2
+INC-11350,2025-12-27,Atlanta,Slip or fall,Moderate,6.2
+INC-12229,2025-05-31,Atlanta,Medical aid,Low,11.1
+INC-12967,2025-08-14,Phoenix,Access violation,Low,4.2
+INC-11746,2025-10-13,Seattle,Near miss,Moderate,17.2
+INC-13292,2025-07-05,Seattle,Property damage,Low,3.3
+INC-10114,2024-03-05,Atlanta,Property damage,Low,5.1
+INC-10364,2025-12-26,PHOENIX,Access violation,Low,6.3
+INC-10538,2024-06-29,Phoenix,Access violation,High,10.1
+INC-13244,2024-10-04,Phoenix,Slip or fall,Moderate,17.9
+INC-11233,2025-06-05,Phoenix,Near miss,Moderate,9.9
+INC-10490,2024-12-27,Atlanta,Property damage,Low,15.5
+INC-10579,2024-02-12,Phoenix,Slip or fall,Low,10.3
+INC-12623,2025-01-04,Denver,Slip or fall,Moderate,11.1
+INC-10400,2025-03-24,Dallas,Near miss,High,5.9
+INC-12347,2024-12-15,Boston DC,Medical aid,Moderate,8.0
+INC-13473,2025-12-09, Boston ,Near miss,Low,4.1
+INC-11305,2024-11-01,Oakland,Near miss,Moderate,10.3
+INC-12885,2025-02-03,Seattle DC,Theft,High,6.6
+INC-12237,2024-08-15,Dallas,Access violation,Low,13.4
+INC-11281,2024-03-22,Seattle,Access violation,Low,5.8
+INC-11975,2024-10-28,Denver,Slip or fall,Low,4.4
+INC-13280,2025-09-05,Seattle,Medical aid,Low,14.7
+INC-12149,2025-05-22,Oakland,Medical aid,Low,6.4
+INC-11819,2025-12-26, Phoenix ,Near miss,High,8.3
+INC-12827,2024-10-02,Chicago,Property damage,Low,8.4
+INC-11506,2024-07-08,ATLANTA,Slip or fall,Moderate,5.5
+INC-13481,2025-06-19,Dallas,Slip or fall,Low,17.0
+INC-13316,2025-11-15,Atlanta,Near miss,Moderate,17.1
+INC-11637,2024-02-19,Denver,Slip or fall,Low,11.4
+INC-10716,2024-04-17,Seattle,Near miss,Low,15.7
+INC-10200,2024-11-22,Atlanta,Near miss,High,10.5
+INC-12408,2025-08-21,Seattle,Near miss,Moderate,6.5
+INC-13468,2024-12-07,Seattle,Access violation,Moderate,5.3
+INC-12875,2025-08-07,Atlanta,Slip or fall,Low,4.2
+INC-11843,2025-10-17, Oakland ,Property damage,Low,3.4
+INC-12469,2025-12-27,Phoenix,Slip or fall,Low,12.4
+INC-11055,2025-03-17,Atlanta,Slip or fall,Low,
+INC-10785,2024-08-24,Atlanta,Access violation,Low,16.0
+INC-11031,2025-06-11,Atlanta,Near miss,Moderate,15.0
+INC-11279,2025-10-05,Atlanta,Slip or fall,Moderate,13.5
+INC-10402,2024-08-30,Dallas,Access violation,Low,13.3
+INC-12290,2024-12-26,Atlanta,Slip or fall,Low,5.7
+INC-11382,2024-10-22,Atlanta,Access violation,Low,10.5
+INC-10673,2024-10-01,Oakland,Slip or fall,Low,7.0
+INC-13489,2025-12-30,Chicago,Access violation,Low,8.6
+INC-13562,2024-06-27,Seattle,Near miss,Moderate,9.5
+INC-10510,2024-07-23,Phoenix,Access violation,Low,6.8
+INC-11870,2025-11-11,Phoenix,Theft,High,12.9
+INC-11121,2024-08-16,Seattle,Near miss,Low,5.2
+INC-10396,2024-02-04,Boston,Near miss,Low,6.6
+INC-12882,2025-01-19,Atlanta,Access violation,Low,9.1
+INC-10137,2024-09-30,Boston,Near miss,High,7.5
+INC-13301,2025-02-17,Phoenix,Access violation,Low,9.2
+INC-10681,2024-10-22,Phoenix,Property damage,High,7.2
+INC-11025,2025-01-04,Oakland,Access violation,High,7.4
+INC-11605,2025-02-01,Denver,Slip or fall,Low,10.4
+INC-12435,2025-12-31,Chicago,Slip or fall,Low,5.7
+INC-12630,2024-07-06,Atlanta,Near miss,Critical,6.2
+INC-11054,2024-08-22,Phoenix,Access violation,Low,13.8
+INC-10126,2024-09-01,Oakland,Access violation,Low,16.4
+INC-13332,2025-04-25,Phoenix DC,Slip or fall,Moderate,5.0
+INC-11930,2024-06-05,Denver,Theft,Moderate,
+INC-11704,2024-07-27,Phoenix DC,Access violation,Moderate,4.6
+INC-13358,2025-02-25,Atlanta,Access violation,Low,9.6
+INC-10985,2025-06-11,Chicago,Property damage,High,7.0
+INC-11503,2025-04-06,Phoenix,Property damage,Low,6.1
+INC-10617,2025-04-08,Seattle,Slip or fall,Low,6.0
+INC-12532,2025-01-05,Boston DC,Slip or fall,Moderate,2.9
+INC-12239,2024-12-02,Dallas DC,,Moderate,9.1
+INC-13451,2025-05-20,Dallas,Near miss,Low,5.7
+INC-12008,2025-07-23,DALLAS,Access violation,Low,6.6
+INC-12617,2024-02-10,Denver,Near miss,Low,2.2
+INC-10885,2025-02-25,Phoenix,Near miss,High,15.6
+INC-11139,2024-09-19,Atlanta,Theft,High,7.8
+INC-12071,2025-01-01,Oakland,Slip or fall,Moderate,7.6
+INC-10645,2024-08-02,Phoenix,Slip or fall,Critical,16.7
+INC-12716,2024-12-16,Dallas,Property damage,Critical,11.5
+INC-10281,2024-08-17,Dallas,Medical aid,Low,14.0
+INC-11976,2025-03-05,ATLANTA,Medical aid,Low,11.7
+INC-10738,2025-05-28, Seattle ,,High,16.2
+INC-11622,2024-12-25,Denver,Access violation,High,4.8
+INC-11786,2025-09-24,Oakland,Near miss,Low,6.9
+INC-11099,2024-06-14,Seattle,Theft,Low,13.3
+INC-13387,2025-10-26,Atlanta,Slip or fall,Moderate,8.7
+INC-10890,2024-04-10,Dallas,Property damage,Critical,7.8
+INC-13414,2025-09-11,Phoenix,Near miss,High,17.4
+INC-11485,2024-05-10,Oakland,Slip or fall,Moderate,4.8
+INC-11643,2024-11-28,Dallas,Slip or fall,Low,19.0
+INC-13082,2024-02-27,Boston,Access violation,Low,2.6
+INC-13195,2024-09-10, Phoenix ,Near miss,Low,6.1
+INC-13568,2025-01-17,Phoenix,Near miss,Low,7.6
+INC-12118,2025-05-31,Atlanta,Access violation,,7.1
+INC-11563,2025-12-21,Denver,Medical aid,Low,6.1
+INC-10130,2025-11-05,Seattle,Theft,Moderate,4.2
+INC-12802,2025-12-25,Phoenix,Medical aid,Moderate,11.8
+INC-12446,2025-06-26,ATLANTA,Slip or fall,Low,10.3
+INC-12058,2024-05-21,OAKLAND,Medical aid,High,4.8
+INC-12764,2025-06-16,Boston DC,Access violation,High,13.1
+INC-10212,2025-06-30,Phoenix,Property damage,Low,9.5
+INC-12666,2024-06-27,Phoenix,Near miss,Low,4.9
+INC-11385,2025-09-02,Phoenix,Near miss,Critical,7.8
+INC-13575,2024-02-15,Boston DC,Near miss,Low,
+INC-12340,2024-10-30,Oakland,Theft,Low,9.3
+INC-10493,2024-02-25,Seattle,Access violation,Moderate,4.7
+INC-13063,2025-05-31,Denver,Access violation,High,12.5
+INC-10012,2025-10-06,Oakland,Slip or fall,Low,3.4
+INC-12618,2025-07-07,Boston,Medical aid,High,16.1
+INC-11601,2024-03-10,Oakland DC,Access violation,Low,14.6
+INC-12655,2024-01-03,Seattle,Near miss,Low,17.1
+INC-10603,2025-05-14,Chicago,Access violation,Critical,7.6
+INC-11174,2024-03-21, Seattle ,Theft,Low,2.9
+INC-11333,2025-11-15,Dallas,Near miss,Low,7.4
+INC-11091,2024-09-22,Phoenix,Theft,High,6.4
+INC-13150,2024-11-22,Atlanta,Near miss,,12.1
+INC-12126,2024-03-26,Boston,Medical aid,Low,12.4
+INC-13155,2025-10-23,Denver,Access violation,Low,9.8
+INC-11243,2024-08-16,Seattle,Near miss,Low,16.9
+INC-10393,2024-02-18,Atlanta,Near miss,Moderate,6.4
+INC-10537,2025-08-25,Atlanta,Property damage,High,5.8
+INC-11180,2024-07-01,Phoenix,Theft,Low,8.4
+INC-11487,2025-01-29,BOSTON,Theft,Low,11.1
+INC-13106,2025-06-13,Oakland,Property damage,Low,20.5
+INC-12035,2024-07-24,ATLANTA,Near miss,High,3.0
+INC-11620,2025-12-23,Seattle,Near miss,Low,4.3
+INC-13108,2024-12-05,Oakland,Theft,Low,6.5
+INC-10284,2025-10-15,Dallas,Slip or fall,High,9.1
+INC-12120,2025-04-11,Atlanta,Near miss,Moderate,6.9
+INC-12901,2024-11-26,Dallas,Near miss,Low,9.9
+INC-12883,2025-05-18,Chicago,Access violation,Low,13.8
+INC-13020,2025-05-24,Chicago,Near miss,Low,16.9
+INC-13270,2025-06-09,PHOENIX,Slip or fall,Low,7.2
+INC-13294,2025-01-20,Phoenix,Property damage,Low,3.0
+INC-10949,2025-02-04, Seattle ,Access violation,High,15.4
+INC-10075,2025-07-29,Denver,,Low,3.6
+INC-12527,2024-04-01,Atlanta,Theft,High,11.3
+INC-13005,2024-10-28,Chicago,Slip or fall,Low,4.9
+INC-13069,2025-03-16,Oakland,Property damage,Moderate,6.3
+INC-12947,2024-02-10,Oakland,Near miss,Moderate,8.6
+INC-10647,2025-12-18,Boston DC,Near miss,Low,9.8
+INC-11838,2024-12-07,Seattle,Slip or fall,Moderate,8.1
+INC-10636,2025-05-03,Dallas,Access violation,Low,11.0
+INC-11662,2024-12-17,Chicago,Near miss,,3.6
+INC-10435,2024-09-27,Boston,Access violation,Low,5.5
+INC-11300,2025-12-30,Seattle DC,Property damage,Low,8.5
+INC-13017,2025-09-10,Seattle DC,Access violation,Moderate,5.5
+INC-13475,2025-02-22,Atlanta,Theft,Moderate,8.2
+INC-13522,2025-02-26,Oakland DC,Access violation,Moderate,15.0
+INC-12056,2024-09-26,Dallas,Slip or fall,Low,12.4
+INC-11313,2024-02-13,Chicago,Near miss,Low,4.6
+INC-10345,2025-07-06,PHOENIX,Access violation,Low,9.4
+INC-11723,2025-08-09, Phoenix ,Access violation,Low,17.8
+INC-12152,2025-09-24,Dallas,Slip or fall,Low,8.9
+INC-11114,2025-05-02,Atlanta,Theft,Low,5.2
+INC-12148,2024-03-17,Dallas,,Low,13.0
+INC-10091,2025-01-19,Boston,Medical aid,Low,3.7
+INC-12127,2025-08-06,Phoenix,Access violation,Low,7.5
+INC-10449,2024-07-21,Chicago,Theft,Low,7.4
+INC-12406,2024-09-07,Chicago,Access violation,High,8.5
+INC-11123,2024-03-30,Denver,Slip or fall,Low,5.6
+INC-12854,2024-07-17, Phoenix ,Property damage,High,8.3
+INC-10894,2025-11-24,Denver,Access violation,High,5.0
+INC-12272,2025-06-02,PHOENIX,Near miss,,2.2
+INC-11829,2024-11-03,Phoenix,Access violation,Moderate,23.5
+INC-12130,2025-07-06,Atlanta,Near miss,Moderate,7.3
+INC-12749,2025-06-28,Chicago,Access violation,Low,10.3
+INC-10327,2025-06-15,Phoenix DC,Near miss,Low,6.9
+INC-10309,2025-08-22,Chicago,Access violation,Moderate,16.1
+INC-12157,2025-01-19,Phoenix,Medical aid,Moderate,5.7
+INC-12903,2025-12-20,Chicago,Medical aid,Critical,10.3
+INC-11648,2024-05-19,Seattle,Medical aid,High,7.0
+INC-12386,2025-09-14,Phoenix,Near miss,Low,13.8
+INC-13077,2024-10-10,Phoenix,Property damage,Low,4.2
+INC-11616,2024-10-08,Atlanta,Near miss,Low,10.0
+INC-10303,2024-05-14,Dallas,Near miss,Moderate,9.5
+INC-11584,2024-11-21,Chicago,Near miss,Low,16.5
+INC-11463,2024-08-29,Seattle,Access violation,Moderate,10.2
+INC-10592,2025-02-04,Chicago,Access violation,Low,5.4
+INC-10072,2024-05-13,Phoenix,Property damage,Low,12.0
+INC-10376,2025-07-04,Phoenix,Access violation,Moderate,10.1
+INC-13251,2025-11-14,Seattle,Near miss,Moderate,8.8
+INC-11690,2024-02-21,Oakland,Access violation,Low,13.6
+INC-12833,2024-05-24,Phoenix,Theft,Low,10.6
+INC-10028,2024-11-04,Atlanta,Property damage,Low,6.7
+INC-10700,2025-08-27,Chicago,Access violation,Moderate,10.8
+INC-13090,2025-03-03,Atlanta,Property damage,Low,10.7
+INC-12404,2024-05-18,Seattle,Slip or fall,Low,6.4
+INC-12841,2024-02-24,Atlanta,Near miss,Moderate,9.1
+INC-11899,2025-03-25,Phoenix,Near miss,Low,2.7
+INC-10892,2024-01-04,Dallas,Near miss,Low,11.7
+INC-10924,2025-12-02,Chicago,Access violation,Low,9.8
+INC-11199,2025-11-19,Dallas,Near miss,Moderate,8.2
+INC-13253,2024-12-25,Phoenix,Property damage,Low,11.8
+INC-13186,2025-03-12,Oakland,Near miss,Moderate,1.4
+INC-11649,2024-01-11,Dallas,Slip or fall,Low,7.2
+INC-12581,2025-06-16,DALLAS,Near miss,Low,17.7
+INC-12695,2024-08-12,Seattle,Near miss,Moderate,2.8
+INC-10127,2024-05-04,Dallas,Near miss,Low,5.9
+INC-10424,2025-10-11,Seattle,Access violation,Low,2.9
+INC-11553,2024-01-15,Oakland,Property damage,Low,9.0
+INC-13109,2024-08-25,Seattle,Theft,Moderate,4.4
+INC-10831,2025-05-01,Phoenix,Near miss,Low,7.4
+INC-10224,2025-03-02,Seattle,Access violation,Low,11.1
+INC-10452,2025-01-14,Dallas,Near miss,Low,16.5
+INC-11389,2025-04-24,Boston,Medical aid,Low,2.5
+INC-10555,2024-05-27,Chicago DC,Access violation,Moderate,2.6
+INC-11644,2024-04-18,Dallas,Property damage,Low,10.6
+INC-10629,2024-12-10,Phoenix,Access violation,Low,12.6
+INC-11432,2025-11-08,Oakland,Slip or fall,Critical,7.2
+INC-10226,2025-08-25,Boston,Near miss,Moderate,13.3
+INC-12680,2025-04-30,Denver,Near miss,Moderate,4.0
+INC-11882,2025-04-26,Dallas,Near miss,Moderate,10.4
+INC-12574,2024-12-02,Phoenix,Slip or fall,Low,3.4
+INC-11591,2025-07-10,Oakland,Medical aid,Low,8.7
+INC-10058,2024-01-23,Denver DC,Slip or fall,Moderate,8.0
+INC-12485,2024-03-12,Atlanta,Property damage,Low,6.1
+INC-10180,2025-07-01,Denver,Theft,Low,11.4
+INC-11974,2025-05-16,Boston,Near miss,Low,3.2
+INC-10104,2024-08-01,Phoenix,Access violation,Moderate,2.5
+INC-12185,2025-04-14,Boston,Access violation,Moderate,3.0
+INC-13376,2025-05-13,Phoenix,Access violation,High,5.5
+INC-13221,2024-10-24,Atlanta,Access violation,Moderate,5.0
+INC-11151,2025-09-02,Atlanta DC,Access violation,Low,11.5
+INC-11941,2024-04-21, Seattle ,Theft,Moderate,10.4
+INC-10893,2025-04-12,Atlanta,Near miss,Low,14.0
+INC-11866,2024-02-13,Atlanta,Access violation,Moderate,6.9
+INC-10520,2025-08-23, Denver ,Property damage,Low,6.7
+INC-13461,2025-12-31,Atlanta,Access violation,High,4.1
+INC-11039,2025-02-17,Phoenix,Theft,Moderate,13.3
+INC-10059,2024-10-16,Oakland,Access violation,Low,10.0
+INC-12423,2025-11-04,Dallas,Slip or fall,Low,8.1
+INC-10821,2024-03-02,Oakland,Near miss,Moderate,11.8
+INC-13252,2025-11-19,Dallas,Property damage,Moderate,9.3
+INC-10342,2024-07-09,Seattle DC,Access violation,Low,23.3
+INC-11207,2025-03-08,Atlanta,Slip or fall,Low,8.5
+INC-12153,2024-12-28,OAKLAND,Theft,High,8.4
+INC-13279,2024-11-21,Dallas,Access violation,Low,11.1
+INC-12525,2024-11-11,Boston,Access violation,Low,19.2
+INC-11366,2024-04-15,Dallas,Access violation,Low,9.4
+INC-12915,2024-06-07,Boston,Access violation,Low,7.2
+INC-10355,2025-05-17,Seattle,Property damage,Moderate,4.7
+INC-13485,2025-08-18,Denver,Near miss,Moderate,2.7
+INC-10997,2024-11-26,Seattle,Slip or fall,High,13.7
+INC-12892,2024-04-09,Phoenix,Theft,High,12.2
+INC-11752,2024-03-09,Denver,Access violation,Low,8.8
+INC-10035,2025-02-17,Atlanta,Medical aid,Low,19.0
+INC-10514,2024-01-02,PHOENIX,Near miss,High,4.9
+INC-11481,2024-09-22,Seattle,Property damage,Low,5.8
+INC-11232,2025-11-25,BOSTON,Near miss,Low,12.1
+INC-11922,2025-05-10,PHOENIX,Property damage,Moderate,8.9
+INC-11455,2025-01-29,Phoenix,Property damage,Low,5.6
+INC-11931,2024-03-02,Atlanta,Access violation,Moderate,14.5
+INC-11840,2024-05-14,Dallas,Access violation,High,7.2
+INC-10408,2025-05-30,OAKLAND,Near miss,Low,4.2
+INC-13554,2024-06-29,Dallas,Access violation,Moderate,8.5
+INC-11453,2025-11-17, Dallas ,Theft,Low,9.4
+INC-11751,2024-11-16,Boston,Property damage,Moderate,4.1
+INC-12738,2025-07-21,Dallas,Slip or fall,Moderate,15.2
+INC-11437,2024-08-29,Chicago,Slip or fall,Moderate,7.2
+INC-11346,2024-09-07,Oakland,Near miss,Moderate,7.2
+INC-13055,2024-04-07,Atlanta,Near miss,Low,8.8
+INC-13310,2025-11-07,Denver,Slip or fall,High,2.8
+INC-10217,2024-07-31,CHICAGO,Slip or fall,High,9.2
+INC-11007,2025-05-22,Phoenix,Theft,Low,5.1
+INC-10980,2024-09-10,Oakland,Property damage,Critical,10.1
+INC-10419,2024-04-02,Dallas,Slip or fall,Low,6.8
+INC-10530,2025-03-20,Oakland DC,Near miss,Low,4.4
+INC-11737,2024-03-31,Chicago,Slip or fall,Low,4.7
+INC-13565,2025-09-24,Dallas,Medical aid,Moderate,12.1
+INC-11916,2025-06-09,Seattle,Access violation,Moderate,15.2
+INC-10942,2025-04-20,Chicago,Theft,Low,6.9
+INC-10403,2024-03-08,Atlanta,Access violation,Moderate,9.4
+INC-12221,2024-11-04,Seattle,,Low,6.0
+INC-12644,2024-06-01,Phoenix,Theft,Low,10.6
+INC-10232,2024-10-29,Seattle,Access violation,Low,7.9
+INC-10513,2024-03-20,Seattle,,Low,4.7
+INC-11635,2024-12-16,Chicago,Access violation,Low,9.4
+INC-11912,2024-08-11,Dallas,Slip or fall,Low,9.3
+INC-13073,2024-01-26,Seattle,Access violation,Moderate,12.9
+INC-10423,2025-01-19,Atlanta,Near miss,Critical,10.0
+INC-12900,2024-11-12,Chicago,Property damage,Low,5.9
+INC-13097,2025-05-12,Seattle,Access violation,Moderate,19.4
+INC-12438,2024-07-03,Dallas,Medical aid,Moderate,13.7
+INC-11991,2025-10-25,Dallas,Access violation,Low,16.3
+INC-12510,2024-04-20,Oakland,Near miss,Moderate,
+INC-12144,2025-07-29,Atlanta,Access violation,Moderate,5.3
+INC-12014,2025-06-12,Phoenix,Near miss,Moderate,6.2
+INC-12828,2025-02-26,Boston,Access violation,Moderate,4.0
+INC-12123,2025-06-28,Denver,Slip or fall,Low,5.7
+INC-12293,2024-01-13, Atlanta ,Near miss,High,13.0
+INC-10115,2024-06-05,Dallas DC,Near miss,Low,8.6
+INC-12963,2024-09-05,Denver,Theft,Low,8.2
+INC-11556,2024-01-09,Chicago DC,Medical aid,Low,6.7
+INC-12591,2024-05-27,Boston,Access violation,Moderate,6.9
+INC-12044,2025-08-27,Dallas,Property damage,Low,15.6
+INC-12154,2025-02-09,Dallas,Access violation,Moderate,13.0
+INC-10429,2025-03-24,Atlanta,Medical aid,Moderate,9.4
+INC-11470,2024-11-06,Boston,Access violation,Low,13.9
+INC-11763,2024-09-26,Phoenix,Theft,High,9.9
+INC-12484,2024-02-20,Boston,Slip or fall,Low,3.7
+INC-12333,2025-10-28,Phoenix,Property damage,Low,9.9
+INC-12965,2025-09-16,Chicago,Medical aid,High,3.2
+INC-11891,2024-11-01,Phoenix,Near miss,,7.5
+INC-12294,2025-06-05,Boston,Access violation,Low,5.6
+INC-10184,2024-05-24,Chicago,Near miss,Low,2.8
+INC-10552,2025-06-12,Oakland,Theft,Moderate,1.9
+INC-11850,2024-04-10,Chicago,Slip or fall,Low,6.3
+INC-12675,2025-08-03,Oakland,Near miss,Moderate,15.9
+INC-13409,2024-01-11,Chicago,Property damage,Low,12.6
+INC-10546,2025-09-23,Phoenix DC,Near miss,High,3.5
+INC-13542,2024-03-29,Chicago,Theft,Low,8.6
+INC-13128,2025-08-02,Atlanta,Access violation,Moderate,4.8
+INC-13561,2024-08-12,Chicago,Property damage,Moderate,3.7
+INC-11428,2025-11-27,Dallas,Near miss,Low,7.1
+INC-10849,2025-09-17,Seattle,Near miss,Low,4.5
+INC-12489,2024-06-01,Phoenix,Access violation,Low,13.4
+INC-10684,2025-07-13,Dallas,Slip or fall,Moderate,15.5
+INC-11995,2025-08-30,Boston DC,Slip or fall,Low,5.0
+INC-11619,2024-10-28,Phoenix,Access violation,Moderate,7.9
+INC-10084,2025-10-31,Dallas,Theft,Low,12.7
+INC-10225,2024-03-19,Chicago,Slip or fall,Critical,14.1
+INC-12893,2025-01-10,Seattle,Near miss,Low,13.1
+INC-10815,2024-04-05,Phoenix,Theft,High,8.8
+INC-11202,2024-11-30,Oakland,Near miss,Low,5.9
+INC-12928,2025-08-01,Chicago,Medical aid,Moderate,7.7
+INC-13531,2025-08-22,Boston,Access violation,Moderate,6.5
+INC-12876,2024-10-09,Seattle,Near miss,Low,13.1
+INC-12952,2025-05-28,Denver,Access violation,Moderate,3.8
+INC-10974,2025-09-26,Dallas,Medical aid,Low,16.9
+INC-12922,2024-05-10,Seattle,Near miss,Moderate,16.5
+INC-12936,2025-07-07, Chicago ,Access violation,Low,3.6
+INC-10525,2025-08-12,Oakland,Medical aid,Low,5.8
+INC-11559,2025-01-12,Chicago DC,Near miss,Low,2.8
+INC-12420,2025-04-05,Denver,Property damage,High,3.8
+INC-10271,2024-03-16, Atlanta ,Near miss,Low,11.8
+INC-10090,2024-05-09,Chicago,Near miss,High,11.8
+INC-11221,2024-01-07,Chicago,Access violation,Moderate,10.6
+INC-11869,2025-11-17,ATLANTA,Near miss,Low,8.6
+INC-11088,2025-01-25,Chicago,Near miss,Low,5.4
+INC-10835,2025-02-05,Atlanta,Access violation,Moderate,9.2
+INC-11664,2024-02-24,Phoenix DC,Slip or fall,High,
+INC-13428,2024-06-30,Oakland,Property damage,Low,8.8
+INC-12606,2025-02-03,Dallas,Near miss,Low,11.2
+INC-10527,2024-12-11,Dallas,Slip or fall,Moderate,13.8
+INC-12176,2025-03-17,Phoenix,Slip or fall,Moderate,15.7
+INC-12260,2025-11-13,Dallas,,Low,9.8
+INC-12904,2025-12-21,Chicago,Property damage,Low,4.3
+INC-12141,2024-04-02,Atlanta,Medical aid,Low,11.7
+INC-12393,2024-08-20,Chicago,Access violation,Moderate,10.5
+INC-12508,2024-11-15,DALLAS,Slip or fall,Moderate,8.2
+INC-11041,2025-11-01,Dallas,Near miss,Moderate,12.7
+INC-13399,2025-04-25,Phoenix,Slip or fall,Low,4.9
+INC-12627,2025-02-09,Chicago,Slip or fall,High,12.3
+INC-10772,2025-03-27,Dallas,Near miss,Low,11.6
+INC-10721,2025-11-02,Phoenix,Near miss,Low,9.3
+INC-10444,2024-10-24,Phoenix,Near miss,Low,13.0
+INC-12371,2024-06-26,Phoenix,,High,7.4
+INC-13072,2024-03-31,Oakland,Property damage,Low,18.5
+INC-12180,2025-07-13,Boston,Near miss,Moderate,10.7
+INC-10902,2025-10-05,ATLANTA,Theft,Low,7.2
+INC-10656,2024-11-15,Dallas,Near miss,Moderate,11.6
+INC-11825,2025-12-19,Chicago,Property damage,High,7.8
+INC-11811,2024-07-01,Phoenix,Access violation,Low,5.9
+INC-12296,2025-10-03,OAKLAND,Slip or fall,Moderate,5.7
+INC-11711,2024-05-19,Dallas,Theft,Low,10.2
+INC-12678,2024-09-12,Phoenix,Access violation,,
+INC-10588,2024-04-01,Phoenix,Near miss,Low,7.7
+INC-10800,2024-04-13,Atlanta,Medical aid,Moderate,7.1
+INC-11837,2025-02-14,Dallas,Theft,High,8.5
+INC-11002,2024-06-02,Phoenix,Property damage,High,8.6
+INC-13462,2024-09-15,Dallas,Near miss,Low,12.6
+INC-12274,2024-05-20,Dallas,Near miss,Low,9.2
+INC-12168,2024-08-19,Atlanta,Near miss,Moderate,7.1
+INC-13417,2025-12-14,Oakland,Near miss,Moderate,12.8
+INC-12509,2025-07-04,Chicago,Slip or fall,Moderate,8.4
+INC-12317,2024-07-06,Atlanta,Medical aid,Moderate,3.5
+INC-12319,2024-09-08,Atlanta,Slip or fall,Low,8.5
+INC-10290,2024-09-03,Oakland,Near miss,Moderate,9.9
+INC-11905,2024-10-27,Atlanta,Access violation,Moderate,6.5
+INC-11447,2025-03-30, Dallas ,Medical aid,High,11.1
+INC-12242,2024-02-11,Chicago,Access violation,Moderate,7.9
+INC-13118,2024-06-18,Seattle,Slip or fall,Low,10.3
+INC-12140,2024-12-14,Dallas,Slip or fall,Moderate,17.1
+INC-10873,2025-10-14,Boston,Access violation,Low,3.5
+INC-12672,2024-11-21,Dallas,Theft,Low,8.5
+INC-13566,2024-10-03,Chicago,Near miss,Moderate,19.3
+INC-11205,2024-03-20,Boston,Medical aid,Critical,4.3
+INC-13283,2024-10-02,Chicago,Slip or fall,Moderate,10.0
+INC-13373,2024-04-05,Dallas,Access violation,Moderate,11.8
+INC-10602,2025-11-14,Oakland,Slip or fall,Low,11.7
+INC-10434,2025-02-21,Seattle,Medical aid,Low,
+INC-12698,2025-05-09,Chicago,Near miss,Moderate,11.1
+INC-13146,2025-08-15, Chicago ,Access violation,High,6.5
+INC-11595,2024-08-18,Oakland,Access violation,Moderate,15.6
+INC-10854,2024-07-15, Atlanta ,Slip or fall,Moderate,6.8
+INC-13349,2025-03-30,Dallas,Access violation,Moderate,22.2
+INC-12218,2024-03-25,Dallas,Medical aid,Low,16.8
+INC-13324,2025-02-16,Phoenix,Near miss,High,7.1
+INC-11908,2024-10-28,Boston,,Low,2.9
+INC-12938,2025-06-11,Boston,Slip or fall,Low,9.5
+INC-10504,2024-02-03,Chicago,Access violation,Low,11.4
+INC-12306,2024-12-10,Oakland,Near miss,Low,7.4
+INC-11142,2025-03-27, Phoenix ,Property damage,Low,6.8
+INC-11743,2025-11-14,Oakland,Near miss,Moderate,5.4
+INC-11219,2024-08-10,Boston,Slip or fall,Moderate,4.5
+INC-11639,2024-04-07,Atlanta,Property damage,Low,7.5
+INC-11086,2025-06-13,Chicago,Theft,Low,7.6
+INC-13240,2025-03-16,Dallas,Near miss,Moderate,15.7
+INC-10369,2024-03-24,Dallas,Access violation,Low,5.6
+INC-11186,2024-01-14,Oakland,Near miss,Low,4.5
+INC-10943,2025-03-27,Phoenix,Near miss,Moderate,7.5
+INC-12796,2024-06-03,Phoenix,Property damage,Low,7.0
+INC-13411,2024-07-19,Oakland,Near miss,High,
+INC-10874,2025-09-27,Dallas,Access violation,Low,17.2
+INC-12534,2024-08-20,Atlanta,Near miss,Low,7.0
+INC-12163,2024-08-07,Denver,Slip or fall,Low,2.8
+INC-13570,2024-03-06,Dallas,Access violation,Moderate,26.1
+INC-10517,2025-10-28,Dallas,Near miss,Low,
+INC-11498,2025-06-05,Atlanta,Near miss,Low,12.5
+INC-12894,2025-06-02,Chicago,Access violation,Low,7.4
+INC-10296,2025-08-26,Chicago,Access violation,Moderate,7.7
+INC-11015,2024-04-16,Boston DC,Slip or fall,Low,11.5
+INC-11710,2025-11-07,Chicago,Slip or fall,Critical,5.3
+INC-12880,2025-03-06,Atlanta,Property damage,Moderate,7.1
+INC-11810,2025-11-04,Seattle,Slip or fall,Moderate,5.6
+INC-13503,2024-02-29,Denver DC,Theft,Moderate,14.8
+INC-10560,2024-04-04,Chicago,Near miss,Moderate,5.4
+INC-10067,2024-11-07,Phoenix,Property damage,Low,7.6
+INC-12203,2025-09-27,Dallas,Access violation,Moderate,26.0
+INC-12277,2025-06-19,Seattle,Access violation,Moderate,13.1
+INC-12363,2025-01-06,Chicago,Slip or fall,Low,9.8
+INC-12497,2025-05-20,Dallas,Near miss,Moderate,16.2
+INC-11294,2025-07-20,Phoenix,Slip or fall,High,6.2
+INC-12576,2024-08-04,Seattle,Slip or fall,Low,12.8
+INC-13104,2024-04-11,Oakland DC,Slip or fall,High,10.2
+INC-11875,2025-11-17,Phoenix,Near miss,,8.6
+INC-10631,2024-08-08,Phoenix,Property damage,Low,12.0
+INC-13107,2024-07-21,Chicago,Near miss,Moderate,5.9
+INC-12240,2025-04-14,Atlanta,Theft,,20.3
+INC-12332,2025-01-23,Boston,Theft,Low,9.9
+INC-11040,2025-03-16,Chicago,Near miss,Low,9.9
+INC-12939,2024-09-14,Phoenix,Slip or fall,Low,4.1
+INC-10947,2025-11-17,Denver,Medical aid,Moderate,14.2
+INC-11733,2025-02-25,Dallas,Slip or fall,Low,10.7
+INC-11419,2024-09-12,Atlanta,Medical aid,Low,6.8
+INC-11128,2025-10-28,Boston,Access violation,Low,10.5
+INC-13137,2025-12-12,ATLANTA,Access violation,,8.7
+INC-10418,2024-01-12,Boston,Medical aid,Moderate,6.6
+INC-10853,2024-04-28,Chicago DC,Property damage,Moderate,7.8
+INC-10946,2024-08-20,Atlanta,Access violation,Moderate,9.4
+INC-10331,2025-05-14,Chicago,Near miss,Low,6.3
+INC-11753,2025-01-13,Phoenix,Slip or fall,Critical,1.6
+INC-10715,2025-10-13,PHOENIX,Near miss,Low,4.4
+INC-13362,2024-04-12,Denver,Slip or fall,Low,8.8
+INC-13501,2025-10-12,Oakland,Near miss,Moderate,8.8
+INC-10507,2025-11-23,Dallas,Slip or fall,Low,14.0
+INC-12852,2024-08-07,Phoenix,Property damage,Moderate,4.9
+INC-10754,2025-07-04,Boston,Near miss,High,2.8
+INC-13551,2024-06-18,Boston,Slip or fall,High,6.0
+INC-12040,2025-09-21,Seattle,Access violation,Moderate,
+INC-11024,2024-01-25,Chicago,Near miss,Low,4.3
+INC-11217,2024-11-03,Oakland,Near miss,Moderate,6.0
+INC-12536,2024-10-05,Chicago,Slip or fall,Low,7.0
+INC-11638,2024-03-27, Dallas ,Theft,Moderate,9.9
+INC-13194,2025-02-05,Denver,Medical aid,Low,1.8
+INC-10699,2025-07-01,Oakland,Near miss,Low,5.6
+INC-12636,2024-10-07,Oakland,Property damage,Critical,6.6
+INC-10206,2024-09-24,Seattle,Near miss,Moderate,
+INC-12983,2025-01-25,Phoenix,Property damage,High,3.3
+INC-11092,2025-02-07,Atlanta,Slip or fall,High,7.5
+INC-10930,2025-12-04,Dallas,Property damage,Moderate,13.3
+INC-13594,2025-12-10,Phoenix,Slip or fall,Low,11.0
+INC-12518,2024-02-13,Dallas,Access violation,Moderate,8.6
+INC-10619,2025-07-22,PHOENIX,Property damage,Low,4.0
+INC-11191,2025-02-20,Dallas,Slip or fall,High,11.2
+INC-11898,2025-12-11,Atlanta DC,,Moderate,13.1
+INC-10472,2025-05-14,Dallas,Near miss,Moderate,13.5
+INC-12006,2025-04-26,Phoenix,Slip or fall,Moderate,4.8
+INC-11986,2025-12-24,Dallas,Theft,High,18.0
+INC-13239,2024-04-16,Dallas,Near miss,High,5.8
+INC-12068,2025-09-30,Oakland,Theft,Low,9.5
+INC-10199,2024-10-01,ATLANTA,Access violation,Low,13.6
+INC-13577,2024-10-09,Dallas,Property damage,Low,14.8
+INC-11439,2025-07-25,Dallas,Near miss,Low,12.9
+INC-13532,2024-02-07,Oakland DC,Slip or fall,Moderate,7.7
+INC-13173,2025-11-20,Atlanta,Property damage,Moderate,9.5
+INC-11831,2024-08-10,Atlanta,Near miss,High,5.7
+INC-11857,2025-09-06,PHOENIX,Property damage,Low,10.2
+INC-12870,2024-02-10,Boston,Access violation,Moderate,9.7
+INC-11957,2024-09-04,Oakland DC,Access violation,Low,10.3
+INC-13179,2024-12-10,Oakland,Property damage,Moderate,6.7
+INC-12016,2024-01-03,Phoenix,Near miss,Low,13.2
+INC-11127,2025-12-27,Chicago,Near miss,Low,5.9
+INC-13385,2025-06-10,Phoenix,Near miss,Low,9.9
+INC-10919,2024-12-05,Dallas DC,Property damage,High,13.9
+INC-10040,2024-01-30,Denver,Access violation,Critical,6.1
+INC-10663,2025-07-19,PHOENIX,Near miss,Low,4.8
+INC-10228,2025-10-27,Seattle,Property damage,Low,6.9
+INC-12359,2024-08-16,Oakland,Slip or fall,Moderate,7.3
+INC-11889,2024-11-30,Chicago,Property damage,Moderate,9.2
+INC-12684,2024-08-01,Atlanta DC,Medical aid,Low,15.2
+INC-13242,2024-05-25,Oakland,,Low,5.3
+INC-12682,2024-07-27,Oakland DC,Slip or fall,Moderate,5.3
+INC-12946,2025-05-23,Phoenix,Near miss,High,11.0
+INC-12358,2025-11-10,Denver,Slip or fall,Low,8.7
+INC-12863,2025-09-02,Dallas,Property damage,Low,12.9
+INC-12989,2025-07-02,Chicago DC,Near miss,Moderate,
+INC-11841,2024-03-28,ATLANTA,Theft,Low,4.5
+INC-10023,2024-05-21,Phoenix,Near miss,Moderate,8.7
+INC-10688,2025-06-17,Phoenix,Slip or fall,Low,7.1
+INC-12745,2025-04-26,Dallas,Near miss,High,15.4
+INC-12774,2024-11-19,Atlanta,Medical aid,Low,6.6
+INC-11170,2025-11-18,Dallas,Near miss,Moderate,10.9
+INC-10485,2024-10-18,Dallas,Slip or fall,Moderate,14.1
+INC-10042,2024-11-04,Dallas,Access violation,High,13.2
+INC-12039,2024-12-04,Boston,Near miss,Low,6.3
+INC-11214,2025-09-27,Atlanta,Near miss,Low,4.5
+INC-10850,2024-07-23,Seattle,Near miss,Low,9.4
+INC-10988,2024-02-08, Chicago ,Access violation,Low,7.3
+INC-11126,2024-05-12,Oakland,Near miss,Moderate,5.4
+INC-11061,2025-05-27,Atlanta,Property damage,Low,5.5
+INC-10649,2024-11-04,OAKLAND,Slip or fall,Low,3.6
+INC-13348,2024-06-15,Seattle,Access violation,Moderate,9.9
+INC-13202,2025-08-14, Phoenix ,Slip or fall,High,3.2
+INC-10237,2025-01-10,Denver DC,Access violation,Moderate,8.9
+INC-10798,2024-08-18,Atlanta,Access violation,Critical,8.0
+INC-12704,2025-02-09,Phoenix,Near miss,Low,6.9
+INC-10251,2024-05-29,Denver,Access violation,Low,13.3
+INC-10580,2024-07-31,Denver,Property damage,Moderate,10.8
+INC-13181,2025-03-27,Phoenix,Near miss,High,8.0
+INC-10731,2025-10-07,Phoenix,Property damage,Moderate,
+INC-11036,2025-04-16,Denver,Near miss,Low,6.6
+INC-11194,2024-05-20,Oakland,Medical aid,Low,7.0
+INC-10155,2024-04-03,Oakland,Near miss,Moderate,5.6
+INC-12061,2024-06-30, Boston ,Property damage,Low,3.0
+INC-10265,2025-05-07,Atlanta,Slip or fall,Low,5.9
+INC-11854,2025-03-07,Oakland,Access violation,Low,5.4
+INC-12653,2025-04-24,Phoenix DC,Access violation,Low,4.0
+INC-10235,2025-10-15,Dallas DC,Theft,Moderate,11.8
+INC-12907,2025-06-20,Chicago,Near miss,Moderate,3.9
+INC-10233,2025-04-04,Atlanta,Access violation,Moderate,13.5
+INC-12987,2025-12-07,Chicago,Access violation,Low,5.6
+INC-11801,2024-05-03,Chicago,Property damage,High,10.0
+INC-13169,2025-01-01,Atlanta,Near miss,Moderate,9.1
+INC-11242,2025-07-27,Phoenix,Near miss,Low,11.3
+INC-12637,2024-04-23,Dallas,,Low,10.4
+INC-10248,2025-12-04,Seattle,Access violation,Moderate,9.2
+INC-13450,2024-01-14,Phoenix,Near miss,Low,7.6
+INC-10346,2025-11-08,DENVER,Near miss,High,5.6
+INC-10674,2024-11-10,SEATTLE,Access violation,High,2.4
+INC-13352,2025-02-16,Dallas,Property damage,High,11.0
+INC-11111,2025-09-02,Atlanta,Near miss,Moderate,5.9
+INC-10203,2024-12-21,Denver DC,Access violation,High,8.6
+INC-12042,2024-03-11, Phoenix ,Medical aid,Moderate,4.5
+INC-12415,2024-01-18,DALLAS,Theft,Low,10.4
+INC-11697,2025-08-14,Boston,Slip or fall,Low,7.0
+INC-13560,2024-09-03,Phoenix,Near miss,Moderate,3.6
+INC-12929,2024-10-26,Phoenix,Access violation,Low,7.1
+INC-13026,2024-07-24,Atlanta,Medical aid,Low,11.8
+INC-11197,2024-04-25,Atlanta,Near miss,Moderate,9.4
+INC-11790,2024-09-05,DENVER,Near miss,Moderate,12.3
+INC-10260,2024-11-19,Chicago,Access violation,Critical,9.4
+INC-12937,2024-04-11,Phoenix,Slip or fall,High,13.6
+INC-11627,2024-07-27,Dallas,Slip or fall,Low,15.8
+INC-11120,2025-04-27,Oakland,Property damage,Low,8.3
+INC-11378,2024-11-03, Atlanta ,Property damage,Low,11.9
+INC-13515,2024-11-28,Oakland,Near miss,Moderate,14.6
+INC-13345,2024-10-30,Phoenix,Near miss,Moderate,9.5
+INC-10201,2025-02-11,Atlanta,Near miss,High,12.1
+INC-13474,2025-08-07,Dallas,Medical aid,Low,8.2
+INC-10174,2024-10-21,Denver,Near miss,Low,7.0
+INC-11877,2025-11-14,Atlanta,Theft,Low,9.6
+INC-10926,2025-03-30,Phoenix,Property damage,High,8.0
+INC-10024,2025-06-25,Atlanta,Access violation,Moderate,20.9
+INC-12483,2024-04-17,Atlanta,Near miss,High,6.2
+INC-11391,2024-09-26,Atlanta,Near miss,Low,8.7
+INC-11052,2025-04-11,Atlanta,Access violation,Moderate,6.8
+INC-12514,2024-10-02,SEATTLE,Property damage,Moderate,3.4
+INC-12824,2024-05-07,Atlanta,Property damage,Moderate,10.7
+INC-10305,2024-07-27,Seattle,Slip or fall,Moderate,15.9
+INC-10097,2024-03-01,Chicago,Near miss,Low,5.3
+INC-12808,2024-03-20,Oakland,Access violation,Low,
+INC-11113,2024-12-01,Chicago,Near miss,Low,1.9
+INC-10547,2025-01-08,Chicago,Near miss,Low,4.5
+INC-11932,2024-05-24,Dallas,Slip or fall,Low,6.7
+INC-11038,2024-01-03,Dallas,Access violation,Low,16.2
+INC-13456,2024-05-15,Phoenix,Near miss,High,12.0
+INC-10304,2024-01-09,Boston,Property damage,Moderate,15.6
+INC-11095,2024-05-26,Phoenix,Property damage,Low,3.2
+INC-13076,2024-06-14,Dallas,Property damage,Low,16.0
+INC-10375,2025-10-09,Chicago,Access violation,High,2.3
+INC-12387,2025-07-22,DALLAS,Near miss,Low,10.1
+INC-13276,2025-12-16,Seattle,Theft,Low,7.2
+INC-10380,2025-05-14,ATLANTA,Theft,Low,23.5
+INC-11158,2024-06-22,ATLANTA,Slip or fall,Low,6.7
+INC-10741,2025-11-04,Seattle,Property damage,Moderate,6.6
+INC-13033,2025-03-20,Atlanta,Slip or fall,Moderate,12.7
+INC-12711,2025-01-12,Denver,Near miss,Low,9.6
+INC-11211,2024-08-07,Atlanta,Property damage,Low,14.0
+INC-11330,2025-10-24,Phoenix,Near miss,High,3.7
+INC-10643,2024-07-14,Oakland,Property damage,Moderate,6.1
+INC-11685,2025-04-03,Chicago,Slip or fall,Moderate,6.1
+INC-10263,2025-05-04,Denver,Near miss,Moderate,5.6
+INC-11076,2024-06-17,Atlanta,Near miss,Low,8.0
+INC-11410,2025-06-05,Denver,Access violation,Low,8.6
+INC-12248,2024-08-13,Oakland,Slip or fall,High,5.5
+INC-11521,2024-02-20,Chicago,Access violation,Low,6.5
+INC-11917,2025-11-29,Dallas,Near miss,Low,28.3
+INC-10425,2025-05-02,Oakland,Near miss,Low,8.9
+INC-10556,2025-08-28,Boston,Access violation,Moderate,6.1
+INC-13303,2025-10-03,Chicago,Medical aid,Low,11.0
+INC-12724,2025-09-04,Chicago,Access violation,Moderate,15.8
+INC-12247,2024-12-07,Dallas,Medical aid,Low,9.4
+INC-12111,2024-03-05,Atlanta,Theft,Low,3.8
+INC-12329,2024-03-01,Chicago,Near miss,Low,5.3
+INC-12324,2025-09-28,Phoenix,Slip or fall,Low,10.3
+INC-13576,2025-03-16,Phoenix,Medical aid,Low,13.1
+INC-10195,2025-04-15,Boston,Near miss,Low,5.2
+INC-11645,2024-05-21,Denver,Property damage,Moderate,
+INC-13434,2025-04-12,Dallas,Medical aid,Low,6.9
+INC-10325,2025-06-13,Seattle,Access violation,Moderate,7.2
+INC-12112,2025-03-01,Dallas,Near miss,High,8.4
+INC-13217,2025-03-11,Phoenix,Property damage,High,3.8
+INC-10625,2024-03-27,Dallas,Slip or fall,Moderate,8.9
+INC-13355,2024-05-01,Phoenix,Property damage,Moderate,6.8
+INC-12674,2025-03-12,Atlanta DC,Near miss,Low,21.5
+INC-11742,2025-04-12,Chicago DC,Access violation,Moderate,10.4
+INC-11079,2025-09-01,Denver,Near miss,Moderate,9.7
+INC-10878,2024-03-14,Oakland,Near miss,Moderate,1.8
+INC-11044,2025-04-19,Denver,Near miss,Moderate,7.7
+INC-11496,2024-11-02,Atlanta DC,Access violation,Low,13.5
+INC-11408,2024-11-11, Phoenix ,Slip or fall,Critical,14.1
+INC-12819,2025-09-30, Oakland ,Slip or fall,Low,5.0
+INC-11809,2024-08-29,ATLANTA,Slip or fall,Low,6.8
+INC-13213,2024-10-16,Phoenix,Near miss,Moderate,8.7
+INC-11105,2025-11-16,Seattle,Access violation,Low,12.7
+INC-10945,2024-11-05,Denver,Access violation,Moderate,9.4
+INC-10397,2024-06-21,Boston,Slip or fall,Low,7.2
+INC-12981,2025-02-02,Oakland,Medical aid,Low,9.2
+INC-11659,2024-08-29,Phoenix DC,Access violation,Moderate,11.8
+INC-13437,2024-03-27,Dallas,Access violation,Low,11.5
+INC-10968,2025-04-18,Dallas,Access violation,Moderate,10.0
+INC-12028,2025-10-27,Denver,,Moderate,2.8
+INC-12086,2024-09-25,Chicago,Access violation,Low,6.4
+INC-12898,2025-04-29,Chicago,Property damage,Low,9.2
+INC-10965,2024-11-08,Boston,Property damage,Low,8.0
+INC-10172,2025-09-29,Boston,Near miss,Low,17.7
+INC-12651,2025-07-29,Dallas,Slip or fall,Low,9.5
+INC-12198,2024-09-18,Dallas,Property damage,Low,11.3
+INC-13162,2024-10-14,Dallas,Slip or fall,Low,10.6
+INC-12807,2024-12-26,Oakland,Property damage,Low,5.6
+INC-13058,2024-01-21,Phoenix,Theft,Low,3.0
+INC-10279,2025-06-29,Seattle,Property damage,Low,10.1
+INC-11394,2024-01-10,Seattle,Near miss,High,7.8
+INC-10803,2025-09-04,Atlanta,Theft,Moderate,14.3
+INC-11789,2025-07-27,Dallas,Theft,Low,7.7
+INC-11760,2024-01-31,Phoenix,Near miss,High,3.2
+INC-13151,2025-08-13,Atlanta,Access violation,Low,14.5
+INC-10499,2024-02-14,Dallas,Theft,Moderate,14.4
+INC-10142,2024-08-01,DALLAS,Near miss,Low,17.1
+INC-11271,2025-07-29,Oakland,Property damage,Moderate,12.9
+INC-13300,2025-05-02,Oakland,Medical aid,Low,10.6
+INC-11654,2024-09-27,PHOENIX,Slip or fall,High,6.8
+INC-12226,2025-04-25,Phoenix,Access violation,Low,10.7
+INC-12384,2024-06-26,Chicago,Property damage,High,3.9
+INC-10448,2025-08-03,Atlanta,Theft,Moderate,12.9
+INC-13320,2025-07-17, Boston ,Property damage,Low,7.4
+INC-12282,2025-06-08,Chicago,Slip or fall,Low,2.1
+INC-11745,2024-09-12,Phoenix,Medical aid,Low,8.9
+INC-13147,2025-11-27,Dallas,Slip or fall,Low,11.6
+INC-11792,2025-05-04,Chicago,Access violation,Moderate,14.3
+INC-12615,2025-03-02,Phoenix,Slip or fall,Moderate,9.2
+INC-10739,2024-02-19,Seattle,Access violation,Moderate,5.8
+INC-11509,2025-10-27,Oakland,Slip or fall,Low,
+INC-11433,2024-06-17,OAKLAND,Access violation,Low,14.9
+INC-10436,2024-04-10,Dallas,Property damage,Moderate,8.0
+INC-11805,2025-10-05,Phoenix,Near miss,Low,6.7
+INC-10381,2024-04-17, Phoenix ,Property damage,Moderate,10.0
+INC-13529,2025-08-20,Boston,Slip or fall,Low,16.5
+INC-12629,2025-07-31,Chicago DC,Access violation,High,12.4
+INC-10211,2024-03-11,Chicago DC,Access violation,Moderate,5.4
+INC-10911,2024-06-13,Chicago,Access violation,Moderate,4.3
+INC-11583,2025-05-20,Dallas,Slip or fall,Low,13.7
+INC-13433,2024-04-12,Phoenix,Slip or fall,Moderate,4.0
+INC-12949,2024-03-16,Atlanta DC,Slip or fall,High,11.2
+INC-11033,2024-08-27,Chicago,Medical aid,Low,3.1
+INC-11589,2025-01-24,Chicago,Property damage,Low,7.0
+INC-12082,2024-08-02,Oakland,Access violation,Moderate,4.0
+INC-10637,2024-04-04,Dallas,Property damage,Moderate,11.9
+INC-10202,2025-06-20,Dallas,Theft,Moderate,11.4
+INC-10141,2024-05-27,Boston,Theft,Low,6.4
+INC-12896,2025-06-01,Denver,Near miss,Low,5.7
+INC-10239,2025-10-20,Dallas,Property damage,Critical,12.3
+INC-13144,2024-06-07,Chicago,Near miss,Moderate,11.0
+INC-10215,2024-10-15,Oakland,Theft,Low,6.1
+INC-10811,2024-03-21,Phoenix,Access violation,Low,14.4
+INC-10966,2025-09-25,Boston,Slip or fall,Moderate,21.7
+INC-12546,2025-04-25,Dallas,Near miss,Low,
+INC-10489,2025-01-27,Chicago,Property damage,Low,8.5
+INC-13350,2024-12-18,Atlanta,Near miss,Critical,7.8
+INC-10163,2025-07-11,Boston,Slip or fall,Low,6.7
+INC-12521,2024-06-17,Boston,Property damage,Low,5.9
+INC-13477,2024-05-16,Atlanta,Access violation,Low,9.4
+INC-11921,2024-12-10,Boston,Medical aid,Critical,5.8
+INC-13131,2024-11-24,Oakland,Slip or fall,Moderate,13.5
+INC-12740,2024-07-04,Oakland,Slip or fall,Moderate,5.1
+INC-11116,2024-04-19,Dallas,Access violation,Moderate,9.7
+INC-13322,2024-02-02,Oakland,Theft,Moderate,2.6
+INC-13185,2025-09-17,Chicago,Near miss,Low,4.2
+INC-10234,2024-05-27,Seattle,Medical aid,Moderate,9.1
+INC-12458,2025-10-01,Chicago,Access violation,Moderate,7.4
+INC-11629,2025-03-20,Atlanta DC,Slip or fall,Moderate,9.5
+INC-12210,2024-11-02,Chicago DC,Slip or fall,Moderate,15.8
+INC-11230,2024-01-05,Dallas,Medical aid,Low,14.5
+INC-11063,2025-08-29,Oakland,Property damage,Low,14.8
+INC-11326,2024-09-21,Oakland,Near miss,High,13.0
+INC-10208,2025-03-13,Phoenix,Theft,High,5.4
+INC-12504,2024-08-15,Oakland,Theft,Low,11.6
+INC-10485,2024-10-18,Dallas,Slip or fall,Moderate,14.1
+INC-10540,2025-07-23,Dallas DC,Near miss,Moderate,11.7
+INC-11096,2024-02-10,Oakland DC,Near miss,High,
+INC-13230,2025-11-02,Chicago,Access violation,Moderate,4.5
+INC-10990,2024-09-05,Chicago,Property damage,Moderate,4.2
+INC-10022,2024-12-07,Denver,Property damage,Low,3.2
+INC-12425,2024-08-28,Denver,Near miss,Low,6.9
+INC-10293,2024-10-15,Dallas,Slip or fall,Moderate,6.1
+INC-11688,2025-02-28,Denver,Access violation,Moderate,4.7
+INC-12737,2025-09-23,Phoenix,Near miss,Moderate,2.7
+INC-11569,2024-03-17,Chicago,Slip or fall,Low,9.7
+INC-12966,2024-07-02,Seattle,Property damage,Moderate,9.3
+INC-11658,2024-02-21,Chicago,Access violation,Moderate,5.8
+INC-13476,2024-12-21,Atlanta,Slip or fall,High,4.3
+INC-13523,2024-02-14, Dallas ,Slip or fall,Moderate,6.1
+INC-12271,2024-06-08,Atlanta,Property damage,Moderate,4.0
+INC-12976,2025-03-25,Chicago,Access violation,Low,2.5
+INC-10559,2025-10-13,Dallas,Property damage,Low,19.8
+INC-12598,2025-05-17,Seattle,Medical aid,Moderate,7.6
+INC-11322,2024-05-13,Atlanta,Property damage,Low,7.3
+INC-10557,2025-06-07,Dallas,Theft,Low,18.0
+INC-12087,2024-02-17,Atlanta,Property damage,Low,14.6
+INC-12608,2024-08-17,Oakland,Access violation,Low,6.1
+INC-12270,2024-09-19,Atlanta,Access violation,Moderate,5.3
+INC-12029,2025-02-11,DENVER,Near miss,,19.0
+INC-13130,2024-05-18,OAKLAND,Near miss,Moderate,4.5
+INC-13119,2025-05-07,Oakland,Near miss,Low,11.0
+INC-12204,2025-12-13,Oakland,Access violation,Moderate,5.4
+INC-12779,2024-02-25,Phoenix,Near miss,Low,5.8
+INC-11407,2025-04-24,Chicago,Medical aid,Low,12.8
+INC-10886,2024-01-12,Chicago,Access violation,Low,5.3
+INC-13341,2024-08-09,Seattle,Near miss,Low,3.0
+INC-12441,2025-04-23,OAKLAND,Slip or fall,Moderate,12.4
+INC-11794,2024-06-04,Seattle,Near miss,Low,11.4
+INC-12341,2024-12-13, Chicago ,Access violation,Low,9.2
+INC-10585,2024-12-17,Phoenix,Property damage,Low,7.3
+INC-11516,2025-04-09,Boston,Near miss,Low,4.0
+INC-10817,2024-08-25,Dallas,Near miss,Moderate,13.6
+INC-11656,2025-09-15,Dallas,Property damage,Moderate,8.3
+INC-11630,2025-09-18,Chicago DC,Near miss,Low,6.0
+INC-12646,2025-11-11, Dallas ,Slip or fall,High,6.9
+INC-13103,2024-08-17,Dallas DC,Access violation,Moderate,18.0
+INC-11334,2024-05-04,Atlanta,Near miss,Low,6.0
+INC-12046,2024-10-18,DALLAS,Access violation,Low,6.0
+INC-12658,2024-11-12,Denver,Property damage,Moderate,12.1
+INC-11937,2024-06-02,Phoenix,Near miss,Low,6.7
+INC-11679,2024-07-08,Dallas,Slip or fall,Low,14.1
+INC-11787,2024-11-02,Phoenix,Property damage,Low,10.6
+INC-10622,2025-09-09,Oakland,Near miss,Low,5.4
+INC-11013,2024-07-12,Dallas,Near miss,Moderate,16.4
+INC-12369,2025-04-18,Chicago,,Moderate,9.6
+INC-12389,2024-03-25,Dallas,Property damage,,9.7
+INC-13460,2025-07-19,Atlanta,Medical aid,Moderate,5.6
+INC-10726,2024-01-14,Dallas,Property damage,Critical,10.6
+INC-12511,2025-12-24,Dallas,Property damage,Moderate,
+INC-13391,2025-05-26,Phoenix,Near miss,Moderate,12.9
+INC-12010,2025-07-17,PHOENIX,Access violation,Low,13.8
+INC-11566,2024-12-16,Seattle,Theft,Low,15.1
+INC-11739,2025-01-22,Phoenix,Near miss,High,9.9
+INC-13459,2024-01-25,Dallas,Slip or fall,Moderate,9.8
+INC-11423,2025-10-05,Dallas,Near miss,Low,8.9
+INC-11767,2024-12-12,Atlanta,Access violation,Moderate,7.1
+INC-12735,2024-11-28,Dallas,Access violation,Moderate,8.3
+INC-12620,2024-08-04,Phoenix,Access violation,Low,
+INC-11647,2025-12-19,PHOENIX,Near miss,High,10.7
+INC-10620,2024-10-06,Phoenix,,Moderate,16.9
+INC-11306,2024-08-27,Dallas,Property damage,Low,18.3
+INC-11502,2025-04-08,Dallas DC,Property damage,Moderate,10.0
+INC-13508,2024-01-20,Oakland DC,Access violation,Moderate,5.3
+INC-10244,2024-04-23,Seattle,Property damage,Low,6.2
+INC-10101,2025-10-13,Dallas,Theft,Moderate,12.8
+INC-13217,2025-03-11,Phoenix,Property damage,High,3.8
+INC-11744,2024-08-28,Atlanta,Theft,Moderate,7.2
+INC-10696,2024-01-19,Seattle,Access violation,Moderate,7.9
+INC-11511,2025-05-02, Chicago ,Slip or fall,Low,10.7
+INC-11235,2025-04-18,Seattle,Near miss,Moderate,15.3
+INC-11304,2024-04-20,Atlanta,Access violation,Low,10.7
+INC-12244,2025-03-15,Boston,Slip or fall,Moderate,3.3
+INC-10928,2024-08-05,OAKLAND,Access violation,Moderate,5.1
+INC-12246,2025-11-22,Denver,Slip or fall,Low,10.1
+INC-10500,2024-01-24,Dallas,Access violation,Low,13.6
+INC-10250,2024-01-10,Phoenix,Near miss,Low,8.0
+INC-12727,2024-12-02,Phoenix,Slip or fall,Low,4.3
+INC-13138,2025-01-22,Oakland,Medical aid,Low,6.1
+INC-12167,2024-02-03,Phoenix,Access violation,Low,6.4
+INC-10440,2024-07-22,Denver,,Moderate,2.5
+INC-13368,2024-04-20,Chicago,,Low,19.0
+INC-11120,2025-04-27,Oakland,Property damage,Low,8.3
+INC-12971,2024-01-01, Oakland ,Slip or fall,Moderate,4.0
+INC-10230,2025-06-11,Atlanta,Access violation,Moderate,8.3
+INC-12663,2024-10-18,OAKLAND,,Low,8.0
+INC-12241,2025-11-14,Phoenix,Property damage,High,6.0
+INC-11571,2025-04-22,Phoenix,Near miss,Low,7.5
+INC-12695,2024-08-12,Seattle,Near miss,Moderate,2.8
+INC-10013,2025-04-17,Oakland,Slip or fall,High,13.8
+INC-12593,2024-10-11,Oakland,Medical aid,Low,5.1
+INC-10572,2024-07-08,Seattle,Access violation,Moderate,6.5
+INC-11956,2024-02-09,Dallas DC,Near miss,Moderate,10.6
+INC-12230,2024-03-08,Dallas,Access violation,Critical,12.7
+INC-10269,2024-08-04,Phoenix,Property damage,Low,4.6
+INC-13056,2024-04-28,PHOENIX,Slip or fall,High,3.6
+INC-12561,2024-11-23,Oakland,Near miss,Moderate,5.8
+INC-10601,2025-05-29,Seattle,Property damage,Low,2.8
+INC-10083,2025-09-24,Phoenix,Access violation,Low,
+INC-11633,2024-04-30,Phoenix,Near miss,Critical,15.2
+INC-12846,2024-01-22,Phoenix,Property damage,Low,2.4
+INC-13065,2024-03-26,Chicago,Near miss,Low,14.7
+INC-12722,2024-06-09,Boston,Slip or fall,Low,8.4
+INC-10185,2025-11-07,Dallas DC,Slip or fall,Moderate,11.2
+INC-11342,2024-10-25,Phoenix,Near miss,High,6.9
+INC-10685,2024-02-05,Oakland,Access violation,Low,7.8
+INC-13344,2025-09-16,Boston,Near miss,Low,10.7
+INC-11543,2024-09-05,Chicago,Near miss,Low,6.5
+INC-10352,2024-10-16,Phoenix,Access violation,Moderate,1.5
+INC-10783,2025-03-14,Dallas,Theft,Low,15.5
+INC-10708,2024-06-30,Chicago,Theft,Moderate,8.2
+INC-10712,2025-08-21,Boston,Access violation,Moderate,14.8
+INC-11450,2025-08-10,Boston,Access violation,Moderate,7.0
+INC-12388,2024-05-22,Atlanta,Property damage,Low,4.1
+INC-12121,2024-10-21,Chicago,Medical aid,High,8.4
+INC-10553,2025-03-06,Phoenix,Medical aid,Moderate,10.6
+INC-12236,2024-12-27,Phoenix DC,Medical aid,Moderate,11.2
+INC-12463,2024-01-12,Atlanta,Near miss,Critical,8.9
+INC-12580,2025-11-21,Chicago,Access violation,Low,6.7
+INC-12445,2024-04-22,Atlanta,Theft,Moderate,4.5
+INC-13140,2024-03-22,Denver,Access violation,Low,4.8
+INC-12785,2025-09-16,Phoenix,Slip or fall,Moderate,2.5
+INC-11987,2025-01-28,Denver,Property damage,Low,5.5
+INC-12503,2024-07-07,Atlanta,Slip or fall,Low,7.4
+INC-10482,2024-08-14,Atlanta,Medical aid,Low,12.4
+INC-12909,2024-08-16,Oakland,Property damage,Low,8.2
+INC-12641,2025-09-25,Phoenix,Access violation,Moderate,
+INC-12673,2024-02-22,Denver,Slip or fall,Moderate,3.3
+INC-12249,2024-11-14,Chicago,Access violation,Low,7.9
+INC-12433,2024-10-21,SEATTLE,Access violation,Low,4.2
+INC-11900,2024-01-22,Atlanta,Near miss,Low,18.8
+INC-12273,2024-06-12,Seattle,Access violation,Moderate,2.6
+INC-12139,2025-08-16,Phoenix,Slip or fall,High,12.9
+INC-11307,2024-04-08,Denver,Near miss,Moderate,12.3
+INC-10498,2025-06-27,Phoenix,Near miss,High,5.4
+INC-11480,2025-09-29,Phoenix,Near miss,Moderate,6.6
+INC-12699,2024-02-21,Oakland,Medical aid,Moderate,9.7
+INC-10398,2024-09-14,Dallas,Property damage,Moderate,10.3
+INC-10361,2024-02-02,Phoenix,Property damage,Low,7.7
+INC-13068,2024-10-15,Phoenix,Slip or fall,Moderate,6.1
+INC-13031,2024-11-27,Atlanta,Access violation,High,5.3
+INC-10718,2025-01-18,Dallas,Near miss,Moderate,17.6
+INC-10111,2024-10-08,Denver,Property damage,Low,8.0
+INC-12034,2024-07-22,Denver,Slip or fall,Low,3.5
+INC-11078,2025-04-06,Chicago,Near miss,Low,
+INC-10046,2025-09-25,Chicago,Slip or fall,Low,4.0
+INC-12594,2025-01-27,Dallas,Access violation,Low,8.6
+INC-12284,2025-10-17,PHOENIX,Property damage,Low,18.1
+INC-11083,2024-09-02,Chicago,Property damage,Moderate,16.5
+INC-10015,2024-08-30,Seattle,Access violation,Moderate,7.1
+INC-12579,2025-08-21,Phoenix,Theft,Low,6.8
+INC-10598,2024-08-26,CHICAGO,Near miss,Low,7.7
+INC-11192,2024-07-08,Atlanta,Medical aid,Low,11.4
+INC-12897,2025-02-01,Oakland,Access violation,Low,3.3
+INC-13284,2025-05-25, Chicago ,Property damage,Low,9.1
+INC-12017,2024-10-01,Phoenix,Near miss,Low,9.0
+INC-12700,2024-03-20,Phoenix,Near miss,Moderate,3.8
+INC-10119,2024-11-05,CHICAGO,Slip or fall,Moderate,6.5
+INC-11082,2025-05-15,Seattle,Theft,Moderate,6.5
+INC-13375,2024-06-14,Chicago,Access violation,High,7.8
+INC-11037,2024-08-30,Phoenix,Slip or fall,High,4.1
+INC-11208,2025-07-07,Oakland,Near miss,Low,17.8
+INC-10810,2025-09-29,Chicago,Property damage,High,6.0
+INC-11473,2025-01-04,Boston,,Low,3.7
+INC-12169,2025-07-21,Denver,Slip or fall,Low,4.1
+INC-11165,2024-03-20,Seattle DC,Slip or fall,Moderate,7.4
+INC-12820,2025-03-06,Seattle,Theft,Low,10.9
+INC-11985,2025-09-26,Phoenix,Slip or fall,Low,
+INC-11557,2024-06-13,PHOENIX,Near miss,Low,8.5
+INC-11276,2025-07-25,Dallas,Property damage,Low,10.5
+INC-11668,2025-01-10,Seattle,Near miss,Low,8.7
+INC-12994,2024-10-27,DALLAS,Property damage,Low,13.0
+INC-10533,2024-10-25,PHOENIX,Slip or fall,High,3.2
+INC-12559,2025-08-24,Phoenix,Slip or fall,Moderate,6.5
+INC-10824,2025-12-25,Chicago,Near miss,Moderate,2.4
+INC-12073,2025-05-02,Oakland,,Low,5.5
+INC-12448,2024-09-09,Atlanta,Near miss,Low,8.8
+INC-13143,2024-05-14,Atlanta,Slip or fall,Moderate,13.1
+INC-12278,2024-04-29,Dallas,Slip or fall,Low,14.0
+INC-12661,2024-10-29,Chicago,Access violation,Moderate,20.2
+INC-11521,2024-02-20,Chicago,Access violation,Low,6.5
+INC-13040,2024-01-18, Boston ,Medical aid,Moderate,3.7
+INC-11779,2024-09-29, Boston ,,Low,6.4
+INC-13545,2024-06-08,Seattle,,High,9.3
+INC-10483,2024-09-05,Dallas,Medical aid,Low,14.1
+INC-10548,2025-08-06,Denver,Near miss,High,9.2
+INC-13123,2025-11-11,Oakland,Near miss,Moderate,11.5
+INC-12506,2025-06-23,CHICAGO,Slip or fall,Moderate,7.2
+INC-10468,2025-05-27,Denver,Access violation,Moderate,6.3
+INC-12761,2025-02-21,Denver,Access violation,Low,6.1
+INC-11155,2025-09-05,Denver,Slip or fall,Low,3.6
+INC-10524,2025-01-01,Chicago,Near miss,Moderate,10.5
+INC-13187,2024-08-07,Chicago,Access violation,Low,15.0
+INC-13278,2025-05-12,Atlanta,Access violation,Low,10.1
+INC-12279,2024-01-01,Chicago,Access violation,Low,3.1
+INC-11353,2025-10-01,Chicago,Property damage,Moderate,3.0
+INC-12370,2024-04-21,Boston,Near miss,Critical,23.4
+INC-12791,2025-05-23,Chicago,Slip or fall,High,13.0
+INC-12094,2025-07-20,Oakland,Theft,Moderate,8.0
+INC-10809,2024-08-05,Phoenix,Access violation,Moderate,9.7
+INC-11146,2025-03-09,ATLANTA,Access violation,Moderate,4.0
+INC-12860,2025-01-09,Denver,Slip or fall,Low,12.5
+INC-11360,2025-04-29,Phoenix,Property damage,High,7.5
+INC-10698,2025-01-26,Dallas,Access violation,Low,13.1
+INC-12786,2024-04-08,Oakland,Slip or fall,Low,6.3
+INC-11026,2025-11-11,Atlanta,,Moderate,7.3
+INC-12948,2025-01-11,Oakland,Property damage,Moderate,3.6
+INC-11071,2024-04-10,Phoenix DC,Access violation,Critical,3.0
+INC-11262,2025-09-29,Oakland,Access violation,Moderate,8.4
+INC-10612,2025-04-17,Dallas,Slip or fall,Moderate,15.4
+INC-10037,2024-05-08,Seattle,Near miss,Low,4.8
+INC-10790,2025-07-17,Dallas,Medical aid,Low,8.8
+INC-11049,2024-08-16,Oakland,Access violation,Low,15.2
+INC-11160,2025-02-01,Denver,Medical aid,Moderate,6.5
+INC-10690,2025-11-10,Denver,Access violation,Moderate,16.2
+INC-11471,2025-06-05,Dallas,Theft,Low,9.5
+INC-12267,2024-02-08,Atlanta,Medical aid,High,12.9
+INC-11657,2025-07-29,Oakland,Access violation,Moderate,4.9
+INC-10594,2025-02-11,Oakland,Property damage,Low,5.2
+INC-10828,2025-03-07,Denver,Access violation,Moderate,14.0
+INC-12400,2024-07-29,Phoenix,Near miss,High,4.0
+INC-10964,2025-05-05,Chicago,Property damage,Moderate,12.8
+INC-10135,2024-02-06,Seattle,Property damage,Low,20.5
+INC-12413,2025-08-21,ATLANTA,Access violation,,10.2
+INC-13061,2025-10-10,Oakland DC,Property damage,Low,6.3
+INC-10554,2024-04-17,Oakland,Theft,,6.2
+INC-12810,2025-07-22,Chicago DC,Near miss,Moderate,3.2
+INC-10506,2024-11-09,Phoenix,Near miss,High,11.9
+INC-12696,2025-12-25,Seattle,Access violation,Moderate,19.0
+INC-10173,2024-12-11,Denver,Access violation,Low,14.7
+INC-10813,2025-10-16,Seattle,Property damage,Critical,5.1
+INC-13243,2024-10-18,Dallas,Access violation,Low,11.4
+INC-13493,2025-05-26,Denver,Access violation,Low,20.1
+INC-10441,2025-11-22,Dallas,Slip or fall,Moderate,12.3
+INC-11709,2024-01-25,DALLAS,Access violation,Low,
+INC-10374,2024-09-24,Atlanta,Theft,Low,13.7
+INC-13389,2024-07-16,Dallas,Slip or fall,Low,16.9
+INC-11338,2024-03-26,Seattle,Property damage,Critical,6.7
+INC-10970,2025-11-28,DALLAS,Access violation,Low,10.0
+INC-10881,2024-06-10,Phoenix,Near miss,Moderate,8.8
+INC-10691,2024-04-18,Dallas,Slip or fall,Moderate,18.3
+INC-10702,2024-10-04,Dallas,Access violation,Moderate,13.9
+INC-11542,2025-09-27,Dallas,Near miss,Low,9.9
+INC-13078,2025-02-13,Seattle,Slip or fall,Low,7.7
+INC-11729,2025-04-16,Boston,Access violation,Moderate,5.1
+INC-12194,2024-05-28,Phoenix,Theft,Low,5.2
+INC-10307,2024-04-20,Dallas,Theft,Moderate,7.0
+INC-13231,2024-06-29,Oakland,Near miss,Low,9.0
+INC-13113,2024-08-30,Denver DC,Property damage,Moderate,12.4
+INC-10428,2025-03-21,Dallas,Property damage,Low,16.1
+INC-11050,2024-09-11,Dallas,Access violation,Low,11.8
+INC-13430,2024-06-07,Chicago,Near miss,Low,1.7
+INC-12558,2024-06-12,Phoenix,Near miss,Moderate,4.6
+INC-12256,2025-11-13,Seattle,Slip or fall,Moderate,5.4
+INC-11952,2024-06-19, Dallas ,Access violation,Low,10.4
+INC-10077,2025-03-28,Seattle,Access violation,Moderate,4.7
+INC-11868,2025-07-25,Seattle DC,Medical aid,Low,11.7
+INC-12642,2024-10-15,Atlanta,Slip or fall,Low,4.8
+INC-12265,2024-10-16,Atlanta,Property damage,Moderate,5.9
+INC-13281,2024-03-05,CHICAGO,Near miss,Low,
+INC-11969,2024-12-28,Denver DC,Access violation,Low,3.1
+INC-10897,2025-06-12,Chicago,Near miss,Moderate,7.1
+INC-13228,2024-08-05,Denver,Access violation,Critical,14.2
+INC-10536,2025-06-29,Atlanta,Access violation,Moderate,6.5
+INC-12843,2024-04-15,Chicago,Property damage,Low,5.5
+INC-12104,2025-11-20,Dallas,Slip or fall,High,8.9
+INC-12459,2024-10-30,Phoenix,Slip or fall,Low,18.5
+INC-13227,2025-10-14,Chicago,Near miss,Moderate,10.9
+INC-11884,2025-04-21,Chicago,Property damage,Low,7.9
+INC-11269,2025-04-30,Phoenix,Near miss,Moderate,3.4
+INC-11826,2025-11-15,Atlanta,Access violation,Low,8.2
+INC-13427,2025-10-11,Seattle,Access violation,Low,
+INC-10382,2024-09-09,Denver,Property damage,Moderate,5.5
+INC-12688,2025-05-08,Atlanta,Medical aid,Low,13.7
+INC-11959,2024-11-25,Atlanta,Near miss,Moderate,7.3
+INC-12751,2024-08-03,Dallas,Near miss,Low,8.3
+INC-12665,2024-04-18, Phoenix ,Near miss,Low,9.0
+INC-10755,2024-12-27,Seattle,Near miss,Moderate,3.8
+INC-12402,2024-05-16,Oakland,Near miss,Low,3.3
+INC-12376,2025-11-13,Seattle,Access violation,High,4.4
+INC-10582,2024-09-15,Dallas,Access violation,Moderate,14.1
+INC-12108,2025-05-10,Seattle,Access violation,Low,7.7
+INC-11558,2024-03-26,Oakland,Slip or fall,High,9.2
+INC-11098,2024-05-29,Seattle,Slip or fall,Moderate,7.1
+INC-12759,2024-05-20,Dallas,Property damage,Low,15.2
+INC-11901,2024-05-04,Dallas,Property damage,Moderate,23.8
+INC-10443,2024-10-19,Atlanta,Theft,High,7.6
+INC-11604,2024-02-04,Oakland,Near miss,Moderate,8.9
+INC-12626,2024-03-20,Chicago,Near miss,Moderate,4.3
+INC-11864,2024-06-04,Dallas,Theft,Low,16.0
+INC-13112,2024-08-26,Atlanta,Access violation,Low,7.7
+INC-12730,2024-02-08,Phoenix,Access violation,Low,6.8
+INC-12709,2024-01-18,Denver,Medical aid,Low,5.3
+INC-11720,2025-06-10,Chicago,Theft,High,18.6
+INC-10528,2025-01-23,Dallas,Property damage,,10.8
+INC-13088,2024-04-15,Boston,Slip or fall,High,7.1
+INC-11731,2024-05-15,DENVER,Near miss,Low,
+INC-11640,2024-11-14,Chicago DC,Near miss,Moderate,7.1
+INC-10160,2025-01-29,Atlanta,Property damage,,9.8
+INC-12789,2024-08-13,Dallas,Near miss,Low,6.3
+INC-13412,2025-06-01,Denver,Access violation,Moderate,7.3
+INC-13439,2024-03-05,Dallas,Near miss,Low,19.5
+INC-11676,2024-01-23,Denver,Property damage,Low,7.7
+INC-11703,2024-02-24,Phoenix,Access violation,Moderate,6.5
+INC-13149,2025-06-05,SEATTLE,Near miss,Low,4.9
+INC-10820,2025-06-05, Boston ,Theft,Moderate,16.3
+INC-13458,2025-01-01,Phoenix,Access violation,Low,13.0
+INC-11672,2024-01-24,Atlanta,Access violation,Low,3.3
+INC-12350,2025-07-04,Dallas,Slip or fall,Moderate,
+INC-11576,2024-10-20,Dallas,Access violation,Low,7.4
+INC-11413,2025-03-29,Phoenix,Property damage,Low,15.6
+INC-11059,2024-09-02,Atlanta,Access violation,High,16.4
+INC-10243,2024-12-29,Dallas,Access violation,Low,7.2
+INC-12390,2024-01-07,Boston,Access violation,High,9.3
+INC-12516,2024-02-02,ATLANTA,Slip or fall,Moderate,4.5
+INC-11352,2025-10-16,Atlanta,Theft,Moderate,5.2
+INC-11547,2025-12-03,Dallas,Access violation,Low,12.7
+INC-12416,2024-06-25,CHICAGO,Medical aid,Moderate,13.0
+INC-11074,2025-07-19,Chicago DC,Medical aid,Moderate,7.9
+INC-12025,2025-12-22,Chicago,Near miss,Moderate,7.3
+INC-10833,2024-09-04,Denver,Access violation,Low,6.3
+INC-10229,2025-01-23,Chicago DC,Slip or fall,Low,8.6
+INC-12662,2025-04-30,Phoenix,Medical aid,Low,11.5
+INC-11717,2024-03-19,Atlanta,Property damage,Moderate,7.4
+INC-13084,2025-12-16, Atlanta ,Property damage,Low,11.8
+INC-10166,2024-04-12,Dallas,Slip or fall,Low,6.4
+INC-11141,2024-10-31,Atlanta,Access violation,Moderate,11.2
+INC-11094,2024-05-11,Denver,Theft,Moderate,6.2
+INC-11762,2025-01-15,Chicago,Medical aid,Moderate,10.3
+INC-12398,2025-11-18,Dallas,Near miss,Low,6.5
+INC-12442,2025-10-21,Phoenix,Theft,Moderate,6.6
+INC-11090,2024-12-20,Oakland,Medical aid,Moderate,12.7
+INC-11923,2024-02-01,Phoenix,Slip or fall,Low,4.4
+INC-10492,2025-02-27,Oakland,Medical aid,High,12.4
+INC-10340,2024-05-26,Boston,Medical aid,Moderate,9.5
+INC-10915,2024-08-31,Seattle,Slip or fall,Low,9.8
+INC-11201,2025-08-31, Phoenix ,Access violation,Low,4.6
+INC-11466,2024-02-16,Dallas,Slip or fall,Low,9.6
+INC-11283,2025-10-30,Phoenix,Slip or fall,Moderate,8.7
+INC-10856,2024-04-25,Phoenix,Property damage,Low,5.3
+INC-10562,2025-10-15,Denver,Property damage,Moderate,3.3
+INC-11112,2025-05-02,Seattle,Near miss,Low,12.8
+INC-12919,2025-08-20,Phoenix,Access violation,Low,1.5
+INC-11288,2025-09-08,Dallas,Access violation,High,9.7
+INC-10745,2024-04-30,Chicago,Access violation,Low,8.3
+INC-12091,2024-05-16,Oakland,Access violation,Low,2.4
+INC-11317,2025-10-25,Dallas,Theft,Low,14.0
+INC-12182,2024-11-04,Denver,Slip or fall,Low,12.5
+INC-12570,2024-01-20,Chicago,Access violation,Low,3.0
+INC-10451,2024-10-12,Denver,Near miss,Moderate,
+INC-10461,2024-09-03,Phoenix,Property damage,Moderate,5.9
+INC-13269,2024-12-23,Phoenix,Access violation,Moderate,14.8
+INC-13340,2025-08-16,Atlanta,Medical aid,Low,10.4
+INC-10978,2024-06-04, Denver ,Slip or fall,Moderate,5.9
+INC-13074,2025-03-08,Oakland,Near miss,High,9.0
+INC-13425,2024-05-15,Oakland,Property damage,Low,9.8
+INC-10863,2024-05-13,Chicago,Medical aid,Moderate,4.3
+INC-10838,2025-01-05,Dallas,Near miss,Low,9.2
+INC-12382,2024-07-28,Phoenix,Property damage,Low,9.9
+INC-11581,2024-12-21,Chicago,Slip or fall,Critical,19.3
+INC-10768,2024-05-27,Dallas,Slip or fall,Moderate,7.2
+INC-10063,2024-07-11,OAKLAND,Property damage,Moderate,10.8
+INC-10635,2025-03-29,Oakland,Slip or fall,Low,1.6
+INC-11541,2025-02-12,Atlanta DC,Property damage,Low,7.3
+INC-13110,2025-06-05,Chicago,Slip or fall,Low,13.1
+INC-10138,2025-10-31,Dallas,Access violation,Moderate,14.1
+INC-12589,2025-08-16,Denver,Property damage,Moderate,5.4
+INC-11911,2024-02-07, Chicago ,Slip or fall,Moderate,7.4
+INC-10089,2025-04-21,Phoenix,Near miss,Moderate,5.4
+INC-12345,2024-01-23,Phoenix,Access violation,Low,14.2
+INC-13360,2025-07-28,Boston,Access violation,Low,5.0
+INC-13092,2025-04-25,Boston,Theft,Low,11.0
+INC-13249,2025-03-01,Atlanta,Property damage,High,6.0
+INC-10093,2024-03-09,Phoenix,Access violation,Moderate,8.4
+INC-12021,2024-12-21,Dallas DC,Slip or fall,Low,10.4
+INC-10792,2025-09-12,OAKLAND,Access violation,Low,4.4
+INC-12844,2025-12-21,Atlanta,Near miss,High,4.0
+INC-10678,2025-04-06,Atlanta,,Moderate,6.6
+INC-13340,2025-08-16,Atlanta,Medical aid,Low,10.4
+INC-12052,2024-05-20,Chicago,Access violation,High,5.1
+INC-11457,2024-04-01,Dallas,Property damage,Low,10.2
+INC-12550,2025-09-16,Boston,Access violation,Moderate,11.1
+INC-10756,2024-12-26,Phoenix,Medical aid,Moderate,
+INC-13258,2025-05-28,Oakland,Access violation,High,6.6
+INC-11270,2024-04-14,Chicago,Slip or fall,Low,9.5
+INC-10750,2024-11-27,Atlanta,Access violation,,15.7
+INC-13010,2024-04-08,Atlanta,Access violation,Moderate,10.1
+INC-13177,2025-04-12,Phoenix DC,Slip or fall,Moderate,11.8
+INC-10644,2024-07-12,Dallas,Medical aid,Moderate,17.7
+INC-10356,2025-04-20,Dallas,Access violation,Low,11.1
+INC-12941,2024-04-17, Atlanta ,Access violation,Moderate,8.6
+INC-10534,2024-09-18,Boston,Property damage,High,3.4
+INC-13309,2024-09-17,Chicago,Theft,Low,10.9
+INC-10242,2025-08-12, Chicago ,Slip or fall,Moderate,4.0
+INC-13134,2024-02-12,Denver,Property damage,Low,10.2
+INC-12467,2025-07-16, Seattle ,Slip or fall,High,10.2
+INC-12327,2024-04-12,Denver DC,Access violation,Moderate,6.1
+INC-12480,2025-08-10, Phoenix ,Property damage,Low,4.3
+INC-12132,2024-01-02,Dallas,Access violation,Moderate,12.6
+INC-13550,2024-09-11,Dallas,Property damage,Low,
+INC-10478,2024-09-14,Boston,Slip or fall,Moderate,
+INC-10330,2025-05-26, Denver ,Property damage,Low,4.5
+INC-10187,2025-01-01, Boston ,Medical aid,Critical,3.5
+INC-11249,2024-09-01,Dallas,Near miss,Moderate,14.5
+INC-13578,2025-01-12,Atlanta,Medical aid,Low,17.1
+INC-11845,2024-04-09,Dallas DC,Medical aid,High,12.9
+INC-11572,2024-01-18,Denver,Medical aid,Moderate,9.4
+INC-12070,2024-11-17,Seattle,Slip or fall,Low,8.3
+INC-10253,2024-05-28,Chicago,Slip or fall,Low,6.5
+INC-12305,2025-04-07,Phoenix,Near miss,Critical,2.3
+INC-12002,2025-06-23,Oakland,Access violation,Moderate,
+INC-11836,2024-01-25,Dallas,Near miss,Moderate,
+INC-10432,2024-06-18,Denver DC,Near miss,Low,4.9
+INC-10401,2024-12-14,Boston,Slip or fall,Low,23.5
+INC-10816,2024-10-18,Boston,Property damage,Low,3.4
+INC-13233,2024-06-23,Oakland,,Low,2.7
+INC-13410,2024-10-04,Phoenix,Property damage,High,5.8
+INC-12951,2024-11-06,Boston,Theft,Low,9.7
+INC-11035,2024-04-05, Atlanta ,Property damage,Low,
+INC-12847,2025-08-17,Oakland,Near miss,High,3.8
+INC-12201,2024-01-21,Phoenix,Property damage,Low,10.4
+INC-10231,2024-12-01,Phoenix,Slip or fall,Moderate,
+INC-12590,2024-04-13,Dallas,Theft,Low,8.6
+INC-13145,2024-01-11,Denver,Slip or fall,Critical,5.3
+INC-12089,2024-09-29,Oakland,Access violation,Moderate,1.5
+INC-11896,2024-10-26,Boston,Theft,Low,6.7
+INC-12616,2025-11-02,Seattle,Access violation,Moderate,10.2
+INC-10121,2024-01-09,Chicago,Theft,Critical,6.4
+INC-11365,2025-06-08,Chicago,Medical aid,Low,7.2
+INC-10050,2025-11-17,Chicago,Slip or fall,Moderate,7.5
+INC-12826,2024-04-04,Boston,Access violation,Moderate,4.3
+INC-13443,2024-04-22,Dallas,Slip or fall,Low,13.9
+INC-11335,2025-04-29,Dallas,Theft,Moderate,12.4
+INC-12298,2025-11-05,Phoenix,Near miss,,19.6
+INC-10561,2024-12-20,Phoenix,Slip or fall,Low,8.9
+INC-10447,2025-06-19,Denver,Property damage,Moderate,5.5
+INC-12689,2025-08-02,Seattle,Theft,Low,5.2
+INC-10668,2024-07-27,Boston,Medical aid,Low,13.5
+INC-12799,2025-07-07,Boston,Slip or fall,Low,3.9
+INC-10241,2025-01-30,Phoenix DC,Near miss,High,11.7
+INC-12360,2024-12-23,Boston,Near miss,Low,11.5
+INC-12943,2025-05-19,Oakland,Slip or fall,Low,4.4
+INC-13308,2025-09-23,Atlanta,Slip or fall,Moderate,10.1
+INC-11596,2024-06-02, Dallas ,Access violation,Moderate,5.6
+INC-11265,2024-12-18,Dallas,Near miss,Low,12.0
+INC-11941,2024-04-21, Seattle ,Theft,Moderate,10.4
+INC-13133,2025-11-11,Atlanta,Property damage,Moderate,10.1
+INC-10085,2025-08-30,Boston,Property damage,Low,10.0
+INC-11962,2024-11-18,Seattle,Access violation,Moderate,7.0
+INC-12269,2024-06-21,Phoenix,Medical aid,Moderate,6.4
+INC-12706,2025-02-27,Denver,Theft,Moderate,19.0
+INC-12932,2025-07-12,Dallas,,Moderate,8.0
+INC-11883,2025-09-16, Atlanta ,Access violation,Low,10.2
+INC-10149,2025-05-25,Chicago,Access violation,Moderate,4.3
+INC-10959,2025-03-01,OAKLAND,Property damage,Low,
+INC-13004,2025-06-04,Seattle DC,Property damage,High,15.8
+INC-12136,2024-11-25,Chicago,Theft,Low,15.0
+INC-10140,2024-05-30,Chicago,Access violation,Low,5.5
+INC-10948,2024-08-21,Atlanta,Near miss,Low,5.9
+INC-10767,2025-10-01, Oakland ,Property damage,High,2.0
+INC-10016,2025-03-23,Dallas,Access violation,Low,8.2
+INC-10593,2024-08-01,Phoenix,Access violation,Low,12.0
+INC-11370,2025-04-30,Denver,Property damage,Moderate,4.4
+INC-13250,2025-09-23,Oakland,Near miss,Low,4.1
+INC-12816,2025-09-16,Chicago,Near miss,Low,9.9
+INC-12258,2025-05-12,Dallas,Theft,Low,6.0
+INC-10743,2025-05-04,Dallas,Near miss,Low,5.8
+INC-10236,2025-10-08,Atlanta,Theft,Low,12.8
+INC-13317,2024-08-30,Atlanta,Slip or fall,Moderate,9.5
+INC-10341,2025-04-14,Chicago,Property damage,Low,8.6
+INC-10735,2025-04-11,Oakland,Access violation,Low,6.1
+INC-10608,2024-03-25,Seattle,Access violation,Low,15.6
+INC-10150,2025-09-02,Dallas,Near miss,,15.7
+INC-11933,2025-09-05,Denver,Slip or fall,High,9.9
+INC-11508,2024-02-03,Denver,Near miss,Low,13.3
+INC-13275,2025-01-26,Phoenix,Theft,Moderate,11.7
+INC-12062,2024-09-04,Phoenix DC,Near miss,Moderate,8.3
+INC-10409,2025-09-14,Seattle,Medical aid,Low,13.5
+INC-12083,2025-06-02,Denver,Medical aid,Moderate,6.6
+INC-10056,2025-02-04,DALLAS,Property damage,Moderate,8.0
+INC-13494,2025-08-20,Phoenix,Access violation,High,2.6
+INC-11227,2024-04-01,Seattle,Near miss,Low,2.9
+INC-12682,2024-07-27,Oakland DC,Slip or fall,Moderate,5.3
+INC-13496,2024-04-12,Denver,Slip or fall,Low,6.8
+INC-11772,2025-08-30,Denver,Near miss,Low,9.7
+INC-11465,2025-12-12,Chicago,Slip or fall,Moderate,3.3
+INC-10179,2025-10-01,Oakland,Slip or fall,Low,4.8
+INC-13467,2024-05-14,Boston,Property damage,Low,3.4
+INC-12533,2025-03-24,Dallas,,Low,11.0
+INC-12099,2024-06-28,Dallas,Slip or fall,High,14.2
+INC-13087,2025-03-16,Dallas,Near miss,Moderate,12.3
+INC-11010,2025-06-04,Dallas,Theft,Low,11.9
+INC-12424,2024-11-17, Oakland ,Near miss,High,3.1
+INC-13225,2024-08-10,Seattle,Theft,Moderate,6.8
+INC-11714,2024-01-31,CHICAGO,Medical aid,Low,7.7
+INC-12565,2024-03-29,Dallas DC,Theft,Low,11.7
+INC-11997,2025-05-29,Denver,Property damage,Low,17.8
+INC-10786,2025-12-26,Chicago,Slip or fall,Low,7.4
+INC-12238,2025-12-30,Oakland,Near miss,Low,
+INC-10350,2024-02-03,Seattle,Access violation,Low,13.7
+INC-11070,2025-08-20,Atlanta,Medical aid,High,9.2
+INC-10405,2025-06-29,Seattle,Slip or fall,Critical,3.8
+INC-10412,2025-11-29,Oakland,Access violation,Low,10.1
+INC-11982,2025-10-31,Chicago,Near miss,Moderate,8.2
+INC-11846,2024-09-04,Chicago,Slip or fall,Low,10.1
+INC-11689,2024-08-17,Atlanta,Property damage,Low,10.2
+INC-13066,2025-11-15,Phoenix,Slip or fall,High,7.7
+INC-11599,2024-03-28,Atlanta,Property damage,Moderate,3.6
+INC-11072,2024-08-05,Dallas,Property damage,Moderate,16.2
+INC-13440,2025-10-07,Oakland,Slip or fall,Low,5.2
+INC-10088,2025-09-18,Chicago,Near miss,Moderate,6.6
+INC-12657,2024-10-01,ATLANTA,Property damage,Moderate,7.9
+INC-12045,2024-09-06,Phoenix,Property damage,Moderate,5.6
+INC-11183,2025-01-08,Dallas,Near miss,High,7.4
+INC-10952,2025-10-09,Oakland,Slip or fall,Moderate,5.8
+INC-13318,2025-04-23,Atlanta,Access violation,High,7.9
+INC-10366,2025-08-24,Chicago,Access violation,,7.4
+INC-13157,2024-11-02,Dallas,Theft,High,
+INC-12977,2024-12-29,Chicago,Slip or fall,Moderate,7.3
+INC-10335,2025-05-31,Chicago,Theft,Low,8.3
+INC-10869,2025-04-30,Atlanta,Access violation,Moderate,6.1
+INC-11867,2025-12-05,Atlanta,Access violation,Low,9.9
+INC-10658,2025-01-15, Dallas ,Slip or fall,High,8.5
+INC-10191,2024-03-08,Oakland,Property damage,High,5.9
+INC-12999,2024-06-23,Dallas,Access violation,Moderate,7.1
+INC-11575,2024-06-03,Dallas DC,Access violation,Low,13.7
+INC-10986,2025-02-04,Phoenix,Near miss,High,5.2
+INC-11844,2025-07-08,Phoenix,Near miss,Low,3.3
+INC-13152,2024-02-15,Atlanta,Property damage,High,8.6
+INC-10920,2025-03-24,Phoenix,Near miss,Low,5.6
+INC-12760,2024-02-11,Dallas,Near miss,High,10.6
+INC-13336,2024-04-23,Dallas,Near miss,High,8.3
+INC-10005,2025-06-07,Phoenix,,Moderate,10.2
+INC-11220,2025-10-05, Atlanta ,Access violation,Moderate,6.4
+INC-12051,2024-11-30,Oakland,Property damage,Low,18.4
+INC-11818,2025-12-12,Phoenix,Medical aid,Low,21.6
+INC-11210,2025-10-01,Phoenix,Near miss,Low,9.6
+INC-12036,2025-12-11,Chicago,Near miss,Moderate,8.8
+INC-10343,2025-04-14,Dallas DC,Theft,Moderate,
+INC-12067,2024-09-16,Dallas,Property damage,Moderate,21.2
+INC-13378,2024-12-13, Chicago ,Slip or fall,High,
+INC-12772,2024-07-18,Boston,Medical aid,Moderate,5.9
+INC-10860,2025-08-15,Atlanta,Property damage,,6.0
+INC-10507,2025-11-23,Dallas,Slip or fall,Low,14.0
+INC-12676,2024-10-28,Seattle,Property damage,Moderate,5.2
+INC-10861,2024-03-10,Dallas,Property damage,High,14.1
+INC-11609,2024-12-11,Oakland,Slip or fall,Low,7.7
+INC-12804,2025-12-29,Denver DC,Theft,Low,5.7
+INC-12559,2025-08-24,Phoenix,Slip or fall,Moderate,6.5
+INC-12926,2024-02-11,Atlanta,Slip or fall,Moderate,8.0
+INC-11161,2024-07-21,Seattle,Near miss,Moderate,9.1
+INC-10022,2024-12-07,Denver,Property damage,Low,3.2
+INC-12908,2024-07-14,Oakland,Slip or fall,High,8.5
+INC-12024,2024-01-13,Oakland,Near miss,Low,
+INC-10112,2024-11-24,Chicago,Near miss,Low,18.4
+INC-10746,2024-08-14,Dallas DC,Near miss,Moderate,7.5
+INC-11561,2025-03-21, Phoenix ,Slip or fall,Low,4.4
+INC-12530,2025-07-03,Phoenix,Slip or fall,Low,12.2
+INC-10411,2024-06-13,Seattle,Slip or fall,Low,2.7
+INC-10009,2025-03-24,Dallas,Medical aid,High,7.5
+INC-11376,2024-06-30,Phoenix,Slip or fall,Moderate,7.5
+INC-10632,2024-10-19,Oakland,Slip or fall,Moderate,13.6
+INC-12356,2024-06-19,Oakland,Near miss,Low,19.8
+INC-12115,2025-05-16,Atlanta,,Low,6.1
+INC-10851,2025-05-28,Phoenix,Access violation,Moderate,7.0
+INC-12513,2024-08-09,Oakland,Near miss,Low,7.6
+INC-10934,2025-12-06,Chicago DC,Access violation,Moderate,10.8
+INC-11716,2024-08-30,Chicago,Near miss,Low,10.6
+INC-11337,2024-07-22,Dallas,Access violation,Low,12.0
+INC-11598,2024-09-21,Boston,Property damage,High,4.0
+INC-12183,2025-06-09,Oakland,Slip or fall,Low,6.3
+INC-12592,2024-01-17,Dallas,Slip or fall,Moderate,24.0
+INC-13563,2025-02-23,Phoenix DC,Access violation,Moderate,16.4
+INC-13038,2024-09-10,Chicago,Access violation,Moderate,4.2
+INC-12465,2024-10-23,Denver DC,Slip or fall,Low,2.7
+INC-10122,2025-05-07,Seattle,Property damage,Moderate,6.8
+INC-12003,2025-04-28,Chicago,Slip or fall,Moderate,8.1
+INC-12917,2025-09-10,Boston,Near miss,Moderate,4.8
+INC-10098,2024-05-23,Oakland,Medical aid,Low,26.6
+INC-11699,2025-07-19,Seattle,Slip or fall,Low,13.9
+INC-10178,2025-01-02,Oakland,Medical aid,Moderate,9.4
+INC-12098,2025-11-13,Atlanta,Property damage,Low,8.1
+INC-12973,2024-04-17,Atlanta,Access violation,Moderate,9.6
+INC-13214,2024-11-24,ATLANTA,Access violation,,14.1
+INC-10757,2024-07-17,Atlanta,Access violation,Low,8.3
+INC-11518,2025-07-29,Oakland,Medical aid,Low,6.7
+INC-11289,2025-09-10,Phoenix,Access violation,Low,14.1
+INC-12881,2024-06-03,Denver,Access violation,Low,10.9
+INC-12372,2025-09-28,Chicago,Theft,Moderate,6.4
+INC-11196,2024-05-03,Phoenix DC,Access violation,Low,3.1
+INC-13064,2025-02-15,Chicago,Theft,,4.2
+INC-10092,2024-07-30,Denver,Near miss,Moderate,6.8
+INC-10276,2024-08-24,Seattle,Access violation,Low,14.0
+INC-10914,2024-08-06,Phoenix,Access violation,Low,7.4
+INC-11514,2025-06-20,Seattle,Access violation,Low,7.7
+INC-10471,2024-06-08,Dallas,Slip or fall,Moderate,20.0
+INC-11951,2024-06-04,Boston,Access violation,Moderate,3.2
+INC-10880,2024-04-16,Oakland,Property damage,Low,10.8
+INC-10724,2025-07-26,Seattle,Theft,Moderate,4.1
+INC-11892,2024-09-19,Dallas,Access violation,Low,15.9
+INC-10027,2025-10-23, Phoenix ,Access violation,Low,14.1
+INC-10426,2025-02-04, Seattle ,Access violation,Low,3.9
+INC-10549,2025-01-25,Chicago,Property damage,Low,3.9
+INC-11926,2025-02-26,Oakland,Access violation,Low,7.8
+INC-10984,2025-07-27,Phoenix,Near miss,Low,4.6
+INC-11724,2025-06-15,Dallas,Near miss,Low,9.2
+INC-13549,2024-10-10,Oakland,Slip or fall,Moderate,12.6
+INC-10394,2024-05-19,Phoenix,Medical aid,Moderate,4.4
+INC-10416,2024-04-12,Atlanta,Theft,Moderate,5.1
+INC-12431,2025-06-05,Chicago,Near miss,Moderate,6.5
+INC-10128,2025-06-14, Atlanta ,Property damage,Moderate,9.7
+INC-13402,2024-10-16,Dallas,Property damage,Moderate,8.4
+INC-10189,2024-02-20,Dallas,Slip or fall,High,21.0
+INC-11351,2024-09-12,Chicago,Access violation,High,2.2
+INC-11548,2024-06-16,Atlanta,Access violation,Low,6.3
+INC-12047,2024-02-09,Atlanta,Slip or fall,Moderate,12.6
+INC-10842,2025-09-24,Atlanta,Access violation,Critical,6.8
+INC-10008,2024-05-07,Atlanta,Slip or fall,High,11.1
+INC-12219,2025-08-31,Phoenix,Access violation,Moderate,19.9
+INC-11404,2025-01-18,Atlanta,Theft,Moderate,8.4
+INC-12632,2024-02-09,Chicago,Access violation,Low,10.7
+INC-11777,2024-10-09,Chicago,Slip or fall,Moderate,5.4
+INC-12037,2025-06-20,Dallas,Access violation,Moderate,10.7
+INC-12739,2024-01-06,Oakland,Property damage,Low,3.7
+INC-13076,2024-06-14,Dallas,Property damage,Low,16.0
+INC-12102,2024-05-25,Phoenix,Slip or fall,,5.9
+INC-12583,2025-10-01,Denver,Slip or fall,Critical,2.7
+INC-12836,2025-08-16,Denver,Near miss,Low,7.3
+INC-11273,2025-11-13,Dallas,Near miss,Low,13.8
+INC-12072,2024-01-23,Boston,Access violation,Low,5.0
+INC-12338,2024-04-28,Dallas,Near miss,Moderate,13.1
+INC-12691,2024-03-13,ATLANTA,Property damage,Low,12.5
+INC-10465,2024-05-21,ATLANTA,Slip or fall,Moderate,13.2
+INC-12117,2024-02-26,Phoenix,Access violation,Low,8.3
+INC-11133,2024-06-11,Denver,Access violation,Low,4.8
+INC-11721,2024-02-03,CHICAGO,Slip or fall,Low,19.2
+INC-11143,2024-08-31,Chicago,Property damage,Moderate,4.8
+INC-11590,2025-08-09,Dallas,Access violation,High,10.3
+INC-12312,2025-09-22,Boston,Near miss,Low,4.7
+INC-10118,2025-10-28,Denver,Property damage,Moderate,3.3
+INC-10205,2025-11-11, Denver ,Property damage,Critical,5.2
+INC-12428,2025-04-14,Atlanta,Slip or fall,Low,7.0
+INC-10306,2024-04-29,Atlanta DC,Property damage,Moderate,3.3
+INC-12912,2024-03-21,Denver,Near miss,Low,7.2
+INC-12748,2024-05-22,Atlanta,Theft,Low,7.1
+INC-12519,2024-10-20,Oakland,Access violation,Moderate,9.4
+INC-12968,2025-11-15,Oakland,Theft,Moderate,12.0
+INC-11301,2024-08-21,Oakland,Slip or fall,Low,3.6
+INC-10515,2025-12-07,Boston DC,Theft,Low,20.0
+INC-11552,2024-10-15,Atlanta,Near miss,Moderate,10.8
+INC-12457,2024-06-08,Boston,Access violation,Low,4.6
+INC-10710,2025-11-06,Atlanta,Access violation,Low,14.1
+INC-12887,2025-10-08,Dallas,Medical aid,Low,15.6
+INC-10684,2025-07-13,Dallas,Slip or fall,Moderate,15.5
+INC-11490,2025-03-29,Phoenix,Property damage,Low,3.8
+INC-11253,2025-11-01,Seattle,Slip or fall,Low,9.5
+INC-10329,2025-12-11,Phoenix,Near miss,Low,4.0
+INC-10694,2024-04-18,Dallas,Near miss,Low,22.7
+INC-12622,2025-01-17,Boston,Medical aid,Low,3.1
+INC-10976,2024-05-01,Chicago,Theft,Low,6.8
+INC-11528,2025-05-31,Phoenix,Property damage,High,3.9
+INC-10268,2025-02-15,Phoenix,Near miss,Low,4.1
+INC-10971,2024-11-20,Boston DC,Slip or fall,Low,9.4
+INC-10132,2024-12-29,Denver,Access violation,Moderate,5.3
+INC-12736,2024-01-25,Atlanta,Access violation,Low,11.4
+INC-12853,2024-04-02,Chicago,Access violation,Moderate,6.7
+INC-12958,2024-11-08,Dallas,Near miss,Low,10.6
+INC-10705,2025-02-09,Chicago,Medical aid,Moderate,3.6
+INC-11005,2024-08-16, Oakland ,Access violation,Moderate,5.2
+INC-12245,2024-05-25,Dallas,Property damage,High,14.9
+INC-10682,2025-05-11,Seattle,Theft,Moderate,6.6
+INC-11958,2025-12-28,Phoenix,Near miss,Moderate,4.6
+INC-10595,2024-03-19,Phoenix,Access violation,Low,18.7
+INC-11420,2024-09-15,Phoenix,Slip or fall,Low,
+INC-11067,2025-01-31,Seattle,Medical aid,Low,3.1
+INC-13313,2024-04-30,Seattle,Near miss,Low,8.6
+INC-10669,2024-06-18,Dallas,Near miss,Low,7.5
+INC-12755,2024-11-19,Seattle,Slip or fall,Low,5.1
+INC-10105,2024-08-06,Oakland,Access violation,Low,4.7
+INC-10294,2025-08-31,Phoenix,Theft,High,7.7
+INC-13016,2025-12-18,Boston,Near miss,Moderate,5.5
+INC-12377,2024-12-04,Seattle,Property damage,,3.3
+INC-12522,2025-02-10,Chicago,Access violation,Moderate,6.1
+INC-12375,2025-08-06,Phoenix,Near miss,High,6.0
+INC-12683,2024-11-19,Seattle DC,Access violation,Low,7.8
+INC-11154,2025-12-05,Atlanta,Property damage,Moderate,8.1
+INC-10748,2025-03-01,Phoenix,Slip or fall,High,2.5
+INC-11953,2025-11-21,Chicago,Access violation,,7.8
+INC-11257,2025-08-06,Chicago,Medical aid,Moderate,5.0
+INC-10404,2025-02-04,Atlanta,Medical aid,Moderate,9.2
+INC-13210,2025-02-27,Seattle,Access violation,Low,6.3
+INC-13478,2024-01-26,Chicago,Slip or fall,Low,4.8
+INC-11940,2025-03-03,Seattle,Property damage,Low,17.5
+INC-11403,2024-10-30,Denver,Access violation,Critical,15.3
+INC-11298,2025-12-30,SEATTLE,Theft,Moderate,10.3
+INC-12012,2024-12-28,Seattle,Near miss,Low,5.9
+INC-10858,2025-07-26,Dallas,Near miss,Moderate,6.2
+INC-12710,2024-07-18,Phoenix,Theft,Low,9.2
+INC-12981,2025-02-02,Oakland,Medical aid,Low,9.2
+INC-13203,2024-07-27,Chicago,Slip or fall,Low,7.9
+INC-10575,2024-04-17, Dallas ,Slip or fall,Low,11.3
+INC-11303,2025-09-17,Chicago,Near miss,Low,5.3
+INC-11497,2025-03-19,Phoenix,Access violation,Low,2.2
+INC-11513,2025-11-22,Chicago,Theft,Low,5.7
+INC-13273,2024-03-26, Phoenix ,Theft,Moderate,7.0
+INC-13595,2024-10-14,DALLAS,Access violation,Low,9.4
+INC-12152,2025-09-24,Dallas,Slip or fall,Low,8.9
+INC-13272,2025-01-12, Chicago ,Near miss,Low,7.2
+INC-13241,2025-07-06,Dallas,Property damage,Low,13.8
+INC-12861,2025-05-12,Chicago,Near miss,Moderate,6.5
+INC-12610,2024-02-10,Atlanta,Slip or fall,Moderate,9.2
+INC-12311,2024-11-07,Denver,Slip or fall,,10.7
+INC-11272,2024-07-23,Boston,Near miss,Low,9.6
+INC-12373,2025-07-18,Atlanta,Medical aid,Moderate,12.9
+INC-13369,2025-05-25,Dallas,Access violation,Low,10.2
+INC-12648,2025-03-04,Dallas,Medical aid,Moderate,18.0
+INC-10989,2024-01-17,Chicago,Property damage,Moderate,14.7
+INC-12053,2025-02-18,Atlanta,Slip or fall,Moderate,10.9
+INC-12295,2025-01-17,Denver,Medical aid,Moderate,4.8
+INC-12430,2024-06-18,Phoenix,Access violation,Moderate,11.1
+INC-13570,2024-03-06,Dallas,Access violation,Moderate,26.1
+INC-12985,2024-01-26,Boston DC,Access violation,Moderate,14.5
+INC-10278,2025-04-25,Seattle DC,Slip or fall,Moderate,16.6
+INC-12471,2025-03-23,Boston,Slip or fall,Low,17.9
+INC-13538,2024-06-16,Dallas,Access violation,Low,12.3
+INC-12189,2024-06-20,Chicago,Near miss,High,7.2
+INC-10982,2025-02-27,Denver,Property damage,Moderate,11.2
+INC-11642,2024-05-19,Seattle,Slip or fall,Low,8.2
+INC-12205,2024-04-01,Denver,Theft,Moderate,10.3
+INC-11761,2024-01-24,Phoenix,Slip or fall,Low,12.9
+INC-13507,2025-08-03,Oakland,Slip or fall,Moderate,10.1
+INC-10479,2024-12-03,Denver,Slip or fall,Low,6.5
+INC-12131,2024-01-08,Chicago,Access violation,Low,7.3
+INC-10887,2025-02-25,Dallas,Access violation,High,9.8
+INC-11274,2025-01-12, Dallas ,Near miss,Low,8.1
+INC-10333,2025-02-02,Dallas,Slip or fall,Low,
+INC-12354,2024-03-19,Oakland,Slip or fall,Low,3.2
+INC-11247,2025-09-20,Phoenix,Access violation,Low,7.8
+INC-13328,2025-02-23,Dallas,Slip or fall,Low,13.6
+INC-10065,2025-11-25,Atlanta,Near miss,Low,9.0
+INC-12899,2024-07-07,Dallas,Theft,,
+INC-12950,2024-02-23,Atlanta,Access violation,Low,10.9
+INC-11368,2024-08-13,Atlanta,Near miss,Low,13.5
+INC-11131,2025-07-16, Phoenix ,Near miss,Low,10.0
+INC-11456,2025-10-25,Atlanta,Slip or fall,Low,10.4
+INC-12018,2024-07-22,Dallas,Near miss,Moderate,12.1
+INC-11192,2024-07-08,Atlanta,Medical aid,Low,11.4
+INC-12916,2024-04-14,Chicago,Access violation,Low,4.7
+INC-11363,2024-10-12, Chicago ,Access violation,High,9.6
+INC-12164,2024-08-07,Phoenix,Access violation,Low,5.8
+INC-11759,2024-05-18,Atlanta,Slip or fall,Low,13.4
+INC-13432,2025-10-25,Oakland,Property damage,High,15.0
+INC-10245,2024-03-01,Oakland,Near miss,Moderate,10.9
+INC-12440,2024-12-20, Boston ,Near miss,Moderate,7.7
+INC-11920,2024-11-01,Denver,Slip or fall,Moderate,11.6
+INC-12048,2024-01-22,Oakland,Medical aid,Low,11.2
+INC-12733,2024-07-22,Oakland,Slip or fall,Low,
+INC-13047,2025-10-22,Denver,Near miss,Low,12.1
+INC-10709,2024-04-09,Dallas,Slip or fall,,7.6
+INC-10334,2024-09-30,Chicago,Near miss,,9.2
+INC-12129,2025-04-22,Dallas,Medical aid,Moderate,10.3
+INC-11560,2024-06-03,Seattle,,Low,6.0
+INC-10422,2024-06-09,Dallas,Medical aid,Moderate,11.3
+INC-10532,2025-02-03,Oakland,Access violation,Moderate,7.7
+INC-10088,2025-09-18,Chicago,Near miss,Moderate,6.6
+INC-12057,2025-06-12,Oakland DC,Access violation,Low,3.5
+INC-12364,2025-09-13,Oakland,Medical aid,Low,21.4
+INC-12998,2025-02-08,Dallas,Near miss,Low,11.8
+INC-13557,2025-04-01,Denver,Theft,Low,8.4
+INC-10488,2024-12-26,Oakland,Near miss,Low,10.3
+INC-11252,2025-10-09,Boston,Property damage,Moderate,6.2
+INC-12979,2024-04-25,Dallas,Near miss,High,7.7
+INC-10574,2025-08-26,Chicago,Theft,Moderate,11.6
+INC-13408,2025-10-18,DALLAS,Near miss,Low,9.5
+INC-13569,2024-08-08,Dallas,Access violation,Low,8.3
+INC-11791,2025-01-23,Denver,Medical aid,Low,4.8
+INC-12113,2025-12-18,Boston,Slip or fall,Low,14.6
+INC-10954,2024-08-03,Boston,Property damage,Low,7.5
+INC-10318,2025-06-30,Denver,Near miss,Moderate,5.0
+INC-12806,2024-10-16,Denver DC,Access violation,High,5.4
+INC-10870,2025-08-05,Dallas,,Low,9.8
+INC-11110,2025-08-05,CHICAGO,Near miss,High,3.5
+INC-11012,2024-07-28,Atlanta,Near miss,,16.5
+INC-10081,2025-12-25,Dallas,Property damage,,15.0
+INC-13597,2024-05-14,Phoenix,Property damage,High,12.0
+INC-10618,2024-10-28,Atlanta,Access violation,Moderate,5.5
+INC-12207,2025-04-07,Dallas,Access violation,Low,15.4
+INC-11290,2025-11-27,Atlanta,Property damage,Moderate,12.7
+INC-11935,2024-11-01,Phoenix,Access violation,Low,2.0
+INC-11696,2024-04-07,Denver,Slip or fall,Low,5.5
+INC-12905,2025-07-22,Atlanta,,Low,6.1
+INC-12397,2024-07-19,Atlanta,Near miss,Moderate,6.3
+INC-13423,2024-04-26,Dallas,Slip or fall,Moderate,8.2
+INC-10720,2025-03-09,Atlanta,Medical aid,Moderate,5.4
+INC-10671,2024-02-05,Dallas,Near miss,Low,14.7
+INC-12030,2025-01-10,Oakland,Theft,Moderate,2.4
+INC-13022,2025-12-07,ATLANTA,Theft,Low,12.2
+INC-10317,2025-09-24,Oakland,Medical aid,Moderate,13.8
+INC-10852,2024-05-02,Seattle,Access violation,Low,3.8
+INC-11613,2024-11-11,Atlanta,Access violation,Low,11.8
+INC-12134,2025-10-29,Atlanta,Access violation,Moderate,
+INC-10895,2025-09-21,Dallas,Access violation,Low,10.6
+INC-11171,2024-03-27,Seattle,Theft,Low,3.1
+INC-10256,2025-07-19,Boston,Theft,Low,11.7
+INC-12500,2024-11-08,Oakland,Near miss,Low,3.2
+INC-11948,2025-09-22,Phoenix,Access violation,Moderate,4.9
+INC-10134,2024-12-15,Dallas,Slip or fall,Low,8.8
+INC-12334,2025-05-14, Phoenix ,Medical aid,Low,9.2
+INC-13116,2024-01-29,Oakland DC,Near miss,Moderate,9.5
+INC-13302,2024-09-12,Denver,Near miss,Moderate,9.5
+INC-10898,2025-01-23,Phoenix,Near miss,High,16.3
+INC-11229,2025-06-10,Atlanta DC,Property damage,Moderate,12.0
+INC-13524,2025-11-28,Seattle,Access violation,Low,7.4
+INC-12992,2024-04-24,Oakland,Near miss,Moderate,10.4
+INC-12318,2025-09-22,Oakland,Access violation,Low,5.0
+INC-13535,2025-09-05,Phoenix,Slip or fall,Moderate,11.0
+INC-11356,2025-07-30,Oakland,Slip or fall,Low,1.2
+INC-11600,2024-11-13,Dallas,Slip or fall,Low,10.4
+INC-10379,2025-06-25,Oakland,Access violation,,5.6
+INC-10136,2025-01-13,Seattle,Near miss,Low,12.2
+INC-12597,2024-07-19,Phoenix,Access violation,High,17.9
+INC-11135,2024-12-31,Phoenix,Theft,Low,10.2
+INC-13392,2024-06-24,Chicago,Near miss,Low,4.6
+INC-11768,2025-01-21,Phoenix,Slip or fall,Moderate,3.9
+INC-10648,2024-04-23,Denver,Access violation,High,4.2
+INC-13172,2025-11-02,Boston,Theft,Low,6.3
+INC-13101,2024-12-29,Denver,Near miss,Moderate,4.3
+INC-11341,2024-11-10,Boston,Medical aid,Moderate,6.0
+INC-13539,2024-04-07,Seattle,Theft,Low,7.3
+INC-12984,2024-02-26,Chicago,Access violation,Moderate,5.5
+INC-11979,2024-04-17,Phoenix,Slip or fall,Low,7.2
+INC-11479,2025-03-15,Denver,Access violation,Low,7.5
+INC-12455,2025-07-01,Phoenix,Access violation,Low,5.0
+INC-10240,2025-12-12,Atlanta,Theft,High,12.7
+INC-10487,2024-11-15,Chicago,Property damage,Moderate,6.8
+INC-10026,2024-05-20,Chicago,Near miss,Low,7.7
+INC-13502,2025-03-22,Boston,Access violation,Moderate,12.0
+INC-10577,2025-06-03,Atlanta,Slip or fall,Low,7.1
+INC-12288,2024-10-30,Phoenix,Access violation,Low,11.9
+INC-10170,2025-05-30,Phoenix,Slip or fall,Moderate,7.0
+INC-11065,2024-07-08,Dallas,Theft,Moderate,7.9
+INC-11332,2025-01-03, Chicago ,Access violation,Low,14.7
+INC-11980,2025-11-20,Oakland,Property damage,Low,2.7
+INC-13098,2024-03-18,Denver,Access violation,Low,8.8
+INC-11308,2025-05-25,Oakland,Theft,Low,11.8
+INC-11467,2025-04-18,Chicago,Medical aid,,8.1
+INC-11708,2024-04-03,Phoenix DC,Access violation,Low,6.8
+INC-12814,2025-10-09,Seattle,Theft,Low,5.5
+INC-10011,2024-03-22,Chicago,Near miss,Low,8.9
+INC-12337,2024-08-20,Seattle,Access violation,Low,4.7
+INC-12891,2024-03-23,Phoenix,Access violation,Moderate,5.2
+INC-11910,2024-12-26,Phoenix DC,Slip or fall,Low,6.0
+INC-13238,2025-01-24,Denver,Medical aid,Moderate,7.3
+INC-12494,2024-10-18,Phoenix,Theft,High,5.6
+INC-10385,2025-10-12,Dallas,Access violation,High,17.1
+INC-13573,2025-03-29, Denver ,Access violation,High,14.2
+INC-11460,2024-06-15,SEATTLE,Property damage,Low,7.6
+INC-13175,2024-01-10,Boston,Property damage,High,4.7
+INC-10096,2024-11-26,Phoenix,Property damage,Moderate,8.9
+INC-12307,2025-05-11,Oakland,Near miss,Low,3.9
+INC-13574,2025-02-08,Boston DC,Near miss,Low,5.9
+INC-13400,2024-03-14,Chicago,Slip or fall,Low,15.4
+INC-12653,2025-04-24,Phoenix DC,Access violation,Low,4.0
+INC-10844,2025-05-21,Phoenix,Slip or fall,Low,6.0
+INC-10099,2025-08-16,Boston,Near miss,,9.2
+INC-12166,2024-01-29,Denver,Theft,Moderate,13.5
+INC-10766,2025-02-07,Seattle,Theft,Low,
+INC-13161,2025-03-17,Chicago,Near miss,Low,4.7
+INC-13390,2024-10-01,Boston,Slip or fall,High,14.0
+INC-13148,2024-01-21,Dallas DC,Slip or fall,Low,15.6
+INC-11748,2025-07-25,Dallas,Slip or fall,Moderate,9.9
+INC-11299,2025-06-06,Dallas,Near miss,Moderate,20.0
+INC-10288,2025-10-06,Dallas,Near miss,Low,12.6
+INC-10275,2024-11-05,Dallas,Theft,Moderate,13.4
+INC-10910,2025-01-11,Chicago,Near miss,High,9.1
+INC-12351,2025-05-20,Denver DC,Access violation,Low,4.7
+INC-13416,2025-09-03,Dallas,Property damage,Low,6.6
+INC-12429,2025-10-05,Denver,Slip or fall,Low,10.1
+INC-13379,2025-02-20,Chicago,,Moderate,8.1
+INC-10060,2025-08-09,Dallas,Property damage,Moderate,8.7
+INC-11550,2024-08-17,Atlanta DC,Property damage,Moderate,5.4
+INC-13049,2024-04-28,CHICAGO,Access violation,Low,11.6
+INC-11166,2025-11-15,Seattle,Slip or fall,Moderate,7.9
+INC-11028,2024-08-11,Chicago,Theft,Low,7.2
+INC-13190,2025-02-18,Oakland,Near miss,Low,6.4
+INC-10695,2024-07-23,Dallas,Slip or fall,Low,5.6
+INC-10347,2024-01-28,Dallas,Slip or fall,Moderate,13.2
+INC-12383,2025-07-14,Chicago,Slip or fall,Low,6.2
+INC-12409,2024-09-26,Oakland DC,Near miss,Moderate,10.1
+INC-12283,2024-05-24,Dallas,,Low,
+INC-13135,2024-01-16,Seattle,Medical aid,Low,5.2
+INC-13444,2025-10-13,Denver,Near miss,Moderate,3.3
+INC-10491,2025-05-28,Boston,Medical aid,Low,7.3
+INC-13085,2025-11-13,Dallas,Theft,Moderate,9.5
+INC-10481,2024-10-16,Dallas,Near miss,Low,8.6
+INC-10359,2024-01-09,Seattle,Property damage,Low,7.0
+INC-12093,2024-11-21,Chicago,Property damage,Moderate,6.0
+INC-11915,2025-01-18,Seattle,Medical aid,Low,6.8
+INC-10503,2025-04-22,Phoenix,Theft,Low,2.8
+INC-12879,2024-08-29,Chicago,Access violation,Low,6.3
+INC-11393,2025-01-25,Atlanta,Near miss,Moderate,
+INC-10972,2025-09-14,Chicago,Near miss,Moderate,2.5
+INC-10455,2024-04-03,Phoenix,Slip or fall,Low,22.1
+INC-12331,2024-04-30,Phoenix,Access violation,Low,3.4
+INC-11209,2024-08-25,Seattle DC,Access violation,High,17.6
+INC-13299,2024-09-30,Oakland,Theft,Low,8.9
+INC-13509,2024-04-14,Phoenix,Access violation,Moderate,
+INC-10095,2025-06-03, Phoenix ,Access violation,Moderate,12.1
+INC-12190,2024-12-04, Atlanta ,,Moderate,6.7
+INC-11943,2024-07-24,Oakland,Access violation,High,2.0
+INC-11226,2025-10-15,Seattle,Slip or fall,Moderate,9.7
+INC-13305,2024-05-15,Dallas,Near miss,Moderate,17.9
+INC-11852,2025-01-18,OAKLAND,Property damage,Moderate,8.6
+INC-11800,2024-03-27,Dallas,,Low,7.3
+INC-13388,2024-03-28,Phoenix,Medical aid,Low,3.2
+INC-12917,2025-09-10,Boston,Near miss,Moderate,4.8
+INC-11187,2025-06-22,Seattle,Property damage,Low,9.7
+INC-12207,2025-04-07,Dallas,Access violation,Low,15.4
+INC-10935,2025-05-08,Atlanta,Access violation,Moderate,9.7
+INC-11087,2024-10-16,Dallas,,Low,10.6
+INC-12782,2024-08-09,Dallas,Access violation,Low,9.9
+INC-12812,2025-11-26,Atlanta,Near miss,Low,4.5
+INC-10642,2024-05-21,Oakland,Theft,Low,
+INC-13421,2024-02-07,Seattle,Slip or fall,Low,4.6
+INC-13487,2025-07-13,Boston,Near miss,Moderate,20.5
+INC-11402,2024-11-08,Phoenix DC,Medical aid,Moderate,10.1
+INC-13287,2025-02-09,Oakland,Theft,High,5.0
+INC-10787,2025-06-22,Atlanta,Theft,Low,8.9
+INC-11977,2025-11-30,Boston,Near miss,Low,3.6
+INC-10348,2025-04-16, Dallas ,Access violation,Low,9.9
+INC-13000,2025-08-06,Atlanta DC,Slip or fall,Moderate,5.5
+INC-10043,2024-12-28,Chicago,Access violation,Low,3.6
+INC-12145,2024-01-02,Seattle,Access violation,Low,5.7
+INC-13454,2024-11-07,Oakland,Property damage,Low,8.0
+INC-11878,2025-12-05,Seattle,Access violation,Moderate,4.4
+INC-11517,2024-05-18,Boston,Medical aid,High,3.4
+INC-13026,2024-07-24,Atlanta,Medical aid,Low,11.8
+INC-10453,2024-10-11,Chicago,Near miss,Low,14.8
+INC-12300,2025-01-10,OAKLAND,Access violation,Moderate,6.5
+INC-11314,2024-07-22,Atlanta,Theft,Moderate,16.7
+INC-10312,2025-06-02,DALLAS,Near miss,Moderate,11.7
+INC-12829,2025-11-10,Denver,Property damage,Low,4.3
+INC-11296,2025-06-24,Oakland,Access violation,Low,5.9
+INC-13154,2025-05-29, Dallas ,Near miss,Low,
+INC-10843,2024-01-07, Chicago ,Slip or fall,Moderate,8.9
+INC-10064,2024-07-16,Oakland DC,Near miss,Low,17.5
+INC-12449,2024-09-09,Dallas,Access violation,High,6.7
+INC-13046,2025-06-05,Dallas,Access violation,Moderate,8.9
+INC-10836,2025-02-23,Phoenix,Near miss,High,7.8
+INC-11459,2024-11-12,Dallas,Near miss,Moderate,8.2
+INC-13356,2025-03-24,Atlanta,Medical aid,Low,10.5
+INC-10626,2025-04-28,Boston DC,Property damage,Low,6.6
+INC-10676,2025-03-22,Denver,Property damage,Moderate,9.9
+INC-12407,2024-12-16,Oakland,Access violation,Low,
+INC-12890,2025-02-11,Atlanta,Theft,High,8.7
+INC-13470,2025-01-09,Chicago,Slip or fall,Moderate,5.3
+INC-10630,2024-10-07,Oakland,Medical aid,Low,15.8
+INC-10661,2024-06-06,Denver,Access violation,Low,6.2
+INC-12840,2024-09-16,Oakland,Near miss,Low,7.9
+INC-10961,2025-04-11,Chicago,Access violation,Moderate,9.8
+INC-13377,2024-08-08,CHICAGO,Theft,Low,9.4
+INC-11653,2024-06-23,Oakland,Slip or fall,Moderate,3.9
+INC-13096,2024-07-16,Seattle,Property damage,High,15.5
+INC-10311,2025-09-02,Dallas,,Moderate,9.6
+INC-10386,2025-03-01,CHICAGO,Medical aid,Low,2.7
+INC-11859,2025-03-18,Dallas DC,Near miss,Low,
+INC-12705,2024-07-26,Denver,Property damage,Moderate,7.7
+INC-12793,2025-05-18, Boston ,Access violation,Moderate,3.7
+INC-13142,2025-08-18,Chicago,Access violation,Moderate,5.0
+INC-10365,2025-11-25,Atlanta,Near miss,Low,12.7
+INC-12328,2025-05-28,Boston,Access violation,Moderate,2.8
+INC-12000,2024-01-24,Oakland,Access violation,Moderate,4.4
+INC-12634,2025-12-22,Phoenix DC,Near miss,High,10.2
+INC-12187,2025-02-03,Chicago,Near miss,High,5.6
+INC-11530,2024-05-12,Oakland,Slip or fall,High,8.4
+INC-10819,2024-06-15,Dallas,Property damage,Low,5.6
+INC-13590,2024-01-09,Boston,Property damage,Moderate,3.6
+INC-10061,2024-09-16,ATLANTA,Access violation,Low,6.4
+INC-10807,2025-01-07,Denver DC,Slip or fall,Low,6.9
+INC-10193,2025-12-18,Phoenix,Access violation,Low,5.6
+INC-10883,2024-12-08,Phoenix,Near miss,Low,10.4
+INC-12211,2024-11-17,Dallas,Access violation,High,13.1
+INC-10571,2024-03-21,DENVER,Access violation,Critical,7.2
+INC-13334,2025-03-25,Boston,Property damage,Moderate,11.9
+INC-12357,2024-12-09,Dallas DC,Near miss,Low,
+INC-13420,2025-04-03, Chicago ,Property damage,Low,10.1
+INC-10722,2024-08-22, Chicago ,Property damage,Low,6.5
+INC-11747,2025-01-20,Phoenix,Medical aid,Low,6.2
+INC-11954,2025-11-26,Seattle,Access violation,Low,7.1
+INC-13519,2024-04-22,Boston,Near miss,Low,3.7
+INC-10373,2025-03-26,Boston,Near miss,Moderate,4.9
+INC-10161,2024-10-06,Boston,Access violation,Low,4.3
+INC-13282,2024-01-23,Atlanta,Near miss,Low,8.9
+INC-11919,2025-03-29,Oakland,Access violation,Low,2.9
+INC-11887,2024-08-06,Denver,Near miss,High,5.3
+INC-11014,2025-10-31,Oakland,Access violation,Low,20.5
+INC-10956,2024-11-21,Oakland,Medical aid,Moderate,14.1
+INC-11251,2025-10-23,Denver,Slip or fall,Low,3.3
+INC-11971,2024-03-21,Chicago,Access violation,Low,4.7
+INC-12252,2024-09-21,Seattle,Theft,Low,6.6
+INC-10706,2024-04-18,Denver,Property damage,Low,8.0
+INC-11469,2024-09-20,Seattle,Slip or fall,Moderate,7.5
+INC-13100,2024-04-09,Dallas,Access violation,Moderate,11.1
+INC-11531,2024-08-28,Chicago,Medical aid,Low,4.1
+INC-12160,2025-06-05,Dallas,Near miss,Moderate,
+INC-13504,2025-11-21,Boston,Slip or fall,Low,13.9
+INC-11582,2025-11-21,Dallas,Near miss,Low,15.9
+INC-11694,2025-08-08,DENVER,Access violation,High,9.9
+INC-12021,2024-12-21,Dallas DC,Slip or fall,Low,10.4
+INC-11461,2025-08-24,Phoenix,Slip or fall,Moderate,6.3
+INC-12562,2025-05-18,Denver,Slip or fall,Moderate,18.8
+INC-13516,2024-11-20,Phoenix,Access violation,Moderate,3.6
+INC-12599,2024-10-02,Atlanta,Near miss,Low,11.2
+INC-12555,2024-07-08,Phoenix,Near miss,Low,3.4
+INC-12456,2024-03-23,Atlanta,Near miss,Low,8.1
+INC-10832,2025-10-04,Atlanta,Near miss,Low,17.7
+INC-10414,2024-03-27,Atlanta,Property damage,Low,15.3
+INC-11606,2025-11-20,Chicago DC,Near miss,Low,7.8
+INC-12084,2024-01-10,Chicago,Near miss,Critical,9.4
+INC-12857,2024-10-19,Denver,Access violation,Moderate,6.1
+INC-13290,2024-06-30,Denver,Slip or fall,Moderate,9.4
+INC-10438,2024-03-16,Boston,Slip or fall,Low,7.7
+INC-10267,2025-03-03,Phoenix,Property damage,High,11.0
+INC-11669,2025-07-21,Atlanta,Access violation,High,3.4
+INC-11190,2025-05-23,Dallas,Theft,Moderate,8.1
+INC-10564,2025-03-12,Seattle,Access violation,Low,6.5
+INC-11612,2025-12-20,Dallas,Medical aid,Low,9.2
+INC-11103,2024-01-21,Seattle,Property damage,Low,2.1
+INC-13211,2024-06-26,Phoenix,Medical aid,Low,12.3
+INC-11311,2024-01-03,Phoenix,Property damage,Moderate,9.9
+INC-13357,2024-04-04,Phoenix,Slip or fall,High,8.2
+INC-11624,2025-10-28,Dallas,Property damage,Moderate,7.6
+INC-10094,2024-03-21,Phoenix,Near miss,High,4.7
+INC-11358,2025-11-13,Denver,Access violation,Moderate,10.3
+INC-11835,2025-03-18,Denver,Near miss,Moderate,11.8
+INC-10784,2025-07-03,Chicago,Access violation,Low,9.6
+INC-11715,2024-11-15,Oakland DC,Near miss,Moderate,12.6
+INC-12223,2025-12-26,Oakland,Medical aid,Low,5.8
+INC-12924,2025-06-03,Phoenix,Access violation,Low,8.0
+INC-13419,2024-03-20,Atlanta,Property damage,Low,13.6
+INC-10590,2024-11-12, Atlanta ,Theft,Low,5.5
+INC-11364,2025-03-09,Phoenix,Property damage,Moderate,7.5
+INC-13298,2025-07-19,Atlanta,Theft,Low,8.0
+INC-11169,2024-02-27,Dallas,Property damage,Low,6.8
+INC-12677,2025-02-14,Chicago,Slip or fall,Critical,13.4
+INC-10001,2025-08-27,Chicago DC,Theft,Low,8.8
+INC-10714,2025-06-28,Dallas,Near miss,Low,12.7
+INC-11682,2025-07-19,Atlanta,Theft,Low,14.1
+INC-11981,2024-07-05,ATLANTA,Slip or fall,Moderate,6.9
+INC-13469,2025-12-26,OAKLAND,Access violation,Low,8.5
+INC-10609,2025-06-22,Seattle,Access violation,Moderate,5.1
+INC-10289,2025-10-17,Dallas,Slip or fall,Moderate,22.4
+INC-11344,2025-01-20,Chicago,Medical aid,Low,14.5
+INC-11380,2025-11-14,Oakland,Near miss,High,11.0
+INC-11626,2025-06-03,Boston,Access violation,Low,12.7
+INC-12685,2024-01-31,Phoenix,Theft,Moderate,4.2
+INC-10291,2024-03-17,Denver,,Moderate,4.0
+INC-11771,2024-05-08,Boston,Access violation,Moderate,
+INC-10522,2024-07-15,Chicago,Near miss,High,8.2
+INC-12773,2025-09-09,Atlanta,Theft,Low,9.2
+INC-10922,2025-01-25,Atlanta DC,Near miss,Moderate,16.5
+INC-12587,2024-01-13,Boston,Access violation,Low,6.8
+INC-10207,2024-07-12,Atlanta,Medical aid,Low,5.4
+INC-13013,2024-11-15,Dallas,Slip or fall,Low,9.2
+INC-12007,2024-11-19,Phoenix,Property damage,,17.3
+INC-12953,2025-05-28,Phoenix,Medical aid,,8.1
+INC-12250,2025-06-07,Boston DC,Property damage,Moderate,11.4
+INC-12147,2025-07-21, Atlanta ,Near miss,Moderate,5.2
+INC-12081,2025-12-08,Dallas,,Moderate,9.4
+INC-11520,2024-07-26,Atlanta,Property damage,Low,8.7
+INC-13293,2024-05-05,Dallas,Property damage,High,12.4
+INC-12454,2025-12-25,Denver,Access violation,High,11.6
+INC-12019,2024-04-02,Oakland,Theft,Moderate,5.6
+INC-12063,2024-04-24,Phoenix,Theft,Low,3.6
+INC-13593,2025-02-05,Chicago,Access violation,Low,
+INC-10830,2024-06-30,Oakland,Near miss,Low,3.9
+INC-12125,2025-03-02,Atlanta,Slip or fall,Low,6.6
+INC-11282,2025-03-12,Phoenix,Medical aid,Moderate,9.6
+INC-10154,2024-03-22,Atlanta,Near miss,Moderate,9.9
+INC-12993,2025-06-26,Chicago,Access violation,Moderate,6.5
+INC-12251,2024-10-19,Seattle,Near miss,Critical,7.0
+INC-10480,2024-04-19,Phoenix,Near miss,Moderate,6.3
+INC-11317,2025-10-25,Dallas,Theft,Low,14.0
+INC-12945,2024-11-22,Oakland,Near miss,Low,3.3
+INC-10204,2024-01-11,Atlanta,Access violation,Moderate,8.7
+INC-12790,2024-07-16,Oakland,Slip or fall,Moderate,7.8
+INC-13548,2024-04-27,Denver,Property damage,Low,5.1
+INC-10845,2024-07-29,Atlanta DC,Access violation,Moderate,7.1
+INC-10298,2024-04-19,Seattle,Slip or fall,Low,11.6
+INC-13036,2024-07-15,Chicago,Access violation,Low,5.3
+INC-13178,2025-02-10,Denver,Property damage,High,18.8
+INC-10646,2025-12-15,Phoenix,Near miss,Low,8.1
+INC-11009,2025-07-24,Chicago,Near miss,Low,4.2
+INC-10247,2025-06-05,Phoenix,Theft,High,19.1
+INC-12927,2025-12-25,Phoenix,Property damage,Low,3.5
+INC-12434,2025-06-16,Phoenix,Slip or fall,Low,7.9
+INC-10771,2025-09-04,Atlanta,Slip or fall,High,4.8
+INC-10055,2025-05-14,Denver,Access violation,Moderate,4.4
+INC-10417,2025-06-11,Denver,Near miss,Moderate,9.2
+INC-12287,2025-03-16,Phoenix,Property damage,Low,7.8
+INC-12975,2025-04-15,PHOENIX,Access violation,Moderate,3.9
+INC-11057,2025-12-07,Oakland,Near miss,Moderate,3.7
+INC-11871,2025-01-21,OAKLAND,Near miss,Moderate,10.7
+INC-11675,2024-07-12,Atlanta,Property damage,Low,4.8
+INC-13418,2024-02-14,Denver,Near miss,Low,7.0
+INC-12344,2025-07-13,Chicago,Property damage,High,16.3
+INC-11894,2025-11-01,Oakland,Property damage,Low,9.3
+INC-13448,2024-06-14,Phoenix,Access violation,Low,9.0
+INC-11537,2024-01-02,Denver,Slip or fall,Moderate,7.2
+INC-10167,2024-08-01,Boston,Medical aid,Moderate,8.6
+INC-10675,2024-05-20,Boston,Property damage,Moderate,17.7
+INC-12275,2024-08-30,Denver DC,Slip or fall,Moderate,3.1
+INC-11780,2024-10-30,Phoenix,Property damage,Low,9.6
+INC-12031,2024-03-14,Dallas,Slip or fall,Low,12.1
+INC-10584,2024-11-04,Denver,Access violation,Low,9.1
+INC-11302,2025-05-16,Dallas,Access violation,High,15.7
+INC-13422,2025-05-02,Phoenix,Access violation,Critical,9.7
+INC-11464,2025-05-31,Phoenix,Slip or fall,Moderate,8.4
+INC-10410,2025-05-07,Seattle,Access violation,Moderate,5.2
+INC-11284,2025-07-18,Chicago,Slip or fall,Low,4.2
+INC-12379,2024-05-04,Seattle,Near miss,Moderate,4.7
+INC-10719,2025-12-09,Phoenix,Near miss,Low,6.7
+INC-11907,2024-11-24,Denver,Access violation,High,2.1
+INC-10958,2024-11-14,Chicago,Slip or fall,High,16.5
+INC-13588,2024-09-13,Denver,Slip or fall,High,9.4
+INC-11318,2024-06-25,Denver,Property damage,Low,6.1
+INC-11533,2024-12-18,Dallas,Slip or fall,Low,17.0
+INC-11458,2024-08-23, Oakland ,Access violation,High,11.9
+INC-13505,2025-06-10,Phoenix DC,Property damage,Low,4.7
+INC-13586,2024-06-16,Denver,Access violation,Critical,7.7
+INC-11677,2025-11-08,Atlanta,Access violation,Low,9.5
+INC-11006,2024-05-13,Chicago,Medical aid,Low,8.8
+INC-12543,2024-08-01,Phoenix,Near miss,Moderate,16.3
+INC-10044,2024-03-18,Atlanta,Access violation,Low,12.1
+INC-12675,2025-08-03,Oakland,Near miss,Moderate,15.9
+INC-11386,2024-05-22,Phoenix,Access violation,Low,5.2
+INC-11603,2024-08-29,Seattle,Property damage,Moderate,15.1
+INC-10273,2024-02-26,Dallas,Slip or fall,Low,13.1
+INC-10266,2024-05-02,Seattle,Slip or fall,Low,12.4
+INC-11795,2024-09-06,Dallas,Near miss,Moderate,5.4
+INC-12173,2025-05-15,Dallas,Slip or fall,Low,11.3
+INC-13583,2025-08-13,Boston,Near miss,Moderate,
+INC-11125,2025-07-13,Denver,Slip or fall,Low,5.7
+INC-11168,2025-08-14,Chicago,Near miss,Low,10.1
+INC-12635,2024-09-15,Phoenix,Slip or fall,High,11.6
+INC-11223,2024-08-05, Denver ,Access violation,Moderate,12.5
+INC-12217,2024-04-30,Atlanta,Slip or fall,High,9.9
+INC-12566,2025-07-08,Oakland,Medical aid,Low,8.3
+INC-11324,2024-07-05,Chicago,Access violation,Moderate,6.7
+INC-13188,2024-12-03, Phoenix ,Slip or fall,Low,10.8
+INC-12560,2025-07-02,Boston,Theft,Moderate,9.4
+INC-10033,2024-04-19,Atlanta,Near miss,Moderate,6.8
+INC-11778,2025-01-30,Seattle,Access violation,Moderate,3.5
+INC-11652,2024-06-19,Dallas,Property damage,Low,13.6
+INC-11512,2024-09-13,Chicago,Access violation,Low,6.7
+INC-10259,2025-08-24,Boston,,High,2.0
+INC-10932,2024-12-05,Dallas DC,Property damage,Low,11.8
+INC-12137,2025-02-05,Dallas,Near miss,Low,9.4
+INC-11396,2025-03-10,Dallas,Access violation,Low,8.5
+INC-13271,2025-03-30,Boston,Access violation,Moderate,8.7
+INC-11445,2024-06-27,Seattle,Access violation,Low,12.3
+INC-13024,2025-01-07,Boston,Access violation,Moderate,10.1
+INC-11726,2025-04-05,Oakland,Property damage,Moderate,8.4
+INC-13556,2024-04-29,Oakland,Medical aid,High,6.6
+INC-10859,2024-02-06,Atlanta,Slip or fall,Moderate,10.6
+INC-10697,2025-07-02,Atlanta,Theft,High,9.7
+INC-11268,2024-03-23,Oakland,Theft,Low,9.7
+INC-11895,2025-06-27,Denver,,Low,5.5
+INC-11536,2025-08-02,Atlanta,Access violation,,7.0
+INC-12162,2025-10-10,DALLAS,Theft,Low,10.0
+INC-10392,2025-04-15,Phoenix DC,Medical aid,Low,5.5
+INC-10944,2025-02-22,ATLANTA,Near miss,Low,9.1
+INC-11574,2025-12-29,Dallas DC,Access violation,Low,13.8
+INC-11140,2025-02-05,Oakland,Property damage,Low,8.6
+INC-12577,2025-10-07,Denver,Property damage,Low,11.4
+INC-11045,2025-10-29,Chicago,Theft,Moderate,14.5
+INC-12986,2024-02-14,Dallas,Slip or fall,Low,9.4
+INC-10781,2024-06-27,PHOENIX,Theft,High,9.7
+INC-12119,2025-02-04,OAKLAND,Near miss,High,12.5
+INC-11225,2025-06-02,Dallas,Property damage,Moderate,10.1
+INC-10604,2025-06-14,Atlanta,Access violation,Low,14.9
+INC-12422,2025-10-01,Atlanta,Theft,Low,12.8
+INC-12770,2024-08-05,Atlanta DC,Near miss,High,7.3
+INC-11524,2024-01-26,Dallas DC,Access violation,Moderate,8.3
+INC-12312,2025-09-22,Boston,Near miss,Low,4.7
+INC-13315,2025-04-27,Dallas,Slip or fall,,14.9
+INC-12549,2025-09-09, Phoenix ,Access violation,Moderate,5.0
+INC-11734,2025-01-24,Dallas,Slip or fall,Low,16.9
+INC-11964,2025-02-01,Denver,Theft,Low,4.8
+INC-13372,2025-06-07, Oakland ,Medical aid,Low,1.5
+INC-10938,2024-03-04,Atlanta,Near miss,Low,6.5
+INC-12291,2025-01-08,Atlanta,Access violation,Low,8.2
+INC-12171,2024-10-21,Dallas,Near miss,Moderate,8.7
+INC-10615,2024-05-03,Dallas,Theft,Moderate,10.8
+INC-12886,2025-03-03,Chicago,Theft,Moderate,9.8
+INC-12520,2024-07-28,Chicago,Theft,Low,10.8
+INC-12146,2024-08-20,Dallas,Slip or fall,Low,9.7
+INC-12460,2025-02-23,Dallas,Near miss,Low,10.5
+INC-10399,2024-12-02,Chicago,Slip or fall,Moderate,11.1
+INC-11150,2024-08-29,Seattle,Property damage,Low,2.7
+INC-11159,2025-12-09, Chicago ,Near miss,,8.5
+INC-13153,2025-01-31,Chicago,Slip or fall,Low,5.3
+INC-11297,2024-09-29,Denver,Near miss,Low,6.8
+INC-12687,2024-09-27,DALLAS,Medical aid,Low,10.8
+INC-11701,2024-11-26,Seattle,Slip or fall,Moderate,3.1
+INC-10308,2025-03-22,Oakland,Access violation,Low,2.9
+INC-11538,2024-05-16,Oakland,Slip or fall,Low,7.2
+INC-11292,2025-06-28,Boston,Near miss,Low,6.0
+INC-10744,2024-07-25,Phoenix,Near miss,Low,7.8
+INC-13518,2025-11-30,Boston,Theft,Low,5.9
+INC-10113,2025-07-02,Atlanta,Medical aid,Low,12.0
+INC-10998,2024-11-19,Oakland DC,Slip or fall,Low,6.5
+INC-13525,2024-07-18,Dallas DC,Property damage,High,8.5
+INC-10227,2025-01-05,Boston,Property damage,Low,5.3
+INC-11149,2025-04-29,Seattle DC,Theft,Low,
+INC-12603,2024-02-24,Boston,Access violation,Low,3.7
+INC-10804,2025-03-29,Chicago,Theft,Low,7.2
+INC-11655,2025-01-12,Chicago,Property damage,Low,11.3
+INC-12918,2024-07-20,Denver,Slip or fall,High,8.7
+INC-10899,2025-06-03,Phoenix,Slip or fall,Moderate,3.9
+INC-11641,2025-02-07,Chicago,Property damage,Moderate,9.6
+INC-12569,2024-07-23,Dallas,Access violation,Moderate,7.7
+INC-11468,2025-06-18,Phoenix,Near miss,High,10.5
+INC-10222,2025-10-17,Chicago,Slip or fall,Low,17.1
+INC-10018,2024-11-23,Dallas,Slip or fall,High,14.7
+INC-11700,2025-02-11,Phoenix,Access violation,Low,
+INC-10462,2024-07-20,Atlanta,Access violation,Critical,11.1
+INC-13506,2025-10-06,Oakland,Near miss,Moderate,3.8
+INC-10125,2024-12-12,Seattle,Access violation,Moderate,4.8
+INC-10654,2024-04-10,OAKLAND,Medical aid,High,5.1
+INC-11132,2024-09-12,Dallas,Slip or fall,Low,16.7
+INC-10254,2024-07-13,Atlanta,Property damage,Low,12.6
+INC-10458,2024-12-23,Atlanta,Property damage,Low,9.9
+INC-11491,2024-07-05,Dallas,Access violation,Low,16.1
+INC-13111,2024-04-10,Dallas,Access violation,Low,11.4
+INC-10372,2024-08-06,Phoenix,Access violation,High,13.6
+INC-10332,2024-08-11,Oakland,Near miss,Critical,4.7
+INC-11495,2024-08-21,Chicago,Near miss,Moderate,7.5
+INC-10358,2024-08-23,Phoenix DC,Slip or fall,High,2.3
+INC-13015,2025-12-08,Chicago,Slip or fall,Low,4.7
+INC-12286,2024-12-03,Oakland,Access violation,High,5.7
+INC-12155,2024-03-02,Phoenix,Property damage,High,11.8
+INC-11593,2025-01-23,Phoenix,Access violation,Low,3.0
+INC-12079,2025-03-27,Chicago DC,Theft,,13.4
+INC-10621,2025-01-11,Chicago,Near miss,Low,17.3
+INC-10030,2025-04-19,Boston,Near miss,Low,4.9
+INC-11861,2024-05-31,Dallas,Slip or fall,Moderate,10.6
+INC-12758,2024-11-09,Atlanta DC,Theft,Low,11.1
+INC-11431,2024-07-31,Chicago,Access violation,Low,9.6
+INC-10567,2025-10-05,Boston,Access violation,Moderate,12.7
+INC-12054,2025-04-30,Seattle,Property damage,High,5.7
+INC-10600,2024-03-15,Chicago,Slip or fall,Moderate,3.8
+INC-12181,2024-05-27,Oakland,Slip or fall,Moderate,7.9
+INC-10051,2025-08-30,Dallas,Property damage,Low,17.9
+INC-10497,2024-06-11,Boston,Access violation,Moderate,9.1
+INC-13271,2025-03-30,Boston,Access violation,Moderate,8.7
+INC-12865,2025-07-15,Dallas,Slip or fall,Low,9.1
+INC-11623,2024-05-15,DALLAS,Slip or fall,Low,22.5
+INC-10925,2024-10-10,Dallas,Access violation,,10.1
+INC-10652,2025-09-15,Dallas,Property damage,High,11.1
+INC-12742,2024-09-17,Boston,Access violation,Moderate,6.1
+INC-13021,2025-11-19,Seattle DC,Theft,Low,8.9
+INC-10640,2024-06-17,Atlanta,Near miss,Moderate,5.5
+INC-13265,2025-02-17,Phoenix,Near miss,Moderate,
+INC-11842,2025-10-07,Atlanta,Access violation,Low,
+INC-10904,2025-12-21, Dallas ,Slip or fall,Moderate,11.1
+INC-11362,2025-09-14,Atlanta,Slip or fall,Moderate,5.8
+INC-12573,2024-10-13,Phoenix,Access violation,High,7.4
+INC-13457,2025-09-06,Chicago,Medical aid,Low,7.7
+INC-10361,2024-02-02,Phoenix,Property damage,Low,7.7
+INC-10806,2025-06-01,Phoenix,Access violation,Moderate,15.2
+INC-11438,2024-06-23,Atlanta DC,Medical aid,Low,3.7
+INC-11488,2024-04-21,Phoenix,Theft,High,
+INC-12717,2025-10-17,Dallas,Theft,Moderate,11.2
+INC-13555,2024-12-13,Phoenix,Slip or fall,High,4.5
+INC-12498,2025-10-07,ATLANTA,Medical aid,Critical,10.6
+INC-10738,2025-05-28, Seattle ,,High,16.2
+INC-11325,2025-12-09,Dallas,Access violation,Low,11.0
+INC-11674,2024-05-02,Oakland,Near miss,Low,6.0
+INC-12367,2025-11-04,Phoenix DC,Access violation,Low,11.1
+INC-10038,2025-04-30,Dallas,Property damage,Moderate,15.2
+INC-13057,2025-10-28,Atlanta,Access violation,Critical,7.6
+INC-11328,2025-08-09,Seattle,Medical aid,Low,7.7
+INC-13559,2025-09-25,Seattle,Access violation,Low,4.6
+INC-11011,2024-10-15,Oakland DC,Medical aid,Moderate,9.5
+INC-10036,2025-02-23,CHICAGO,Property damage,Moderate,5.2
+INC-11902,2024-08-07,Oakland,Property damage,Low,2.5
+INC-11048,2024-06-24,Denver,Near miss,Moderate,4.0
+INC-11392,2024-04-30,Boston,Access violation,Low,6.2
+INC-12395,2024-02-28,Atlanta,Property damage,Low,9.0
+INC-10666,2024-04-03,Chicago,Property damage,Low,11.0
+INC-10143,2024-10-16,Dallas,,Moderate,12.2
+INC-10967,2025-03-28,Chicago,Medical aid,High,3.6
+INC-10078,2024-12-23,Phoenix,Theft,Low,5.6
+INC-11118,2024-06-20,Dallas,Property damage,Moderate,6.4
+INC-10808,2024-08-13,Phoenix,Medical aid,Low,17.1
+INC-13122,2024-01-21,Denver,Slip or fall,Low,10.3
+INC-12355,2024-03-10,Atlanta,Slip or fall,Low,18.7
+INC-10181,2024-03-11,Oakland,Access violation,Moderate,3.8
+INC-13229,2024-04-21,Chicago,Access violation,Low,5.7
+INC-10639,2025-02-13,Seattle,Access violation,Low,4.3
+INC-11100,2025-08-28,Denver,Slip or fall,Moderate,3.4
+INC-11681,2024-06-10,Dallas,Slip or fall,Critical,5.9
+INC-10797,2025-03-14,Chicago,Theft,Low,3.5
+INC-11176,2025-02-12,Phoenix,Access violation,,7.7
+INC-13495,2025-01-15,Denver DC,Medical aid,Low,9.5
+INC-13192,2025-10-26,Dallas,Near miss,Low,15.2
+INC-11073,2025-06-06,Oakland,Near miss,Low,15.5
+INC-13209,2025-03-31,Oakland,Near miss,Moderate,
+INC-11244,2024-06-05,Dallas,Near miss,Low,14.4
+INC-10377,2025-03-28,Chicago,Near miss,Low,2.8
+INC-12913,2025-03-02,CHICAGO,Near miss,Low,7.3
+INC-12538,2025-10-09,Chicago,Property damage,Low,
+INC-13354,2025-12-12,Phoenix,Access violation,Low,5.3
+INC-11043,2025-09-06,Chicago,Theft,Low,8.5
+INC-13027,2024-08-02,Dallas,Property damage,Low,17.0
+INC-10048,2024-11-04,Phoenix,Theft,High,15.5
+INC-10812,2025-04-02,Oakland,Slip or fall,Critical,20.8
+INC-10344,2025-05-07,Chicago,Theft,Moderate,7.0
+INC-10319,2025-08-07,Oakland,Near miss,Moderate,13.9
+INC-13051,2024-09-03, Oakland ,Access violation,Low,5.5
+INC-11023,2024-01-25,Dallas,Theft,Low,14.2
+INC-10371,2024-10-29,Chicago,Property damage,Low,7.4
+INC-10183,2025-04-25,Chicago DC,Near miss,Moderate,8.1
+INC-11695,2024-02-18,Dallas DC,Slip or fall,Moderate,
+INC-13037,2024-02-12,Denver,Property damage,High,6.6
+INC-12330,2024-12-29,Denver,Property damage,Moderate,7.6
+INC-12138,2025-12-27,Atlanta,Slip or fall,Low,10.4
+INC-12681,2025-09-18,Atlanta,Near miss,Moderate,7.9
+INC-11397,2024-11-18,Phoenix,Access violation,Low,14.8
+INC-11182,2024-07-01,DALLAS,Near miss,Moderate,14.5
+INC-12715,2025-08-26,Phoenix,Slip or fall,Low,14.2
+INC-11331,2024-12-08,Denver,Theft,Moderate,3.6
+INC-11032,2025-09-01,Boston,Near miss,Moderate,7.2
+INC-12336,2024-03-19,Oakland,Slip or fall,Low,13.2
+INC-12944,2025-03-21,Dallas,Access violation,Low,11.8
+INC-13002,2024-11-17,Dallas,Near miss,Low,12.5
+INC-10407,2025-10-07,DALLAS,Near miss,Moderate,16.9
+INC-11212,2025-08-31,Denver,Near miss,Low,8.9
+INC-10693,2025-09-11, Denver ,Near miss,Moderate,3.5
+INC-12107,2024-12-24,Atlanta DC,Slip or fall,Moderate,10.2
+INC-12176,2025-03-17,Phoenix,Slip or fall,Moderate,15.7
+INC-12304,2024-04-28,Seattle,Theft,Moderate,8.4
+INC-13114,2024-12-04,Atlanta,Access violation,Moderate,9.8
+INC-11629,2025-03-20,Atlanta DC,Slip or fall,Moderate,9.5
+INC-10936,2025-02-05,Boston,Access violation,Low,10.0
+INC-12472,2024-02-11,Chicago,Access violation,Low,12.3
+INC-12175,2024-11-11,Seattle,Access violation,Moderate,12.0
+INC-12524,2024-05-09,Atlanta,Near miss,Low,5.8
+INC-10378,2024-02-27,Phoenix,Theft,Moderate,8.4
+INC-11671,2024-01-17,PHOENIX,Theft,Moderate,3.6
+INC-10383,2025-05-01, Chicago ,Near miss,Moderate,7.8
+INC-13589,2024-04-27,Dallas,Property damage,High,8.3
+INC-10079,2025-10-29,Denver DC,,Moderate,10.5
+INC-10742,2025-05-29,Oakland,Property damage,Low,17.4
+INC-12505,2025-06-19,Seattle,Theft,Low,15.2
+INC-11206,2024-06-25, Atlanta ,Slip or fall,Moderate,8.6
+INC-13346,2024-11-08,Dallas,Theft,Moderate,20.7
+INC-11387,2024-12-03,Denver,Near miss,Low,3.8
+INC-10257,2025-02-19,Atlanta,Property damage,High,12.2
+INC-11174,2024-03-21, Seattle ,Theft,Low,2.9
+INC-11851,2024-08-14,Boston,Theft,Low,6.2
+INC-12323,2024-05-13,Oakland,Theft,Moderate,5.5
+INC-10893,2025-04-12,Atlanta,Near miss,Low,14.0
+INC-11554,2024-06-13,Atlanta,Access violation,Low,11.2
+INC-12744,2024-11-06,Phoenix,Slip or fall,Moderate,11.0
+INC-11832,2024-04-24,ATLANTA,Near miss,Low,8.6
+INC-10006,2025-04-13,Chicago,Slip or fall,Moderate,11.4
+INC-12452,2024-11-29,Atlanta,Access violation,Low,12.0
+INC-11340,2024-04-08,Seattle,Access violation,Moderate,9.5
+INC-10521,2024-12-09,OAKLAND,Slip or fall,High,6.2
+INC-12990,2024-12-05,Dallas,Near miss,Moderate,13.0
+INC-10186,2024-07-15,Phoenix,Access violation,Moderate,17.7
+INC-12142,2024-05-04,Seattle,Property damage,,13.9
+INC-11042,2025-04-23,Dallas,Access violation,Moderate,8.5
+INC-10501,2024-03-31, Atlanta ,Access violation,Moderate,4.2
+INC-10912,2024-09-26,Phoenix,Near miss,Low,7.5
+INC-11727,2025-08-14,Chicago,Access violation,Moderate,3.3
+INC-10770,2025-03-25,Denver,Near miss,Moderate,11.5
+INC-13599,2025-04-03,Seattle DC,Access violation,Moderate,8.8
+INC-13394,2024-08-08,Dallas,Property damage,Low,16.0
+INC-11784,2025-10-10,Denver,Access violation,Low,2.6
+INC-13359,2024-11-25,Dallas,Near miss,Low,12.5
+INC-11549,2024-01-16, Chicago ,Near miss,Moderate,8.9
+INC-13343,2024-03-31,Phoenix,Near miss,Low,5.9
+INC-11683,2024-10-19,Dallas,Near miss,High,8.5
+INC-10326,2024-11-01,Atlanta,Medical aid,Low,7.6
+INC-12502,2025-03-22,Boston,Property damage,High,8.4
+INC-13168,2024-12-20,Seattle,Near miss,Low,5.6
+INC-11068,2024-05-23,Oakland,Theft,Moderate,14.1
+INC-10963,2025-09-22,Atlanta DC,Theft,Moderate,7.2
+INC-13382,2024-07-03,Chicago,Property damage,Low,3.6
+INC-11728,2024-09-30,Phoenix,Access violation,Moderate,4.7
+INC-11580,2025-02-22,Boston,Near miss,Moderate,10.5
+INC-12602,2025-04-08,Denver,,Moderate,3.4
+INC-13404,2025-11-09,CHICAGO,Near miss,Moderate,10.7
+INC-12831,2024-10-13,Chicago,Near miss,Moderate,5.7
+INC-13141,2025-03-03,Boston,Access violation,Moderate,9.9
+INC-10879,2025-02-10,Seattle,Slip or fall,Low,4.0
+INC-12895,2024-12-04,Phoenix,Access violation,Moderate,8.1
+INC-12041,2025-12-13,Phoenix,Near miss,Moderate,8.4
+INC-10791,2025-10-23,Dallas DC,Slip or fall,Low,20.2
+INC-12403,2025-12-05,Seattle,Access violation,Moderate,12.9
+INC-10209,2025-11-02,Oakland,Access violation,Low,8.2
+INC-12725,2024-12-27,Chicago,Access violation,Moderate,6.7
+INC-11109,2024-07-28,ATLANTA,Slip or fall,Moderate,13.4
+INC-13371,2025-04-28,Atlanta,Near miss,Moderate,4.3
+INC-11588,2024-09-05,Phoenix,Near miss,Low,6.2
+INC-10723,2025-08-14,Boston,Access violation,Low,9.9
+INC-10531,2024-07-15,Seattle,Theft,Critical,9.6
+INC-13534,2024-10-10,Denver,Slip or fall,Moderate,5.5
+INC-12401,2025-01-15,Chicago,Slip or fall,Moderate,7.6
+INC-11412,2025-09-22,DALLAS,Near miss,Low,13.6
+INC-12906,2024-01-16, Atlanta ,Theft,Moderate,17.9
+INC-11451,2025-02-16,Boston,Near miss,Low,15.4
+INC-10484,2024-03-14,CHICAGO,Slip or fall,Moderate,5.7
+INC-10933,2025-09-24,Chicago,Medical aid,,3.6
+INC-12177,2025-04-06,DALLAS,Near miss,Low,11.6
+INC-12954,2024-11-13,Phoenix,Access violation,Low,11.8
+INC-11929,2024-01-07,Atlanta,Access violation,Low,9.3
+INC-10415,2024-03-11,Dallas,Near miss,Low,12.9
+INC-10460,2025-03-27,Boston,Slip or fall,Moderate,8.7
+INC-11769,2025-02-03, Oakland ,,Low,9.5
+INC-11097,2024-10-01, Chicago ,Theft,Low,11.3
+INC-11872,2024-01-29,Atlanta,Near miss,Moderate,9.2
+INC-10751,2025-03-27,Oakland,Near miss,Moderate,6.0
+INC-13089,2025-07-23,Dallas,Medical aid,Moderate,8.5
+INC-12564,2025-06-15,Denver,Access violation,Low,6.6
+INC-10677,2025-11-07,Oakland,Property damage,Low,18.3
+INC-10066,2024-05-19,Oakland DC,Access violation,Low,7.2
+INC-11608,2024-07-23,DENVER,Slip or fall,Moderate,11.8
+INC-10368,2025-02-07,Boston,Theft,High,4.6
+INC-10586,2025-01-04,Oakland,Access violation,Low,6.1
+INC-10003,2025-12-16,Chicago,Near miss,Moderate,8.4
+INC-10903,2024-09-02,Chicago,Access violation,Moderate,8.1
+INC-12411,2025-12-22, Oakland ,Slip or fall,Moderate,3.4
+INC-10147,2025-04-25,Phoenix,Slip or fall,Moderate,10.3
+INC-10539,2025-06-08,Dallas,Property damage,Moderate,9.3
+INC-12991,2025-11-15, Chicago ,Access violation,Moderate,9.0
+INC-10737,2024-07-01,Phoenix,Theft,Moderate,
+INC-12200,2024-08-05,Phoenix,Near miss,Low,11.1
+INC-13295,2025-05-13,Chicago,Access violation,High,4.9
+INC-11856,2024-08-22,Phoenix DC,Access violation,Low,17.0
+INC-13540,2024-12-26,Atlanta,Access violation,Moderate,4.0
+INC-11348,2025-07-10,Chicago,Theft,Moderate,5.7
+INC-10131,2024-01-11,Denver,Access violation,Low,9.4
+INC-12839,2025-08-03,Boston,Near miss,Moderate,2.8
+INC-10571,2024-03-21,DENVER,Access violation,Critical,7.2
+INC-11259,2024-05-08,Oakland,Near miss,High,5.4
+INC-10775,2024-04-06,Oakland,Property damage,Low,4.1
+INC-10070,2024-03-01,Phoenix,Medical aid,Low,16.5
+INC-11858,2025-10-04,Dallas,Slip or fall,Moderate,7.3
+INC-10203,2024-12-21,Denver DC,Access violation,High,8.6
+INC-10902,2025-10-05,ATLANTA,Theft,Low,7.2
+INC-11687,2025-02-14,Seattle,Near miss,Moderate,15.5
+INC-12128,2025-04-02,Boston,Near miss,Low,10.6
+INC-10616,2025-06-22, Boston ,Near miss,,6.9
+INC-12964,2025-03-27,Atlanta DC,Slip or fall,Moderate,8.1
+INC-11788,2025-05-21,Seattle DC,,Moderate,2.5
+INC-12299,2024-01-29,Denver,Medical aid,Moderate,
+INC-12412,2024-02-08,Chicago,Medical aid,Moderate,5.0
+INC-11946,2024-08-20,Chicago,Near miss,Moderate,6.5
+INC-12116,2025-06-13,Phoenix,Near miss,High,14.6
+INC-11188,2025-10-21,Oakland,Near miss,Low,12.4
+INC-12197,2025-05-05,Seattle,Access violation,Moderate,5.2
+INC-13002,2024-11-17,Dallas,Near miss,Low,12.5
+INC-10310,2024-09-28,Boston,Property damage,Moderate,21.1
+INC-13479,2024-01-05,Phoenix,Property damage,Moderate,6.6
+INC-13325,2024-03-12,Dallas,Property damage,Moderate,12.5
+INC-10868,2025-10-29,Atlanta,Medical aid,Moderate,6.9
+INC-12220,2024-12-16,Chicago,Theft,Low,3.5
+INC-12464,2024-10-07,Oakland,Theft,Moderate,6.9
+INC-12285,2024-03-07,Chicago,Access violation,Moderate,3.2
+INC-13132,2024-02-20,Denver,Property damage,Moderate,7.0
+INC-12868,2025-01-24,Denver,Medical aid,Low,5.7
+INC-11077,2025-03-29,BOSTON,Property damage,Moderate,8.1
+INC-10499,2024-02-14,Dallas,Theft,Moderate,14.4
+INC-12732,2025-11-14,PHOENIX,Theft,Moderate,3.0
+INC-11942,2024-04-08,Phoenix,Near miss,High,9.3
+INC-11783,2024-11-20,Chicago,Access violation,Moderate,9.0
+INC-13553,2025-01-03,Oakland,Theft,Low,3.8
+INC-11510,2025-09-06,Phoenix,Access violation,Low,16.0
+INC-12873,2025-05-03,Phoenix,,Moderate,3.8
+INC-10994,2025-05-30,Phoenix,Access violation,Low,12.3
+INC-10633,2024-03-23,Boston,Near miss,Moderate,12.0
+INC-11525,2025-12-15,Seattle,Slip or fall,,9.1
+INC-11782,2024-04-27,Atlanta,Access violation,High,14.2
+INC-11610,2025-09-05,Dallas,Near miss,Low,14.6
+INC-11660,2025-09-09,Seattle,Near miss,Critical,3.5
+INC-10292,2025-05-31, Denver ,Near miss,Moderate,10.2
+INC-11499,2025-03-03,Chicago,Theft,High,8.0
+INC-11944,2025-11-20,Chicago,Near miss,High,4.2
+INC-12095,2025-09-27, Seattle ,Access violation,Low,3.2
+INC-12432,2025-10-14,Denver,Slip or fall,Low,8.6
+INC-11483,2025-08-08, Oakland ,Medical aid,High,6.6
+INC-10937,2025-03-28,Boston,Medical aid,Moderate,9.8
+INC-13297,2025-12-16,Phoenix,Near miss,Low,4.9
+INC-12551,2024-05-09,Phoenix,Theft,Low,9.2
+INC-11573,2025-11-28,Oakland,Near miss,,3.4
+INC-12165,2025-12-11,Phoenix,Theft,Moderate,15.2
+INC-11190,2025-05-23,Dallas,Theft,Moderate,8.1
+INC-10725,2025-11-11,Phoenix DC,Access violation,Low,4.6
+INC-11885,2024-03-02,Oakland,Theft,Low,8.6
+INC-11650,2025-03-07,Denver,Near miss,Low,10.7
+INC-13189,2024-03-03,Boston,Property damage,Moderate,13.6
+INC-13096,2024-07-16,Seattle,Property damage,High,15.5
+INC-11913,2025-02-04,Oakland,Near miss,Low,4.6
+INC-12495,2025-01-08,Dallas,Slip or fall,Low,9.7
+INC-13208,2024-10-03,Phoenix,Near miss,Low,4.4
+INC-10367,2024-07-03,Seattle DC,Access violation,Low,23.6
+INC-10145,2025-09-14,Boston DC,Property damage,Moderate,6.7
+INC-11343,2025-11-03,Oakland,Slip or fall,Low,9.3
+INC-13237,2025-04-06,Dallas,Access violation,High,18.1
+INC-11108,2025-11-16,Chicago,Near miss,Low,6.9
+INC-13498,2025-03-04,Seattle,Near miss,Low,7.1
+INC-13054,2024-05-21,Boston,Access violation,Low,2.7
+INC-12437,2025-06-04,Dallas,Slip or fall,Low,10.7
+INC-12515,2025-04-19,Seattle,Theft,Low,3.5
+INC-10939,2025-06-12,Chicago,Near miss,,8.9
+INC-13260,2024-06-07,Dallas,Slip or fall,Low,12.3
+INC-12692,2025-12-11,Dallas,Access violation,Moderate,16.3
+INC-11277,2024-01-24,Phoenix,Property damage,Moderate,11.8
+INC-11925,2025-10-28,ATLANTA,Access violation,Low,9.9
+INC-13407,2024-09-11,Dallas,Theft,Low,
+INC-12638,2025-02-25,DENVER,Property damage,Moderate,5.4
+INC-11983,2024-06-04,Seattle,Access violation,Moderate,7.0
+INC-10479,2024-12-03,Denver,Slip or fall,Low,6.5
+INC-11607,2025-02-13,Denver,Access violation,High,16.2
+INC-10951,2024-07-14,Denver,Slip or fall,Low,2.4
+INC-11163,2025-11-20, Atlanta ,Near miss,Low,7.2
+INC-13431,2025-12-10,Chicago,Access violation,Low,7.1
+INC-13139,2025-12-02,Seattle,Slip or fall,Moderate,7.5
+INC-10272,2025-12-18,Denver,Access violation,Low,5.2
+INC-11406,2024-04-12,Dallas,Theft,Low,9.4
+INC-12847,2025-08-17,Oakland,Near miss,High,3.8
+INC-12547,2024-11-28, Denver ,Slip or fall,High,4.2
+INC-11691,2025-11-04,Phoenix,Property damage,High,6.5
+INC-12784,2025-02-17,Seattle,Slip or fall,Low,2.9
+INC-10021,2024-05-11,Seattle,Near miss,Low,11.1
+INC-12731,2025-06-05,Chicago,Near miss,,
+INC-13054,2024-05-21,Boston,Access violation,Low,2.7
+INC-12718,2025-12-08,Phoenix,Property damage,Moderate,20.0
+INC-11414,2024-04-07,Seattle,Theft,Moderate,10.9
+INC-11965,2024-12-06,Atlanta,,Moderate,16.1
+INC-13167,2024-05-15,Dallas DC,Theft,Moderate,8.1
+INC-11968,2024-09-15,Seattle,Near miss,Low,10.8
+INC-13197,2024-12-10,Boston,Near miss,Low,10.7
+INC-12214,2025-04-20, Dallas ,Slip or fall,Moderate,15.0
+INC-11311,2024-01-03,Phoenix,Property damage,Moderate,9.9
+INC-10384,2025-07-30,Phoenix,Medical aid,Low,5.7
+INC-11968,2024-09-15,Seattle,Near miss,Low,10.8
+INC-10123,2024-04-13,Atlanta,Property damage,Low,5.7
+INC-12501,2024-11-08,Phoenix,Slip or fall,Low,14.4
+INC-12835,2025-07-04,Boston,Access violation,High,7.4
+INC-10505,2025-10-04,Oakland,Slip or fall,Low,9.5
+INC-11435,2025-11-16,Atlanta,Theft,Low,15.2
+INC-11718,2025-01-18, Phoenix ,Medical aid,Low,
+INC-10613,2025-03-19,Dallas,Near miss,Moderate,14.5
+INC-13236,2024-06-10,Oakland,Medical aid,,8.0
+INC-10871,2024-12-05,OAKLAND,Access violation,Low,17.7
+INC-11319,2024-04-19,Chicago,Theft,High,6.4
+INC-11329,2024-09-21,Phoenix,Near miss,Moderate,8.1
+INC-12628,2024-11-04,Dallas,Slip or fall,Low,5.8
+INC-12368,2024-03-26, Oakland ,Theft,High,8.9
+INC-13115,2024-04-20,Chicago,Property damage,Moderate,6.1
+INC-10474,2024-05-02,Phoenix,Access violation,Moderate,
+INC-13174,2024-04-21,Oakland,Access violation,Low,7.2
+INC-11798,2024-02-04,Chicago,Slip or fall,Low,12.1
+INC-12461,2024-08-20,Dallas,Access violation,Low,10.1
+INC-11089,2025-03-27,Phoenix,Near miss,High,6.6
+INC-11278,2024-07-27,Atlanta,Near miss,Low,14.3
+INC-11287,2025-10-30,Seattle,Near miss,High,20.7
+INC-12070,2024-11-17,Seattle,Slip or fall,Low,8.3
+INC-11203,2025-03-01,Phoenix,Slip or fall,Low,2.1
+INC-11833,2025-04-07,Seattle,Property damage,Moderate,12.2
+INC-12795,2025-03-02,Chicago,Access violation,Moderate,7.5
+INC-10931,2025-01-02,OAKLAND,Theft,Low,8.1
+INC-12707,2025-03-22,Dallas,Property damage,Low,
+INC-10261,2024-04-25,Chicago,Near miss,Moderate,8.9
+INC-11440,2025-04-11,Boston,Theft,Low,7.2
+INC-13500,2025-05-19,Seattle,Medical aid,Moderate,2.6
+INC-13206,2024-01-28,Phoenix,Access violation,Low,5.4
+INC-12090,2025-07-31,DALLAS,Medical aid,Low,17.2
+INC-12797,2024-08-09,Oakland,Access violation,Critical,3.6
+INC-13268,2024-06-26,Seattle,Access violation,Low,2.6
+INC-11758,2025-05-29,Seattle,Near miss,Low,9.0
+INC-11834,2025-08-02,Oakland DC,Slip or fall,Moderate,6.1
+INC-10004,2024-08-01, Phoenix ,Property damage,Low,10.2
+INC-10940,2025-02-06,Chicago,Slip or fall,Low,5.0
+INC-12289,2025-08-28,Chicago,Property damage,Low,6.6
+INC-12563,2025-08-25,Dallas,Near miss,Moderate,13.8
+INC-10264,2024-09-24,Oakland,Access violation,Low,9.4
+INC-12562,2025-05-18,Denver,Slip or fall,Moderate,18.8
+INC-11000,2025-10-25,Phoenix,Slip or fall,High,9.2
+INC-12523,2024-10-27,Atlanta,Near miss,Critical,3.4
+INC-12765,2024-05-19,Boston,Near miss,Moderate,4.1
+INC-10614,2024-08-04,Phoenix DC,Near miss,Low,10.3
+INC-12903,2025-12-20,Chicago,Medical aid,Critical,10.3
+INC-13445,2025-07-27,Chicago,Access violation,Low,6.8
+INC-12851,2025-07-29,Chicago,Access violation,High,3.9
+INC-10509,2024-05-05,Dallas,Near miss,High,15.7
+INC-10318,2025-06-30,Denver,Near miss,Moderate,5.0
+INC-10606,2024-12-21,Denver,Near miss,Low,9.4
+INC-10983,2024-07-21,Dallas,Property damage,Low,7.3
+INC-12566,2025-07-08,Oakland,Medical aid,Low,8.3
+INC-13304,2024-09-17,Boston,Property damage,Moderate,9.4
+INC-10840,2024-11-06,Denver,Slip or fall,High,5.7
+INC-11938,2025-06-04,Chicago,Property damage,Critical,6.1
+INC-11860,2024-08-12,Dallas,Theft,Low,13.5
+INC-11371,2024-02-17,Seattle DC,Access violation,Moderate,9.5
+INC-12750,2024-11-07,Dallas,Medical aid,Low,16.3
+INC-13053,2024-01-08,Oakland,Slip or fall,Moderate,
+INC-10100,2025-05-30,Oakland,Slip or fall,Moderate,2.4
+INC-11255,2024-07-03,Atlanta,Access violation,Low,8.5
+INC-12974,2025-06-27,Seattle,Slip or fall,Low,6.7
+INC-13263,2024-02-17,Denver,Access violation,Low,5.1
+INC-11222,2024-02-25,Atlanta,Slip or fall,Low,6.9
+INC-11813,2025-09-25,Phoenix,Near miss,Low,7.6
+INC-10728,2024-10-23,Dallas,Slip or fall,Low,12.4
+INC-11950,2024-06-30,Phoenix,Near miss,Low,8.1
+INC-11157,2025-08-01,Dallas,Property damage,Moderate,7.6
+INC-12243,2025-02-11,Seattle,Access violation,Moderate,13.5
+INC-13321,2024-01-24,Atlanta,Property damage,Low,9.5
+INC-10568,2025-06-26,Boston,Theft,Moderate,3.0
+INC-11384,2024-03-02, Chicago ,Near miss,Moderate,5.4
+INC-13035,2025-10-06,Boston,Theft,,3.0
+INC-13567,2025-02-07,Atlanta,Near miss,Low,5.4
+INC-10133,2025-08-09,Oakland,Theft,High,6.3
+INC-12649,2025-04-17,PHOENIX,Near miss,Low,4.7
+INC-13075,2024-04-13,Dallas,Near miss,Low,12.7
+INC-12572,2024-04-15,CHICAGO,Theft,Moderate,17.4
+INC-12848,2025-11-18,DALLAS,Access violation,Moderate,5.0
+INC-12259,2024-05-31,Atlanta,Theft,Low,5.8
+INC-11618,2024-01-15,Chicago,Near miss,Moderate,13.5
+INC-11522,2024-02-14, Seattle ,Access violation,Low,8.0
+INC-10336,2024-10-09,Phoenix,Near miss,Low,12.9
+INC-12812,2025-11-26,Atlanta,Near miss,Low,4.5
+INC-12281,2024-03-25,Dallas,Near miss,Moderate,13.9
+INC-10349,2024-11-17,Dallas,Near miss,Moderate,13.1
+INC-12647,2025-05-31,Denver,Near miss,Moderate,5.6
+INC-10287,2025-02-23,Chicago,Property damage,High,7.9
+INC-11034,2024-07-12,Oakland,Theft,Low,3.1
+INC-10175,2024-07-09,Oakland,Access violation,Low,7.2
+INC-10605,2025-02-09,Dallas,Access violation,Moderate,7.3
+INC-10686,2025-02-05,Dallas,Slip or fall,Low,7.7
+INC-11285,2025-09-18,Atlanta,Slip or fall,Low,
+INC-11562,2025-12-09,Phoenix,Slip or fall,Moderate,5.1
+INC-13446,2025-12-05,Dallas,Near miss,Low,6.1
+INC-12316,2025-08-08,Dallas,Near miss,Low,14.9
+INC-10338,2025-07-10,DENVER,Access violation,Low,8.8
+INC-11263,2024-04-19,Dallas,Near miss,Low,11.8
+INC-10542,2024-04-21,Denver,Theft,Low,15.4
+INC-11377,2024-02-29,Chicago,Access violation,Moderate,3.7
+INC-12421,2024-03-13,Phoenix,Medical aid,Moderate,
+INC-12444,2024-09-10,Oakland DC,Access violation,Moderate,3.3
+INC-12342,2024-09-07,Chicago,Access violation,Moderate,3.9
+INC-10733,2024-10-14,Dallas,Slip or fall,Low,21.0
+INC-10875,2024-12-16,Phoenix,Theft,Moderate,15.1
+INC-12650,2024-04-07, Boston ,Theft,Low,17.8
+INC-12202,2025-09-26,Atlanta,Property damage,Critical,11.5
+INC-12088,2025-10-07,DENVER,Slip or fall,,6.6
+INC-11448,2024-11-08,PHOENIX,Access violation,Moderate,6.2
+INC-12005,2024-11-17,SEATTLE,Slip or fall,Moderate,22.2
+INC-11417,2025-05-22,Atlanta,Slip or fall,Low,
+INC-11849,2025-12-22,Denver,Slip or fall,Low,8.4
+INC-10679,2025-12-01,Phoenix,Slip or fall,Low,13.7
+INC-11130,2024-09-22,Dallas,Access violation,Moderate,13.3
+INC-11936,2024-10-22,Seattle,Slip or fall,Moderate,5.8
+INC-11426,2024-08-05,Phoenix DC,Theft,Low,6.3
+INC-12015,2025-05-27,Boston,Access violation,Low,11.5
+INC-13182,2025-05-27,Atlanta DC,Slip or fall,Low,5.7
+INC-12771,2025-02-16,Dallas,Access violation,Moderate,11.0
+INC-11994,2025-03-07,Dallas,Theft,Moderate,7.4
+INC-12192,2025-03-27,Dallas,Slip or fall,Low,9.4
+INC-12106,2025-08-11,Boston,Access violation,Low,13.1
+INC-11665,2024-05-08,Oakland,Near miss,Moderate,10.4
+INC-10152,2024-06-21,Phoenix,Slip or fall,Low,9.5
+INC-12995,2025-01-09,Atlanta,Slip or fall,Low,6.2
+INC-12726,2025-08-06,Phoenix,Medical aid,Moderate,
+INC-10457,2025-10-28,Denver,Property damage,Low,5.7
+INC-11897,2025-06-01, Dallas ,Slip or fall,Moderate,10.2
+INC-10255,2024-12-28,Denver,Theft,High,5.6
+INC-12493,2025-10-21,Atlanta,Theft,Moderate,14.8
+INC-12720,2024-02-03, Chicago ,Property damage,Moderate,8.1
+INC-11147,2024-03-10,Dallas,Access violation,Moderate,19.5
+INC-11544,2025-03-03, Dallas ,Access violation,Moderate,10.7
+INC-12652,2025-10-07,Denver,Access violation,Moderate,10.9
+INC-11215,2024-09-13,Boston,Slip or fall,Moderate,2.7
+INC-11097,2024-10-01, Chicago ,Theft,Low,11.3
+INC-13060,2024-10-27,Phoenix,Theft,Moderate,7.4
+INC-11906,2025-06-08,Denver,Access violation,Low,11.6
+INC-13234,2025-02-27,Chicago,Slip or fall,Low,4.6
+INC-11519,2024-03-13,Oakland,Theft,High,11.7
+INC-12702,2024-02-05,Dallas,Theft,Low,7.8
+INC-12713,2024-05-27,Atlanta DC,Access violation,Moderate,10.7
+INC-10415,2024-03-11,Dallas,Near miss,Low,12.9
+INC-11184,2025-01-13,Chicago,Near miss,Moderate,8.4
+INC-10456,2024-06-06,Phoenix,Property damage,Moderate,5.8
+INC-10395,2025-03-25,PHOENIX,Property damage,Low,11.4
+INC-11693,2024-11-01,Oakland,Slip or fall,Moderate,5.1
+INC-10512,2024-01-29,Boston,Slip or fall,Low,5.0
+INC-11924,2025-04-25,Chicago,Medical aid,Moderate,19.5
+INC-10713,2025-06-18,BOSTON,Slip or fall,Moderate,11.5
+INC-12526,2024-05-19,Dallas DC,Slip or fall,Low,9.4
+INC-13029,2024-06-28,Chicago,Property damage,Low,5.1
+INC-11757,2025-07-17,Phoenix,Theft,Moderate,10.6
+INC-10680,2024-07-23,Dallas,Theft,High,13.0
+INC-11909,2025-07-09,CHICAGO,Slip or fall,Low,4.5
+INC-11021,2025-03-26,Dallas,Near miss,Low,5.5
+INC-11117,2025-12-23,ATLANTA,Access violation,Low,8.3
+INC-10657,2025-07-19,Dallas,Slip or fall,Low,8.2
+INC-11741,2024-11-28,Dallas,Slip or fall,Low,9.9
+INC-13327,2025-12-08,Atlanta,Access violation,High,18.3
+INC-11486,2024-04-21,Oakland,Slip or fall,Low,8.2
+INC-10279,2025-06-29,Seattle,Property damage,Low,10.1
+INC-10489,2025-01-27,Chicago,Property damage,Low,8.5
+INC-12405,2025-11-05,Oakland,Near miss,Moderate,9.2
+INC-12208,2025-03-05,Phoenix,Access violation,Critical,17.1
+INC-12889,2024-07-24,Dallas,Theft,High,14.0
+INC-13524,2025-11-28,Seattle,Access violation,Low,7.4
+INC-12756,2024-05-16,Phoenix,Access violation,Moderate,7.0
+INC-13319,2024-05-02,Chicago,Theft,Low,12.0
+INC-13207,2024-01-31,Seattle,Near miss,Moderate,13.5
+INC-12823,2024-01-27,Atlanta,Access violation,Moderate,7.2
+INC-12362,2025-02-25,Phoenix,Property damage,Moderate,9.0
+INC-11058,2024-03-10, Oakland ,Slip or fall,Low,5.1
+INC-10918,2025-09-22,Oakland,Access violation,Critical,10.1
+INC-10218,2025-07-12,Chicago,Access violation,Low,7.0
+INC-11046,2024-08-30,Dallas,Property damage,Low,10.2
+INC-11855,2025-03-05,DENVER,Slip or fall,Moderate,9.1
+INC-12206,2024-09-01,Phoenix,Access violation,Low,4.0
+INC-12867,2024-08-03,Oakland,Theft,Low,3.5
+INC-12049,2024-09-22,Chicago,Near miss,Low,14.3
+INC-13129,2024-08-05,Seattle DC,Access violation,Low,4.6
+INC-12914,2025-09-22,Dallas,Slip or fall,Low,15.1
+INC-10882,2025-10-05,Seattle,Slip or fall,Moderate,11.7
+INC-11636,2024-04-22,Denver,Slip or fall,Moderate,11.0
+INC-11124,2025-04-16,Phoenix,Property damage,Moderate,3.6
+INC-10788,2024-06-23, Atlanta ,Near miss,Critical,9.2
+INC-11029,2024-09-05,Seattle,Near miss,Moderate,12.0
+INC-12320,2024-10-07,Seattle,Access violation,Low,3.1
+INC-13025,2024-09-18,Dallas,Near miss,Low,14.8
+INC-12775,2024-08-30,Denver,Slip or fall,Low,12.7
+INC-11173,2025-03-18,Dallas,Property damage,Low,7.8
+INC-10473,2025-10-10,Dallas,Near miss,Low,23.1
+INC-13032,2025-06-28,Seattle,Medical aid,Low,10.3
+INC-10753,2025-02-18,Chicago,Medical aid,Moderate,3.5
+INC-13397,2025-08-21,Phoenix,Near miss,Low,16.4
+INC-10469,2025-06-14,Atlanta DC,Near miss,High,8.4
+INC-11960,2025-05-19,Phoenix DC,Property damage,Low,6.6
+INC-10839,2024-01-31,Phoenix,Near miss,Moderate,13.6
+INC-10158,2024-01-26,Phoenix,Medical aid,Low,19.0
+INC-11056,2024-09-12,Denver,Property damage,Low,4.5
+INC-11646,2025-02-14,Oakland,Property damage,Moderate,12.3
+INC-11945,2024-12-04,Seattle,Slip or fall,High,4.0
+INC-10159,2025-02-11,Phoenix,Medical aid,Low,6.0
+INC-13514,2024-05-15,Dallas,Property damage,Moderate,12.8
+INC-11967,2024-07-19, Chicago ,Theft,Low,7.1
+INC-10953,2025-03-15,Dallas,Theft,Critical,6.5
+INC-10198,2025-10-23,Phoenix,Slip or fall,Low,9.7
+INC-12009,2024-06-01,Boston,Medical aid,Moderate,3.4
+INC-10545,2025-03-08,Seattle,Access violation,Low,9.6
+INC-10727,2024-06-30,DENVER,Access violation,High,11.0
+INC-13171,2024-10-22,Phoenix,Access violation,High,5.6
+INC-11381,2025-08-27,Denver,Theft,Low,2.7
+INC-13401,2024-11-15,Chicago,Access violation,Moderate,14.5
+INC-10999,2024-11-19,Denver,Access violation,Moderate,14.3
+INC-10795,2024-12-01,OAKLAND,Near miss,Low,8.4
+INC-13201,2025-09-15,Chicago,Medical aid,High,1.9
+INC-13266,2025-11-28,OAKLAND,Access violation,Moderate,5.9
+INC-11555,2024-03-02,Atlanta,Near miss,Low,9.6
+INC-10916,2025-09-19,Phoenix,Near miss,Low,
+INC-11966,2024-07-08,Chicago,Access violation,Low,3.6
+INC-13226,2025-10-11,Atlanta,Near miss,Low,12.0
+INC-13442,2025-02-28,Dallas,Access violation,Low,16.4
+INC-10801,2025-11-11,Oakland,Access violation,Moderate,3.3
+INC-13212,2025-03-04,Oakland DC,Near miss,Low,3.7
+INC-12302,2024-04-09,Phoenix,Near miss,Low,7.7
+INC-10666,2024-04-03,Chicago,Property damage,Low,11.0
+INC-11880,2024-12-27,Phoenix,Near miss,Low,11.0
+INC-10494,2024-03-01,Boston,Theft,,12.5
+INC-10937,2025-03-28,Boston,Medical aid,Moderate,9.8
+INC-11030,2024-02-29,Phoenix,Near miss,Low,8.1
+INC-11740,2024-02-10,Dallas DC,Medical aid,High,8.9
+INC-11507,2024-03-01,Atlanta,Near miss,Moderate,7.4
+INC-11291,2025-05-06,Chicago,Slip or fall,Low,9.9
+INC-11323,2025-04-22,Dallas,Slip or fall,High,8.2
+INC-13398,2025-01-09,Phoenix,Access violation,Critical,9.4
+INC-12796,2024-06-03,Phoenix,Property damage,Low,7.0
+INC-12871,2024-02-16,Chicago,Slip or fall,Moderate,6.0
+INC-10219,2024-09-30,Phoenix,Medical aid,Low,8.0
+INC-12092,2024-07-23,Denver,Property damage,Low,5.8
+INC-12817,2024-04-14,Chicago,Access violation,Low,15.4
+INC-13393,2024-03-30,Seattle,Near miss,Moderate,
+INC-11310,2024-09-09,Seattle,Access violation,Moderate,9.2
+INC-11167,2024-06-07,Atlanta DC,Near miss,High,10.5
+INC-10975,2024-05-15,Phoenix,Theft,Low,3.1
+INC-10960,2025-06-20,Denver,Slip or fall,Low,6.8
+INC-13176,2025-02-15,Phoenix,Medical aid,Low,8.2
+INC-12858,2024-06-29,Dallas,Near miss,Low,6.7
+INC-13028,2025-04-02,Seattle,Theft,Low,7.3
+INC-12620,2024-08-04,Phoenix,Access violation,Low,
+INC-10704,2025-06-05, Chicago ,Medical aid,Low,5.5
+INC-12001,2024-05-17,Denver,Slip or fall,Low,9.6
+INC-12544,2024-05-09,Phoenix,Slip or fall,Low,15.1
+INC-10628,2024-01-08,Seattle DC,Medical aid,Moderate,10.2
+INC-10781,2024-06-27,PHOENIX,Theft,High,9.7
+INC-11998,2025-03-09,Dallas,Near miss,Moderate,9.2
+INC-13380,2025-02-26,Phoenix,Near miss,Low,3.4
+INC-10991,2024-05-12,PHOENIX,Slip or fall,Moderate,7.4
+INC-10171,2024-04-10,Phoenix,Property damage,High,3.6
+INC-12639,2024-01-10,Seattle,Medical aid,,11.2
+INC-12159,2024-03-22,Atlanta,Property damage,Low,6.8
+INC-12767,2024-06-04,BOSTON,Theft,Low,6.1
+INC-11001,2025-03-08,Denver DC,Theft,High,6.9
+INC-10406,2024-03-17,DALLAS,Access violation,Low,9.8
+INC-13285,2024-02-12,Denver,Theft,Moderate,7.6
+INC-10519,2025-03-16,Phoenix,Property damage,Moderate,8.2
+INC-12453,2024-08-11,Dallas DC,Near miss,Low,7.2
+INC-10829,2025-05-11,Phoenix,Near miss,Moderate,6.2
+INC-12604,2025-10-27,Denver,Near miss,High,6.1
+INC-12133,2024-04-23,Seattle,Slip or fall,High,7.9
+INC-10459,2025-07-30,Chicago,Access violation,Low,13.1
+INC-12135,2024-10-04,Atlanta,Slip or fall,Low,4.3
+INC-12586,2024-02-09,Phoenix,Access violation,Moderate,7.8
+INC-12366,2024-08-19,Seattle,Access violation,Low,3.5
+INC-12156,2024-06-06,Seattle,Property damage,Low,8.4
+INC-11175,2025-09-21,Dallas,Slip or fall,Moderate,13.5
+INC-11546,2025-12-13,Phoenix,Near miss,High,
+INC-11865,2024-02-19,Oakland,Slip or fall,Low,16.2
+INC-12314,2024-04-24,Phoenix,Access violation,Low,11.1
+INC-13527,2024-04-14,Phoenix,Property damage,Low,14.9
+INC-11803,2025-10-13,Atlanta,Theft,Low,5.9
+INC-12224,2025-06-15, Phoenix ,Slip or fall,Low,7.2
+INC-10148,2025-10-28,Phoenix,Slip or fall,Low,5.5
+INC-13395,2024-02-21, Oakland ,Near miss,Moderate,6.5
+INC-10692,2025-06-16,Boston,Theft,Low,6.3
+INC-12292,2024-04-27,Oakland,Access violation,Low,7.5
+INC-12811,2024-08-01,Phoenix,Medical aid,Low,8.8
+INC-12778,2025-11-13,PHOENIX,Property damage,Low,9.3
+INC-10165,2025-06-03,Chicago,Property damage,Low,21.3
+INC-12381,2024-01-19,Dallas,Property damage,Moderate,9.5
+INC-12933,2024-03-09,Dallas,Property damage,High,10.6
+INC-13291,2025-03-09,Oakland,Near miss,Moderate,10.4
+INC-12640,2024-02-13,DALLAS,Access violation,Moderate,11.4
+INC-13127,2025-11-24,Phoenix,Property damage,Low,7.1
+INC-13582,2025-08-06,Chicago,Access violation,Moderate,7.3
+INC-11379,2025-09-16,Dallas,Access violation,Moderate,20.3
+INC-10196,2025-12-04,Denver,Slip or fall,Low,5.8
+INC-10238,2024-04-26,Denver,Access violation,High,3.6
+INC-10650,2024-06-11,Atlanta,Property damage,Low,6.4
+INC-11069,2024-06-06,Chicago,Access violation,Low,8.9
+INC-11355,2025-08-18,Oakland,Access violation,High,3.4
+INC-11424,2025-01-13,Denver,Access violation,High,14.7
+INC-12747,2024-10-18,Atlanta,Property damage,Moderate,9.7
+INC-10972,2025-09-14,Chicago,Near miss,Moderate,2.5
+INC-12487,2024-03-12,Boston,Near miss,Low,1.9
+INC-10045,2024-01-03,Atlanta,Property damage,Low,5.8
+INC-11586,2024-10-18, Phoenix ,Property damage,Low,9.6
+INC-11264,2025-02-15,Atlanta,Access violation,Low,18.3
+INC-10363,2024-07-12,Dallas,Near miss,Low,9.3
+INC-12309,2024-08-25,Denver,Access violation,Low,8.7
+INC-12959,2025-09-14,Dallas,Near miss,Low,20.6
+INC-11817,2025-03-06,Atlanta,Slip or fall,Moderate,10.6
+INC-12150,2025-09-28,Oakland,Access violation,Low,9.8
+INC-12410,2025-09-16,Dallas,Slip or fall,Low,19.2
+INC-11452,2025-07-11,Phoenix,Property damage,Low,9.3
+INC-11240,2025-06-07,Dallas,Near miss,Moderate,11.7
+INC-12391,2024-02-24,Oakland,Access violation,Low,5.8
+INC-11992,2025-01-10,Atlanta,Medical aid,Low,13.1
+INC-12609,2025-11-15,Oakland,Property damage,Moderate,5.9
+INC-12721,2024-01-04,Atlanta DC,Property damage,High,13.3
+INC-12065,2025-05-02,Dallas,Theft,Low,14.0
+INC-10176,2024-08-10,Dallas,Near miss,Moderate,13.0
+INC-11886,2025-09-09,DALLAS,Theft,Low,7.4
+INC-11532,2025-11-14,CHICAGO,Theft,Low,10.2
+INC-11963,2025-11-01,Atlanta,Near miss,Low,22.1
+INC-12678,2024-09-12,Phoenix,Access violation,,
+INC-12101,2025-12-31,SEATTLE,Near miss,Low,5.7
+INC-10664,2025-12-19,Seattle,Slip or fall,Low,6.4
+INC-10704,2025-06-05, Chicago ,Medical aid,Low,5.5
+INC-13158,2024-03-07,Phoenix,Slip or fall,Low,7.8
+INC-10857,2024-11-19,Chicago,Medical aid,High,3.0
+INC-11651,2025-03-26,Dallas,Access violation,Low,12.2
+INC-13307,2024-01-18,Seattle,Near miss,Moderate,12.5
+INC-10790,2025-07-17,Dallas,Medical aid,Low,8.8
+INC-13246,2025-10-16,Oakland,Medical aid,Moderate,7.5
+INC-10516,2025-02-06,Chicago,Property damage,Low,6.0
+INC-10841,2025-08-21,Dallas DC,Near miss,Moderate,13.2
+INC-10543,2024-07-20,Phoenix,Access violation,Low,12.8
+INC-10437,2025-03-04,Oakland,Near miss,Moderate,9.0
+INC-12978,2025-05-30,Dallas,Medical aid,Moderate,11.9
+INC-13044,2025-02-04,Dallas,Property damage,Moderate,
+INC-10322,2024-05-18,Chicago,Near miss,Critical,8.3
+INC-13312,2024-05-16,Oakland,Slip or fall,Low,
+INC-12276,2024-10-18,Denver,Access violation,Low,8.3
+INC-10730,2025-11-20,Phoenix,Near miss,Low,3.0
+INC-12788,2024-04-15, Phoenix ,Near miss,Low,11.6
+INC-11475,2025-04-08,SEATTLE,Medical aid,Low,7.2
+INC-10655,2024-11-12,Denver,Access violation,Low,9.7
+INC-12669,2024-03-08,Chicago,Slip or fall,Low,12.1
+INC-12026,2024-06-10,Phoenix,Property damage,Low,8.1
+INC-13329,2025-01-05,Denver,Near miss,Low,
+INC-13215,2024-09-18,Atlanta,Access violation,Moderate,4.1
+INC-13543,2025-09-13,Phoenix,Theft,Moderate,6.6
+INC-12490,2025-11-25,Seattle,Slip or fall,Low,7.2
+INC-12846,2024-01-22,Phoenix,Property damage,Low,2.4
+INC-11395,2025-05-13,Atlanta,Near miss,Low,12.8
+INC-10889,2024-07-19,Denver,Theft,Low,2.6
+INC-10496,2025-04-11,Seattle,,Moderate,7.2
+INC-12996,2024-09-20,Dallas,Property damage,Moderate,14.5
+INC-12077,2024-01-04,Oakland DC,Slip or fall,Low,12.7
+INC-11756,2025-12-13,Dallas,Near miss,Moderate,18.5
+INC-13435,2025-09-22,Dallas,Property damage,Low,20.6
+INC-11320,2025-02-14, Chicago ,Near miss,Low,17.3
+INC-13558,2025-12-07,Atlanta,Near miss,Moderate,9.3
+INC-13216,2024-07-24,Phoenix,Near miss,Moderate,3.0
+INC-11523,2025-12-12,Phoenix,Near miss,Low,5.7
+INC-11567,2024-05-18,Phoenix,Slip or fall,Low,9.9
+INC-12027,2025-06-25,Phoenix,Access violation,High,6.8
+INC-12321,2025-08-06,Denver DC,Property damage,Critical,10.7
+INC-12225,2024-03-24,Dallas,Slip or fall,High,
+INC-11216,2025-01-02,Seattle,Access violation,Low,7.7
+INC-10957,2024-08-16,Atlanta,Slip or fall,Low,3.2
+INC-12783,2024-09-21,Denver DC,Slip or fall,Low,6.3
+INC-10581,2025-04-04,Denver,Access violation,Low,6.7
+INC-11172,2024-02-14, Chicago ,Slip or fall,Low,11.2
+INC-10653,2024-02-28,Denver DC,Access violation,Moderate,14.5
+INC-10169,2024-03-26,Denver,Access violation,Moderate,11.5
+INC-13338,2025-02-05, Oakland ,Slip or fall,Low,14.1
+INC-10780,2025-10-31,DALLAS,Near miss,Low,
+INC-12170,2024-05-08,Oakland,Medical aid,Low,4.6
+INC-11984,2025-12-11,Phoenix,Near miss,Moderate,3.8
+INC-11275,2024-06-29,Boston,Medical aid,,4.4
+INC-11736,2024-01-16,Seattle,Near miss,Low,10.4
+INC-10597,2024-02-13,Denver,Medical aid,Moderate,6.0
+INC-13383,2025-12-13,Phoenix,Theft,Low,5.7
+INC-11484,2024-12-26,Dallas,Near miss,Moderate,8.7
+INC-10151,2024-09-04,Chicago,Near miss,Moderate,6.1
+INC-11539,2025-02-21,Atlanta,Slip or fall,High,12.1
+INC-10156,2024-12-14,Dallas,Near miss,High,9.5
+INC-12052,2024-05-20,Chicago,Access violation,High,5.1
+INC-13133,2025-11-11,Atlanta,Property damage,Moderate,10.1
+INC-10906,2024-03-28,Denver,Access violation,Moderate,4.7
+INC-13356,2025-03-24,Atlanta,Medical aid,Low,10.5
+INC-11267,2025-05-26,Phoenix,Slip or fall,Low,12.1
+INC-13465,2024-02-14,Atlanta,Access violation,Moderate,5.6
+INC-13370,2025-11-24,Atlanta,Property damage,Moderate,3.4
+INC-12373,2025-07-18,Atlanta,Medical aid,Moderate,12.9
+INC-10328,2025-10-20,Chicago,Theft,Low,3.9
+INC-12548,2024-01-12,Oakland,Access violation,Low,2.5
+INC-11189,2025-08-04,BOSTON,Near miss,Low,16.6
+INC-13023,2024-03-02,Chicago DC,Property damage,Moderate,9.4
+INC-13366,2025-05-07,Chicago,Access violation,Low,8.0
+INC-11707,2025-03-09,Dallas,Property damage,Moderate,14.1
+INC-13326,2025-07-13,Phoenix,Near miss,Low,10.5
+INC-12997,2025-07-15,Phoenix,Slip or fall,Low,6.8
+INC-10993,2025-03-20,Atlanta,Access violation,Moderate,5.5
+INC-10190,2025-07-24,Phoenix,Near miss,Low,12.6
+INC-12813,2025-06-26,ATLANTA,Access violation,Low,13.1
+INC-10814,2025-08-15,Phoenix,Medical aid,Low,3.8
+INC-13537,2025-03-27,Phoenix,Near miss,Low,6.6
+INC-12856,2025-06-17,Chicago,Near miss,Moderate,9.8
+INC-10777,2025-04-04,Atlanta,Access violation,Low,12.8
+INC-12664,2025-06-17,Seattle,Medical aid,Low,6.6
+INC-13490,2025-06-29,Dallas,Near miss,Moderate,16.7
+INC-10302,2024-12-13,Dallas,Access violation,Low,11.5
+INC-12303,2025-09-30,Phoenix,Theft,Low,9.0
+INC-11970,2024-06-03,Dallas,Near miss,Low,7.7
+INC-10210,2025-11-22,Atlanta,Slip or fall,Low,19.7
+INC-10321,2024-11-05,Seattle,Near miss,Low,13.3
+INC-13544,2025-06-16,Phoenix,,Moderate,3.2
+INC-10707,2024-12-20,Seattle,Property damage,Moderate,5.7
+INC-11802,2024-03-07, Phoenix ,Theft,Moderate,14.5
+INC-11661,2024-08-18,CHICAGO,Access violation,Moderate,7.9
+INC-11354,2024-02-07,Phoenix DC,Near miss,Low,10.0
+INC-11592,2024-03-29,Chicago,Property damage,Low,4.1
+INC-11990,2025-12-13,Phoenix,Near miss,High,18.6
+INC-11350,2025-12-27,Atlanta,Slip or fall,Moderate,6.2
+INC-13042,2025-01-31,Chicago,Access violation,Low,17.0
+INC-10285,2025-01-09,Oakland,Medical aid,Low,5.2
+INC-11973,2025-05-05,Atlanta DC,Slip or fall,Moderate,8.9
+INC-10987,2024-10-07,ATLANTA,Medical aid,Low,16.9
+INC-11449,2024-02-27,Phoenix,Slip or fall,Low,15.1
+INC-11793,2025-12-13, Seattle ,Near miss,High,5.3
+INC-12529,2025-08-08,Dallas,Access violation,Low,10.5
+INC-12798,2025-09-11,Dallas,Property damage,Low,12.3
+INC-11989,2024-05-04,Oakland,Near miss,Moderate,8.8
+INC-10120,2025-02-07,Oakland,Near miss,Low,10.3
+INC-12624,2025-12-26,Boston,Access violation,Low,3.3
+INC-11947,2024-02-02,Boston,Near miss,Moderate,6.5
+INC-12528,2025-11-17,Chicago,Access violation,Low,10.9
+INC-13045,2024-02-23,Phoenix,Access violation,Moderate,7.6
+INC-10032,2025-05-07,Chicago,Near miss,Low,10.6
+INC-13396,2024-01-29,Dallas,Theft,,11.7
+INC-10917,2025-12-18,Dallas,Slip or fall,Moderate,11.9
+INC-13520,2024-03-29,CHICAGO,Theft,Low,10.0
+INC-11698,2025-08-21,Dallas,Near miss,High,7.9
+INC-11492,2024-08-16,Denver,Access violation,Low,4.4
+INC-11617,2025-11-25,Dallas,,Low,11.0
+INC-12960,2025-08-05,Atlanta,Slip or fall,Moderate,17.0
+INC-11722,2024-10-12,Dallas DC,,Low,11.6
+INC-13091,2025-07-15,Dallas,Property damage,Low,18.1
+INC-11454,2025-10-02,Oakland,Slip or fall,Moderate,9.1
+INC-13014,2024-01-01,Phoenix,Access violation,Low,13.3
+INC-12596,2024-09-23,Phoenix,Near miss,Low,3.4
+INC-10576,2024-03-08,Phoenix,Access violation,Moderate,4.3
+INC-13405,2025-04-15,Atlanta,Access violation,Moderate,6.4
+INC-12188,2024-09-13,Dallas DC,Property damage,Moderate,12.9
+INC-11535,2024-07-05,Chicago,Slip or fall,Moderate,
+INC-10599,2025-12-08,Phoenix,Property damage,Low,6.3
+INC-13030,2025-10-14,Phoenix,Near miss,High,4.4
+INC-10641,2025-10-16,Chicago,Theft,Low,6.9
+INC-11602,2024-10-25,Dallas,Slip or fall,Low,15.3
+INC-10508,2024-01-02,Atlanta,Access violation,Moderate,12.1
+INC-13274,2025-05-26,Dallas,Theft,,11.9
+INC-10467,2025-08-03,Dallas,Near miss,Low,6.3
+INC-11286,2024-11-07,Phoenix,Slip or fall,Low,11.6
+INC-11347,2024-08-03,Phoenix,Medical aid,Low,8.6
+INC-11374,2025-12-17, Atlanta ,Theft,Low,13.9
+INC-10765,2025-11-15,Dallas,Near miss,Low,
+INC-11418,2024-07-12,Atlanta,Theft,Moderate,5.2
+INC-12179,2024-07-12,Oakland,Access violation,Low,13.4
+INC-12910,2024-11-09,Dallas,Access violation,Moderate,8.2
+INC-10823,2025-01-11,Phoenix,Near miss,Low,6.3
+INC-11434,2024-06-25, Phoenix ,Access violation,Low,4.5
+INC-11621,2025-06-27,OAKLAND,Medical aid,Low,17.1
+INC-12475,2025-01-07,Denver,Property damage,Moderate,
+INC-10774,2025-09-05,Oakland,Access violation,High,3.1
+INC-11472,2024-06-23,Oakland,Access violation,Moderate,11.3
+INC-11098,2024-05-29,Seattle,Slip or fall,Moderate,7.1
+INC-10299,2024-02-11,Denver,Slip or fall,High,17.5
+INC-13311,2025-09-28,Chicago,Access violation,Low,15.1
+INC-13449,2025-11-15, Dallas ,Access violation,Moderate,8.9
+INC-13160,2025-11-30,Denver,Near miss,Low,8.9
+INC-12763,2025-07-21,Seattle,Near miss,Moderate,6.3
+INC-12474,2024-01-13,Chicago,Property damage,Low,9.0
+INC-11754,2025-09-30,Dallas,Theft,Moderate,8.5
+INC-11339,2025-05-22,Phoenix,Slip or fall,High,16.9
+INC-11822,2025-06-15,Atlanta,Medical aid,Low,6.5
+INC-11047,2024-02-24,Chicago,Slip or fall,Moderate,4.8
+INC-12961,2024-03-03,Denver,Slip or fall,Low,8.3
+INC-10634,2025-06-14,Dallas,Near miss,Moderate,15.4
+INC-10162,2024-05-14,Denver,Slip or fall,Low,4.5
+INC-10109,2025-02-12,Denver,Property damage,Low,10.3
+INC-12161,2025-03-29,Phoenix DC,Access violation,Low,5.2
+INC-12746,2024-10-19,Atlanta,Access violation,Low,4.7
+INC-11293,2025-09-02,SEATTLE,Medical aid,Moderate,4.3
+INC-12805,2024-05-14,Phoenix,Access violation,High,6.5
+INC-11237,2025-10-01,Oakland,Slip or fall,Moderate,10.8
+INC-10758,2024-04-02,Oakland,Access violation,Low,
+INC-10909,2024-09-06,Chicago,Access violation,Low,6.5
+INC-12753,2024-08-23,Dallas,Theft,High,15.4
+INC-12477,2024-05-12,Seattle,Property damage,Low,23.1
+INC-11375,2024-02-25,Seattle,Medical aid,Low,5.6
+INC-11489,2025-02-12,Boston,Access violation,Low,4.1
+INC-10523,2024-03-01,Boston,Access violation,Moderate,4.8
+INC-10427,2025-08-07,Denver,Near miss,Low,7.7
+INC-11684,2024-02-09,OAKLAND,Access violation,Low,8.4
+INC-12315,2025-05-13,Dallas,Property damage,Moderate,7.5
+INC-12671,2024-06-25,Phoenix,Access violation,Low,6.9
+INC-13099,2024-11-13,Atlanta,Access violation,Low,4.1
+INC-11213,2025-05-10,Oakland,Property damage,Moderate,13.9
+INC-12970,2024-04-22,Phoenix,Theft,Low,4.2
+INC-10413,2025-11-30, Chicago ,Access violation,Moderate,8.7
+INC-11577,2025-03-05,DENVER,Near miss,High,7.6
+INC-13436,2025-11-27,Phoenix,Property damage,High,10.0
+INC-13415,2024-05-28,Denver,Medical aid,Low,15.0
+INC-13533,2024-05-28,Atlanta,Property damage,Low,4.8
+INC-10433,2024-02-01,Phoenix,Near miss,Low,5.1
+INC-12257,2024-08-30,DALLAS,Medical aid,Low,13.2
+INC-12723,2025-03-21,Oakland,Access violation,Low,3.3
+INC-12426,2025-02-20,Denver,Slip or fall,Low,10.6
+INC-10825,2025-04-23,Oakland,Access violation,Low,7.1
+INC-13367,2024-02-22,Atlanta,Near miss,Low,4.9
+INC-11839,2024-11-05,Phoenix,,Moderate,8.6
+INC-10192,2024-08-09,Atlanta,Property damage,Moderate,5.5
+INC-11462,2025-09-10,Phoenix,Access violation,Critical,7.3
+INC-13347,2024-10-11,DALLAS,Slip or fall,Moderate,
+INC-13289,2025-08-17,Atlanta,Slip or fall,Moderate,8.8
+INC-11062,2025-09-08,Seattle,Near miss,High,9.8
+INC-11312,2025-10-09,Atlanta,Access violation,Low,9.2
+INC-13083,2024-11-28,Atlanta,Slip or fall,Low,6.2
+INC-10651,2024-11-23,Phoenix,Access violation,Low,4.7
+INC-13444,2025-10-13,Denver,Near miss,Moderate,3.3
+INC-11241,2024-11-27, Dallas ,Slip or fall,Low,8.7
+INC-13447,2025-12-23,Oakland,Access violation,Moderate,6.8
+INC-11504,2025-01-18,Denver,Near miss,Moderate,6.4
+INC-11030,2024-02-29,Phoenix,Near miss,Low,8.1
+INC-11505,2025-10-11,Dallas,Near miss,Low,12.4
+INC-12600,2024-10-10,Oakland,Access violation,High,2.4
+INC-13245,2025-08-05,Boston,Medical aid,Low,5.2
+INC-12184,2024-04-25,Oakland,Medical aid,Moderate,5.8
+INC-11200,2024-09-12,Atlanta,Access violation,Moderate,6.4
+INC-11359,2025-04-23,Dallas,Near miss,High,17.9
+INC-12352,2025-12-11,Oakland,Slip or fall,Low,7.2
+INC-13170,2024-05-27,Dallas,Slip or fall,Low,17.7
+INC-11725,2025-01-12,Chicago,Slip or fall,Low,2.6
+INC-11018,2025-04-07,Atlanta,Near miss,Low,8.3
+INC-11662,2024-12-17,Chicago,Near miss,,3.6
+INC-13384,2024-04-27,Denver,Slip or fall,Low,6.8
+INC-10146,2025-01-08,Atlanta,Near miss,Moderate,15.7
+INC-13267,2024-09-09,Boston,Access violation,Low,7.9
+INC-10876,2025-12-31,Atlanta,Access violation,Low,6.3
+INC-12436,2024-02-09,Phoenix,Near miss,Moderate,9.7
+INC-10573,2024-12-30,Oakland DC,Theft,Low,3.9
+INC-10002,2025-05-19,Denver,Property damage,Moderate,10.0
+INC-12178,2024-07-11,Seattle,Access violation,High,3.0
+INC-13499,2025-01-08,Dallas,Slip or fall,Low,11.3
+INC-13117,2025-10-15,Dallas,Access violation,Low,
+INC-12507,2024-03-30, Phoenix ,Slip or fall,Moderate,12.2
+INC-10683,2025-04-21,Atlanta,Property damage,Low,5.5
+INC-13043,2025-11-12,Denver,Access violation,Moderate,8.8
+INC-12264,2025-11-11,DALLAS,Slip or fall,Low,17.6
+INC-10877,2025-03-18,Phoenix,Property damage,Low,9.1
+INC-10752,2024-05-02,Dallas,Medical aid,Low,11.6
+INC-10776,2025-01-17,SEATTLE,Theft,Moderate,9.7
+INC-10867,2025-02-09,PHOENIX,Medical aid,Low,7.1
+INC-12193,2024-12-23,Denver,Access violation,Moderate,11.2
+INC-11261,2025-06-04,Atlanta,Near miss,Low,7.3
+INC-11738,2025-07-07,Boston,Slip or fall,Low,4.8
+INC-12231,2025-03-21,Dallas,Property damage,Low,6.9
+INC-12374,2024-11-28,Atlanta,Property damage,Low,7.0
+INC-11820,2024-08-28,Seattle DC,Near miss,Low,3.9
+INC-11336,2025-06-17,Phoenix,Theft,Moderate,4.1
+INC-13585,2025-11-10,Phoenix DC,Medical aid,Moderate,4.9
+INC-10955,2025-12-03, Denver ,Property damage,Moderate,7.1
+INC-13277,2025-09-18,Dallas,Slip or fall,Low,16.6
+INC-12316,2025-08-08,Dallas,Near miss,Low,14.9
+INC-11116,2024-04-19,Dallas,Access violation,Moderate,9.7
+INC-13483,2025-01-30,Chicago,Slip or fall,Moderate,5.5
+INC-11476,2024-04-29,Seattle,Property damage,Moderate,5.5
+INC-13163,2025-05-26,Phoenix,Access violation,High,12.5
+INC-10865,2024-12-03,Phoenix,Access violation,High,9.4
+INC-10884,2025-03-08,Phoenix,Near miss,Low,8.5
+INC-12605,2025-03-22, Atlanta ,Slip or fall,Low,9.2
+INC-10526,2025-05-23,Oakland,Property damage,Low,3.8
+INC-11575,2024-06-03,Dallas DC,Access violation,Low,13.7
+INC-11448,2024-11-08,PHOENIX,Access violation,Moderate,6.2
+INC-11477,2024-09-08,Boston,Property damage,Moderate,4.2
+INC-13079,2025-08-15,Chicago,Medical aid,,12.2
+INC-11260,2025-08-16,Seattle,Medical aid,Moderate,7.1
+INC-12612,2025-08-01,Dallas,Access violation,Moderate,7.3
+INC-12625,2025-06-25,Atlanta,Access violation,Moderate,13.9
+INC-10086,2025-02-06,Atlanta,Near miss,Low,4.3
+INC-11349,2024-09-11,Atlanta,Property damage,Moderate,10.2
+INC-10357,2025-06-12,Phoenix,Medical aid,Low,12.9
+INC-10193,2025-12-18,Phoenix,Access violation,Low,5.6
+INC-11316,2024-07-17,Denver,Property damage,Low,14.8
+INC-11153,2024-04-20,Denver,Access violation,Moderate,8.7
+INC-13351,2025-02-08,Dallas,Near miss,Moderate,20.6
+INC-12567,2025-07-13,Dallas DC,Access violation,Low,12.0
+INC-10280,2024-08-24,Atlanta,Near miss,Moderate,18.4
+INC-13580,2024-04-27,Chicago,Slip or fall,High,14.0
+INC-12427,2025-02-17, Dallas ,Near miss,Moderate,11.6
+INC-10188,2025-08-25,Denver,Slip or fall,Low,2.6
+INC-11093,2025-03-13,Phoenix DC,Theft,Moderate,10.0
+INC-10421,2024-10-31,Dallas,Near miss,Low,12.6
+INC-12754,2024-01-01,Denver,,Low,3.6
+INC-10220,2025-02-05,Chicago,Slip or fall,Moderate,12.2
+INC-11004,2024-02-27,CHICAGO,Access violation,Low,6.0
+INC-13492,2024-04-07,Seattle,Property damage,Moderate,4.9
+INC-10563,2025-03-05,Atlanta,Slip or fall,Moderate,7.4
+INC-10076,2025-09-24,Phoenix,Theft,Low,10.5
+INC-13019,2025-07-21,Oakland,Access violation,Critical,10.4
+INC-11185,2024-12-03,Seattle,Theft,Moderate,15.5
+INC-12263,2025-04-01,Atlanta,Access violation,High,
+INC-11152,2024-06-25,Denver,Slip or fall,Low,5.4
+INC-11415,2025-03-25,DALLAS,Access violation,Moderate,6.6
+INC-11228,2025-02-26,Chicago,Near miss,Moderate,10.3
+INC-10848,2025-10-09,Boston,Near miss,High,8.0
+INC-11372,2025-07-18,ATLANTA,Slip or fall,Moderate,
+INC-11102,2025-06-05,Dallas,Property damage,Low,12.7
+INC-10052,2024-09-23, Oakland ,Near miss,Low,16.3
+INC-10025,2025-04-09,Chicago,Near miss,Moderate,11.2
+INC-12343,2025-12-15,Dallas,Access violation,Moderate,15.3
+INC-11972,2025-02-10,Boston,Access violation,Moderate,9.9
+INC-13546,2025-10-08,Phoenix,Slip or fall,Moderate,4.4
+INC-11501,2025-04-07,SEATTLE,,Low,6.8
+INC-12911,2025-03-27,Phoenix,Near miss,Low,4.4
+INC-10802,2024-06-08,Dallas,Access violation,Low,13.0
+INC-12762,2025-05-26,Atlanta,Access violation,Low,10.1
+INC-10907,2024-08-31,Chicago,Access violation,High,5.1
+INC-11494,2024-06-22,Oakland,Slip or fall,Low,8.6
+INC-11807,2024-10-12,Dallas DC,Property damage,Critical,24.2
+INC-13572,2025-04-04,Chicago DC,Slip or fall,Low,
+INC-12832,2024-10-20,Seattle,Property damage,Moderate,
+INC-10912,2024-09-26,Phoenix,Near miss,Low,7.5
+INC-10950,2025-12-14,Phoenix,Near miss,Moderate,5.9
+INC-10921,2025-06-05,Chicago,Access violation,Low,2.9
+INC-10439,2025-08-02,Denver,Theft,Low,8.5
+INC-12585,2025-05-07,Oakland,Access violation,Low,7.0
+INC-12396,2024-09-26,Phoenix,Near miss,Low,10.7
+INC-10908,2024-04-01,Atlanta,Near miss,Moderate,8.9
+INC-13198,2024-05-20,Dallas,Property damage,Low,13.6
+INC-11765,2024-06-25,Chicago,Near miss,Moderate,9.1
+INC-10551,2024-01-13,Dallas,Slip or fall,Low,14.2
+INC-13164,2024-02-15,Dallas,Slip or fall,Low,14.0
+INC-10919,2024-12-05,Dallas DC,Property damage,High,13.9
+INC-12462,2025-03-19,Chicago,Access violation,Low,6.4
+INC-11017,2025-10-09,Oakland,Access violation,Moderate,4.8
+INC-12743,2024-06-13,Dallas,Access violation,Low,10.8
+INC-12097,2024-08-15,Seattle,Theft,Low,3.6
+INC-10793,2025-07-01,Denver,Near miss,Low,11.0
+INC-11195,2024-03-29,Dallas,Slip or fall,Low,17.7
+INC-12731,2025-06-05,Chicago,Near miss,,
+INC-10622,2025-09-09,Oakland,Near miss,Low,5.4
+INC-12447,2025-07-08, Denver ,Access violation,,
+INC-11585,2025-10-27,Phoenix,Slip or fall,Moderate,16.8
+INC-10392,2025-04-15,Phoenix DC,Medical aid,Low,5.5
+INC-13425,2024-05-15,Oakland,Property damage,Low,9.8
+INC-11939,2024-01-15,Phoenix,Slip or fall,High,5.3
+INC-11686,2025-12-12,Chicago,Access violation,Low,7.8
+INC-12080,2025-06-19,Dallas,Near miss,Moderate,8.4
+INC-12930,2024-12-01,Chicago,Near miss,Moderate,15.4
+INC-10984,2025-07-27,Phoenix,Near miss,Low,4.6
+INC-11847,2025-06-24,Phoenix,Slip or fall,High,7.6
+INC-12541,2025-04-11,Seattle,Access violation,Moderate,3.9
+INC-11706,2025-02-01,Chicago,Property damage,Critical,11.4
+INC-12801,2024-02-02,Denver,Medical aid,Moderate,3.4
+INC-10769,2024-10-06,Denver,Access violation,Low,14.9
+INC-11996,2025-03-11,Chicago,Slip or fall,Low,4.2
+INC-12322,2025-06-11,Denver,Access violation,Low,5.0
+INC-10900,2024-02-13,Denver,Access violation,High,12.0
+INC-12346,2024-10-22,Seattle,Property damage,Low,5.2
+INC-10014,2025-01-27,Oakland,Near miss,Low,4.6
+INC-12151,2024-01-11,CHICAGO,Property damage,Moderate,6.7
+INC-10442,2025-11-20, Phoenix ,Property damage,Low,3.1
+INC-13482,2025-04-11,Seattle,Near miss,Moderate,16.9
+INC-13571,2024-11-10,Dallas,Theft,Low,10.1
+INC-13591,2024-08-17, Dallas ,Access violation,High,14.3
+INC-11545,2024-11-14,Seattle,Theft,Low,13.2
+INC-11644,2024-04-18,Dallas,Property damage,Low,10.6
+INC-13540,2024-12-26,Atlanta,Access violation,Moderate,4.0
+INC-11804,2024-01-09,Phoenix,Access violation,High,4.6
+INC-11066,2025-06-05,Seattle,Theft,Moderate,3.7
+INC-11016,2024-04-06,Dallas,Theft,Low,11.9
+INC-11179,2024-08-28,PHOENIX,Access violation,Low,4.1
+INC-12872,2024-05-05,Phoenix,Slip or fall,Low,6.8
+INC-11441,2024-11-10,Atlanta,Theft,Low,8.4
+INC-10864,2024-09-05,Atlanta DC,Slip or fall,Low,4.8
+INC-11107,2024-01-06,Dallas,Property damage,Low,7.5
+INC-10729,2025-01-08,Oakland,Property damage,Low,7.0
+INC-11164,2024-11-23,Oakland,Slip or fall,Low,4.0
+INC-10583,2024-12-03,Boston,Near miss,Low,32.4
+INC-12488,2024-06-01,Denver,Near miss,Low,12.2
+INC-12196,2024-05-29,Chicago,Slip or fall,Moderate,21.3
+INC-11248,2024-06-04,DALLAS,Slip or fall,Low,16.0
+INC-10353,2025-08-13,Denver,Access violation,Low,4.4
+INC-13012,2024-11-04, Denver ,Access violation,,6.7
+INC-13199,2024-01-10,Oakland,Near miss,Low,4.3
+INC-13121,2025-10-23, Chicago ,Near miss,Low,9.8
+INC-10896,2025-06-10,Chicago,Access violation,Moderate,6.3
+INC-13011,2024-10-26,Dallas,Near miss,Low,7.8
+INC-12096,2024-11-20, Atlanta ,Medical aid,Moderate,9.1
+INC-12845,2024-04-01,Boston,Slip or fall,High,4.6
+INC-10734,2024-10-29,Oakland,Access violation,Low,14.7
+INC-12326,2024-08-12,Dallas,Access violation,Low,14.4
+INC-11193,2025-01-20,Denver,Theft,Moderate,7.0
+INC-12055,2025-04-29,Dallas,Slip or fall,Low,10.7
+INC-11436,2024-07-07,Oakland,Access violation,High,3.4
+INC-12654,2024-12-21,Dallas,Near miss,Critical,12.7
+INC-11628,2024-04-01,OAKLAND,Slip or fall,Moderate,10.1
+INC-10194,2024-01-01,Phoenix DC,Property damage,Low,15.5
+INC-12470,2024-07-18,Dallas,Access violation,Low,8.4
+INC-13031,2024-11-27,Atlanta,Access violation,High,5.3
+INC-10029,2025-03-15,Phoenix,Access violation,Moderate,10.9
+INC-11625,2024-10-04,Seattle,Access violation,Low,19.0
+INC-12076,2024-10-01,Atlanta,Slip or fall,Moderate,7.6
+INC-13018,2024-01-20, Denver ,Property damage,Moderate,2.7
+INC-11565,2024-04-07,Phoenix,Access violation,Low,5.1
+INC-13512,2025-08-19,Dallas,Access violation,Low,10.2
+INC-11578,2024-02-26,Chicago,Slip or fall,,7.2
+INC-12821,2025-11-05,Phoenix,Access violation,High,3.8
+INC-13205,2024-05-24,Dallas,Access violation,Moderate,9.6
+INC-13003,2024-03-03,Seattle,Access violation,Low,8.2
+INC-12667,2024-09-01,Atlanta,Slip or fall,Moderate,4.2
+INC-10763,2025-08-31,Dallas,Property damage,Low,6.1
+INC-11816,2025-11-13,Boston,Access violation,Low,4.4
+INC-11315,2025-01-23,Chicago,,High,11.1
+INC-11095,2024-05-26,Phoenix,Property damage,Low,3.2
+INC-10020,2024-05-20,Chicago,Access violation,Low,5.0
+INC-10610,2024-10-14,Phoenix,Slip or fall,Low,4.7
+INC-10388,2024-11-08,Oakland,Slip or fall,Low,7.5
+INC-11888,2024-09-30,Phoenix,Slip or fall,Low,6.0
+INC-11830,2024-08-31,Atlanta,Access violation,Moderate,10.5
+INC-11665,2024-05-08,Oakland,Near miss,Moderate,10.4
+INC-13365,2024-01-15,Boston,Slip or fall,Low,9.8
+INC-13541,2025-09-11,Denver,Access violation,Moderate,3.0
+INC-10672,2025-10-06,Phoenix,Slip or fall,Low,12.3
+INC-11611,2025-04-10,Chicago,Near miss,Low,
+INC-12556,2024-04-03,Dallas,Access violation,Moderate,22.2
+INC-10873,2025-10-14,Boston,Access violation,Low,3.5
+INC-11860,2024-08-12,Dallas,Theft,Low,13.5
+INC-10213,2024-03-22,Oakland,Theft,Low,
+INC-10420,2024-05-04,Seattle,Property damage,Moderate,8.8
+INC-12060,2024-08-28,Dallas,Access violation,Low,19.3
+INC-13256,2024-07-20,Dallas,Slip or fall,Low,11.8
+INC-11702,2025-08-29,Phoenix,Slip or fall,Low,4.7
+INC-12955,2024-09-27, Denver ,Near miss,High,7.0
+INC-12310,2025-05-04,Boston,Access violation,High,7.4
+INC-10144,2025-06-06,Denver,Near miss,Low,9.9
+INC-10667,2025-12-18,Seattle,Property damage,Critical,8.4
+INC-11119,2024-07-28,Dallas,Access violation,Low,7.1
+INC-12222,2024-04-01,Atlanta,Slip or fall,Moderate,5.5
+INC-10827,2024-05-29,Boston,Near miss,Low,
+INC-12972,2025-08-09,Chicago,Property damage,Low,8.8
+INC-13314,2024-10-14,Oakland,Property damage,,14.3
+INC-10143,2024-10-16,Dallas,,Moderate,12.2
+INC-13463,2024-06-19,Phoenix,Access violation,Low,8.9
+INC-13491,2024-11-10,Oakland,Access violation,Moderate,10.1
+INC-10390,2024-12-05,Oakland,Access violation,Moderate,3.8
+INC-10822,2025-06-12,Chicago,Access violation,Moderate,6.9
+INC-12443,2024-06-09,Phoenix,Near miss,Moderate,14.7
+INC-12571,2025-11-26,Atlanta,Near miss,Low,12.0
+INC-11515,2025-01-14, Dallas ,Medical aid,High,11.6
+INC-11879,2025-12-15,Oakland,Near miss,Low,10.6
+INC-10041,2025-01-14,Atlanta,Near miss,Low,7.4
+INC-10106,2025-03-07,Denver DC,Access violation,Moderate,2.7
+INC-11122,2025-11-30,Seattle,Near miss,Low,16.1
+INC-10387,2024-10-20,Dallas,Access violation,Moderate,6.6
+INC-10834,2025-02-24,Phoenix,Access violation,Low,7.0
+INC-11587,2025-05-23,Oakland,Near miss,Low,10.4
+INC-12228,2024-09-30,Denver,Slip or fall,Low,7.9
+INC-13511,2025-11-23,Atlanta,Slip or fall,Low,11.1
+INC-11594,2025-11-17,Dallas,Access violation,Low,13.1
+INC-12787,2025-03-23,Chicago,Property damage,Low,8.6
+INC-12199,2024-01-04,Boston,Property damage,Low,8.2
+INC-10087,2025-08-04,Boston,Access violation,Critical,10.4
+INC-11401,2025-11-04,Phoenix,Slip or fall,High,
+INC-12297,2024-11-08,Phoenix,Access violation,Low,
+INC-11570,2024-07-03,Boston,Access violation,Low,3.3
+INC-13306,2024-05-06,Boston,Access violation,Low,8.3
+INC-12110,2025-01-21,Denver,Near miss,Moderate,5.8
+INC-12818,2025-10-12,Oakland,Near miss,Low,4.4
+INC-12800,2025-09-12,Atlanta,Theft,Moderate,10.4
+INC-10717,2024-04-25,Oakland,Property damage,Low,11.6
+INC-10578,2024-08-28, Dallas ,Property damage,Low,11.2
+INC-13125,2024-09-01,Oakland,Medical aid,Low,17.3
+INC-12353,2024-01-11,Chicago,Property damage,Moderate,8.9
+INC-13041,2024-06-22,Phoenix,Access violation,Moderate,6.8
+INC-10736,2024-07-12,Chicago,Access violation,Low,5.8
+INC-10450,2024-03-08,Boston,Near miss,Low,4.2
+INC-12517,2025-09-09,Oakland,Slip or fall,High,11.9
+INC-10431,2024-10-18,Oakland,Property damage,Low,6.0
+INC-13067,2024-06-05,Dallas,Slip or fall,Critical,5.6
+INC-12231,2025-03-21,Dallas,Property damage,Low,6.9
+INC-11411,2025-10-12,Denver,Property damage,Moderate,9.2
+INC-12613,2024-10-30,Oakland,Slip or fall,Critical,5.9
+INC-13557,2025-04-01,Denver,Theft,Low,8.4
+INC-11405,2024-10-29,Chicago,Slip or fall,Moderate,6.6
+INC-11692,2025-02-17,Denver,Near miss,Low,8.3
+INC-12708,2024-11-17,Atlanta,Property damage,Low,6.1
+INC-12232,2025-10-24,Chicago,Property damage,Moderate,3.7
+INC-12931,2024-08-03,DENVER,Near miss,Low,20.2
+INC-11806,2024-06-17,Oakland,Access violation,Low,11.4
+INC-13488,2024-07-12,Oakland,Near miss,Moderate,4.3
+INC-10682,2025-05-11,Seattle,Theft,Moderate,6.6
+INC-13353,2025-10-03,Phoenix DC,Access violation,Low,6.1
+INC-11776,2025-12-03,Phoenix,Access violation,Moderate,5.4
+INC-10297,2025-02-17,Seattle,Theft,Moderate,9.3
+INC-11823,2024-03-31,Boston,Property damage,Moderate,8.7
+INC-13466,2024-02-23,Atlanta,Medical aid,Moderate,20.3
+INC-13081,2024-06-09,Oakland,Access violation,Low,7.1
+INC-11280,2024-06-02,Atlanta,Near miss,Moderate,5.0
+INC-12940,2024-05-26,Oakland,Near miss,Moderate,7.7
+INC-13006,2024-12-10,Dallas,Slip or fall,Low,16.0
+INC-13526,2025-07-18,Phoenix,Slip or fall,Low,10.7
+INC-11064,2024-06-08,Atlanta,Property damage,Low,7.5
+INC-11796,2024-12-10,Oakland,Theft,Low,9.3
+INC-10411,2024-06-13,Seattle,Slip or fall,Low,2.7
+INC-12621,2025-02-22, Phoenix ,Near miss,Low,8.9
+INC-11178,2024-06-19,Phoenix,Property damage,Moderate,10.1
+INC-12481,2025-06-12,Seattle,Near miss,High,9.0
+INC-11730,2024-04-17,SEATTLE,Medical aid,Low,7.9
+INC-12794,2025-06-20,Chicago,Near miss,Low,9.2
+INC-11218,2024-08-11,Chicago,Near miss,Low,5.9
+INC-11667,2025-10-09,Seattle,Near miss,Moderate,9.2
+INC-12633,2025-03-16,Seattle,Access violation,Low,
+INC-10779,2024-06-18,Phoenix,Access violation,Moderate,7.3
+INC-10117,2025-10-06,Phoenix,Property damage,Low,13.4
+INC-11551,2024-05-12,Seattle,Access violation,Low,4.3
+INC-13093,2024-07-01,DALLAS,Near miss,Low,15.3
+INC-12325,2025-04-03,Denver,Property damage,Moderate,5.0
+INC-12191,2024-08-01,Atlanta,Access violation,Moderate,14.7
+INC-12842,2025-05-26,Atlanta,Theft,Moderate,18.1
+INC-11373,2024-04-14,Dallas,Slip or fall,Low,
+INC-13464,2025-04-28,Dallas,Theft,Moderate,14.2
+INC-13070,2024-09-04,Chicago,Near miss,Moderate,3.2
+INC-10102,2025-12-26,Dallas DC,Access violation,Low,9.6
+INC-12234,2025-04-10,PHOENIX,Theft,High,3.9
+INC-12878,2025-02-10,Boston,Near miss,Low,4.5
+INC-11478,2025-07-16,Oakland,Near miss,Low,9.4
+INC-12100,2025-11-07,Dallas,Near miss,Moderate,17.2
+INC-12394,2025-07-27,Seattle,Access violation,Low,5.7
+INC-11138,2024-06-07,Denver DC,Near miss,Low,7.4
+INC-11762,2025-01-15,Chicago,Medical aid,Moderate,10.3
+INC-13342,2025-12-31,Dallas,Near miss,Moderate,9.6
+INC-12982,2024-08-11,Chicago,Property damage,Moderate,10.1
+INC-10981,2025-11-28,Dallas,Property damage,Low,
+INC-10074,2024-02-12,Dallas,Near miss,Low,10.3
+INC-10047,2024-04-12,Chicago,Medical aid,High,4.3
+INC-12679,2024-03-14,Dallas,Medical aid,Moderate,11.2
+INC-12693,2025-01-24,Seattle,Near miss,Moderate,9.4
+INC-13330,2024-02-27,Atlanta,Access violation,Low,10.1
+INC-12531,2024-02-17,Denver,Property damage,Low,8.0
+INC-12988,2024-11-29,Seattle,Theft,Low,7.9
+INC-11022,2025-04-11,Denver DC,Near miss,Low,4.9
+INC-11140,2025-02-05,Oakland,Property damage,Low,8.6
+INC-10262,2024-08-18,Dallas,Slip or fall,Low,9.5
+INC-13361,2024-10-10, Atlanta ,Access violation,Low,
+INC-11893,2024-04-25,Dallas,Medical aid,Low,12.4
+INC-12925,2025-05-22, Boston ,Theft,Low,5.2
+INC-12934,2024-10-14,Phoenix,Theft,Moderate,10.9
+INC-13008,2025-01-22,Chicago,Slip or fall,Low,21.3
+INC-10464,2025-01-24,Denver,Property damage,,10.6
+INC-12209,2025-04-05,Boston,Access violation,Moderate,3.6
+INC-12582,2024-05-08,Oakland,Theft,Moderate,5.5
+INC-12877,2025-01-03,Seattle,Near miss,Low,4.4
+INC-12519,2024-10-20,Oakland,Access violation,Moderate,9.4
+INC-12601,2024-08-05,Chicago,Near miss,Low,7.5
+INC-10760,2025-05-02,Atlanta,Near miss,Moderate,10.0
+INC-12313,2024-05-10,SEATTLE,Near miss,Low,15.8
+INC-13261,2024-08-08,Boston,Slip or fall,Low,8.7
+INC-12032,2024-02-13,Chicago,Access violation,High,2.1
+INC-13453,2025-03-26,Atlanta,Near miss,Critical,9.5
+INC-11148,2025-11-15,Oakland,Property damage,Critical,3.7
+INC-12815,2024-03-30,SEATTLE,Access violation,High,9.8
+INC-10796,2024-06-18,Phoenix,Theft,Moderate,14.1
+INC-13521,2025-12-11,Chicago,Property damage,Low,4.8
+INC-12776,2024-01-12,Denver,Theft,Moderate,
+INC-11735,2025-02-07,Dallas,Near miss,Low,9.6
+INC-10973,2024-05-17,Dallas DC,Property damage,Moderate,
+INC-10846,2024-06-17,Denver,Access violation,High,13.3
+INC-12419,2024-04-14,Dallas,Slip or fall,Critical,9.6
+INC-10805,2025-01-29,Phoenix,Near miss,Low,15.3
+INC-11993,2024-12-08,Oakland,Access violation,Low,4.6
+INC-13241,2025-07-06,Dallas,Property damage,Low,13.8
+INC-10362,2025-04-15,Boston DC,Theft,Moderate,6.5
+INC-11749,2024-04-13,Atlanta,Near miss,Low,15.1
+INC-11632,2025-05-26,Oakland,Near miss,Low,13.4
+INC-13386,2025-06-13,Phoenix,Medical aid,Low,12.4
+INC-12499,2025-03-22,Dallas,Access violation,Low,13.9
+INC-12038,2024-11-17,Dallas,Theft,Critical,14.8
+INC-11821,2024-01-04,Atlanta,Access violation,,14.8
+INC-12864,2024-05-21,Chicago,Slip or fall,Low,9.6
+INC-13486,2024-02-12,Dallas,Access violation,Low,8.7
+INC-12023,2024-10-07,Seattle,Near miss,Moderate,7.4
+INC-10866,2025-05-26,Dallas,Near miss,Low,9.7
+INC-11755,2025-08-08,Seattle,Property damage,Moderate,13.5
+INC-11361,2025-01-28,OAKLAND,Slip or fall,Low,2.8
+INC-12039,2024-12-04,Boston,Near miss,Low,6.3
+INC-11529,2025-08-08,Denver,Slip or fall,Low,7.4
+INC-12694,2025-11-19,Seattle,Near miss,Low,18.7
+INC-10570,2024-07-03,Oakland,Theft,Low,
+INC-11828,2025-10-24,Seattle DC,Slip or fall,Moderate,5.6
+INC-10759,2024-03-18,Chicago,Theft,Low,3.5
+INC-12809,2025-12-03,Denver,Access violation,Moderate,8.0
+INC-11156,2024-05-01,Phoenix,,High,16.0
+INC-13598,2025-12-04,Phoenix,Access violation,High,2.9
+INC-12385,2024-01-27,Dallas,Access violation,Low,15.4
+INC-10891,2024-05-14,SEATTLE,Near miss,Moderate,6.1
+INC-12262,2025-07-29,Chicago,Access violation,Moderate,8.9
+INC-12935,2024-07-09,Atlanta,Access violation,Moderate,11.8
+INC-10624,2025-04-07,Seattle DC,Near miss,High,5.0
+INC-12855,2024-03-20,Oakland,Property damage,Moderate,14.5
+INC-11713,2025-11-11,Seattle,Access violation,Low,17.9
+INC-12186,2025-12-17,Atlanta,Medical aid,Low,6.9
+INC-12714,2025-02-06,Chicago,Near miss,Moderate,10.2
+INC-11177,2025-12-20,Oakland,Property damage,Low,20.4
+INC-10520,2025-08-23, Denver ,Property damage,Low,6.7
+INC-13497,2025-04-08,Boston,Near miss,Low,
+INC-10054,2025-01-19,Chicago,Access violation,Low,8.9
+INC-12450,2025-10-25,Denver,Near miss,Low,12.2
+INC-10463,2025-03-13, Boston ,Slip or fall,Low,10.6
+INC-11258,2025-11-11,Denver,Property damage,Low,4.3
+INC-11540,2025-08-02,Seattle,Access violation,Moderate,12.3
+INC-11250,2025-12-28,Phoenix,Near miss,High,2.4
+INC-12216,2024-01-08,Phoenix,Medical aid,Low,3.6
+INC-11663,2025-08-07,Denver,Access violation,Moderate,3.7
+INC-12734,2024-04-05,Denver,Access violation,Low,
+INC-12492,2025-05-28,Boston,Medical aid,Low,3.1
+INC-10689,2024-08-31,Denver,Access violation,Moderate,11.2
+INC-13255,2025-05-09,Oakland,Near miss,Moderate,2.3
+INC-12308,2024-11-06,Denver,Property damage,Low,5.5
+INC-12233,2025-09-08,Phoenix,Slip or fall,Moderate,4.2
+INC-12171,2024-10-21,Dallas,Near miss,Moderate,8.7
+INC-10799,2025-04-28,CHICAGO,Slip or fall,Moderate,3.3
+INC-12266,2024-10-08,Chicago,Near miss,Moderate,7.2
+INC-10662,2025-06-03,Dallas,Theft,Moderate,11.4
+INC-10794,2024-10-07,Boston,Slip or fall,Low,18.0
+INC-13200,2024-10-02,Dallas,Theft,Moderate,9.8
+INC-11206,2024-06-25, Atlanta ,Slip or fall,Moderate,8.6
+INC-12584,2025-01-26,Oakland DC,Medical aid,Moderate,10.1
+INC-13403,2025-01-27,Oakland,Access violation,Low,4.0
+INC-11367,2024-12-13,Chicago DC,Property damage,Low,36.5
+INC-10992,2024-05-21,Boston,Medical aid,Low,8.8
+INC-10430,2025-11-08, Oakland ,Slip or fall,Moderate,9.4
+INC-11509,2025-10-27,Oakland,Slip or fall,Low,
+INC-11705,2025-09-28,Oakland,Property damage,Low,5.7
+INC-10216,2025-09-02,Seattle,Near miss,High,5.6
+INC-10446,2024-08-13,Dallas,Access violation,Low,7.3
+INC-13406,2025-06-05,Oakland,Property damage,High,6.8
+INC-11904,2024-02-28,Chicago,Medical aid,,2.8
+INC-13001,2025-07-02,Chicago,Access violation,Moderate,12.8
+INC-10445,2025-04-02,Boston,Theft,Low,8.8
+INC-13331,2024-02-18,Denver,Theft,Low,8.9
+INC-11680,2024-04-23,Boston,Medical aid,Moderate,8.4
+INC-11198,2024-03-21,Phoenix,Access violation,Moderate,6.0
+INC-12874,2024-10-23,PHOENIX,Medical aid,Moderate,4.2
+INC-11429,2025-04-13,Dallas,Theft,High,22.0
+INC-12541,2025-04-11,Seattle,Access violation,Moderate,3.9
+INC-12418,2024-02-02,Seattle,Property damage,Low,13.6
+INC-11369,2024-06-25,Atlanta,,Low,8.9
+INC-13547,2024-10-16,Atlanta,Access violation,Low,18.7
+INC-12124,2025-07-01,Atlanta,Near miss,Moderate,10.5
+INC-10301,2024-07-29,Oakland DC,Access violation,Moderate,9.0
+INC-12780,2024-11-18,Seattle,Slip or fall,Moderate,2.6
+INC-11104,2025-09-08,Phoenix,Property damage,Critical,7.6
+INC-10979,2024-03-30,Phoenix,Near miss,Low,17.2
+INC-13471,2025-07-01,Phoenix,Access violation,High,6.4
+INC-11482,2024-03-11,Phoenix,Access violation,Moderate,2.2
+INC-10596,2025-06-27,Dallas,Access violation,Low,14.7
+INC-10351,2024-03-14,Dallas,Access violation,High,13.1
+INC-11527,2025-01-26,Atlanta,Access violation,Low,5.9
+INC-13584,2024-08-10,Oakland,Slip or fall,Low,12.0
+INC-11019,2024-10-21,Chicago,Access violation,Moderate,10.3
+INC-11955,2025-03-21,BOSTON,Access violation,Low,6.1
+INC-13235,2024-09-29,Atlanta,Medical aid,High,9.3
+INC-10029,2025-03-15,Phoenix,Access violation,Moderate,10.9
+INC-10320,2024-01-02,Denver,Medical aid,Low,22.2
+INC-10502,2024-08-14,Dallas,Property damage,,13.4
+INC-12849,2025-02-01,Phoenix,Medical aid,Low,3.6
+INC-12122,2024-04-05,Atlanta,Near miss,Moderate,
+INC-11500,2024-11-21,Chicago,Access violation,Low,3.0
+INC-11416,2025-12-02,Boston,Slip or fall,Low,10.2
+INC-12466,2024-01-29,Boston,Near miss,Low,8.0
+INC-11927,2024-09-03,Seattle,Access violation,Low,
+INC-11766,2024-11-23,Phoenix,Property damage,Moderate,10.6
+INC-12557,2025-04-02,Seattle,Access violation,Low,13.1
+INC-10470,2025-08-28,Chicago,Access violation,Moderate,7.8
+INC-13600,2024-02-05,Boston,Property damage,Moderate,5.0
+INC-12752,2025-10-21,Dallas,Theft,Moderate,10.6
+INC-11060,2025-05-07,Chicago,Near miss,Moderate,2.7
+INC-12539,2025-11-29,Denver,Access violation,Moderate,2.6
+INC-12957,2024-02-20,Seattle,Access violation,Low,2.6
+INC-10391,2024-10-15,Dallas DC,Property damage,Moderate,9.3
+INC-12055,2025-04-29,Dallas,Slip or fall,Low,10.7
+INC-10324,2025-01-12,Chicago,Slip or fall,Moderate,6.9
+INC-12888,2025-01-27,Seattle,Theft,Moderate,16.4
+INC-10732,2025-05-21,Phoenix,Slip or fall,High,13.2
+INC-11914,2025-02-05, Denver ,Medical aid,Low,9.0
+INC-11239,2025-08-25,Phoenix,Slip or fall,Low,10.4
+INC-10082,2024-02-23,Atlanta,Near miss,Moderate,7.0
+INC-13530,2024-06-09,Dallas,Near miss,Low,12.7
+INC-10339,2025-04-25, Dallas ,Slip or fall,Moderate,18.9
+INC-10826,2025-08-15,Boston,Slip or fall,Low,7.3
+INC-12174,2025-05-11,Dallas,Near miss,Moderate,18.7
+INC-11597,2025-05-06,Phoenix,Access violation,High,7.8
+INC-13224,2025-04-05,Dallas,Near miss,Critical,11.5
+INC-13339,2024-06-23, Atlanta ,Near miss,Low,10.9
+INC-13323,2025-04-07,Chicago DC,Slip or fall,Low,12.0
+INC-11719,2024-06-23,Chicago,Property damage,Moderate,2.8
+INC-10486,2024-04-12,Dallas,Property damage,Moderate,17.9
+INC-10270,2025-11-13,Denver,Access violation,Low,3.3
+INC-11634,2025-10-04,Chicago,Theft,Low,8.7
+INC-13510,2024-02-07,Atlanta,Near miss,Low,13.9
+INC-13513,2024-01-26,Phoenix,Theft,Moderate,5.2
+INC-10220,2025-02-05,Chicago,Slip or fall,Moderate,12.2
+INC-11774,2024-09-27,Chicago,,High,8.2
+INC-10569,2025-02-02,Phoenix,Access violation,High,5.9
+INC-11949,2024-02-20,Seattle,Slip or fall,Critical,7.8
+INC-13062,2024-08-26,Atlanta,Medical aid,Moderate,6.5
+INC-12686,2024-11-24,Atlanta DC,Near miss,Low,7.1
+INC-10660,2024-08-10,Oakland,Slip or fall,Low,13.3
+INC-12172,2025-11-16,Atlanta,Theft,Moderate,7.8
+INC-10701,2025-12-08,Atlanta,Property damage,Moderate,6.9
+INC-13247,2025-11-23,Dallas,Slip or fall,Low,9.8
+INC-12542,2025-01-08,Dallas,Slip or fall,High,8.7
+INC-12980,2024-02-22,Phoenix,Slip or fall,Critical,6.2
+INC-11399,2025-03-08,Denver,Access violation,,15.9
+INC-11961,2024-09-07, Seattle ,Near miss,Low,9.1
+INC-11934,2024-09-18, Seattle ,Near miss,Low,8.7
+INC-11400,2025-10-14,Dallas,Theft,High,11.7
+INC-13071,2024-06-21,PHOENIX,Near miss,High,6.5
+INC-10360,2024-10-07,Chicago,Near miss,High,7.2
+INC-11890,2025-02-08, Dallas ,Access violation,Moderate,7.3
+INC-10316,2025-04-19,Dallas,Access violation,Low,13.8
+INC-10762,2024-12-09,Atlanta,Access violation,Low,14.7
+INC-10274,2025-07-19,Phoenix,Theft,Moderate,9.5
+INC-11568,2024-11-22,Atlanta,Slip or fall,Moderate,6.5
+INC-10080,2024-05-10,Dallas,Theft,Low,14.9
+INC-11136,2024-01-08,Chicago,Slip or fall,High,6.9
+INC-10057,2025-10-17,Denver,Near miss,Low,3.9
+INC-11084,2024-03-01,Denver,Theft,Low,13.5
+INC-12942,2024-06-06,Atlanta,Near miss,Critical,7.8
+INC-10749,2024-01-02,Atlanta,Property damage,Low,8.6
+INC-10589,2025-03-29,Atlanta,Access violation,Low,8.8
+INC-11764,2024-03-31,Atlanta,Access violation,Moderate,12.1
+INC-13034,2024-08-07,Chicago,Property damage,Low,4.0
+INC-11634,2025-10-04,Chicago,Theft,Low,8.7
+INC-11309,2025-03-19,Seattle,Medical aid,Moderate,3.3
+INC-12143,2025-08-19,Denver,Medical aid,Moderate,7.7
+INC-12729,2025-08-05,Seattle,Near miss,Moderate,9.3
+INC-12339,2025-07-01,Oakland,Property damage,Low,7.8
+INC-11236,2025-01-14,Oakland,Near miss,Low,12.6
+INC-10789,2024-07-08,Atlanta,Slip or fall,Low,9.2
+INC-10670,2024-12-20,Oakland DC,Slip or fall,High,9.6
+INC-12215,2025-05-28,Phoenix,Access violation,High,4.4
+INC-10687,2025-04-01,Atlanta DC,Near miss,Low,4.6
+INC-11564,2024-10-05,Denver,Near miss,Low,5.9
+INC-10855,2024-12-23,Chicago,Slip or fall,Low,11.5
+INC-12414,2025-12-05,Denver,Slip or fall,Low,9.3
+INC-11165,2024-03-20,Seattle DC,Slip or fall,Moderate,7.4
+INC-10221,2024-03-20,Chicago,Theft,Low,2.8
+INC-11853,2025-06-05,Dallas,Medical aid,Moderate,9.8
+INC-12286,2024-12-03,Oakland,Access violation,High,5.7
+INC-11642,2024-05-19,Seattle,Slip or fall,Low,8.2
+INC-13059,2024-08-27,Phoenix,Slip or fall,Moderate,6.5
+INC-12491,2024-01-03,Atlanta,Property damage,Low,
+INC-13374,2025-11-22,Boston DC,Property damage,,10.4
+INC-10197,2025-10-10,Boston,Theft,Low,21.0
+INC-11812,2025-06-08,Seattle,Near miss,Low,4.4
+INC-11245,2024-10-28,Chicago,Near miss,Moderate,4.5
+INC-11712,2025-01-26,PHOENIX,Slip or fall,Low,5.4
+INC-10492,2025-02-27,Oakland,Medical aid,High,12.4
+INC-11770,2025-04-21,Phoenix,Access violation,Moderate,2.6
+INC-12066,2024-04-27,Phoenix,Near miss,Low,4.1
+INC-10927,2025-01-14,Seattle,Property damage,Moderate,9.2
+INC-12195,2025-08-23,Phoenix,Medical aid,Low,15.9
+INC-12020,2025-01-15,Chicago DC,Slip or fall,Low,
+INC-12588,2024-05-27,Phoenix,Property damage,Moderate,10.6
+INC-12392,2025-07-16, Denver ,Theft,Low,2.9
+INC-11129,2025-07-20,Chicago,Slip or fall,Moderate,10.2
+INC-12781,2024-08-16,Phoenix DC,Near miss,Moderate,4.1
+INC-12719,2024-01-27,Dallas,Slip or fall,Moderate,9.2
+INC-12614,2024-01-08,Chicago,Property damage,Moderate,7.8
+INC-13257,2024-11-24,Denver DC,Access violation,,2.8
+INC-10246,2025-01-30, Atlanta ,Slip or fall,High,6.5
+INC-13120,2025-04-28,Chicago,Medical aid,Low,4.5
+INC-12659,2025-05-27,Oakland,Slip or fall,High,8.3
+INC-12078,2025-12-25, Chicago ,Theft,Low,19.0
+INC-10282,2025-09-13,Seattle,Access violation,Low,10.2
+INC-12022,2024-05-05,Phoenix,Access violation,Moderate,3.7
+INC-12822,2024-02-10,Atlanta DC,Theft,Moderate,6.7
+INC-10323,2024-02-03,Boston,Property damage,High,7.9
+INC-13455,2024-10-31,Denver,Near miss,Moderate,7.1
+INC-11824,2024-04-02,Dallas,Property damage,Low,15.6
+INC-11020,2024-02-22,Chicago,Medical aid,,6.9
+INC-13248,2024-04-28,Chicago,Slip or fall,,13.1
+INC-13191,2025-01-19,Denver,Slip or fall,Moderate,5.7
+INC-10747,2024-12-06,Chicago,Medical aid,Low,19.2
+INC-11781,2024-11-01,Dallas,,Moderate,6.9
+INC-13159,2025-03-22,Chicago,Near miss,Low,5.7
+INC-13429,2025-05-02, Phoenix ,Property damage,High,13.2
+INC-11224,2024-09-21,ATLANTA,Medical aid,High,11.4
+INC-11327,2024-05-25,Phoenix,Access violation,Moderate,19.5
+INC-11630,2025-09-18,Chicago DC,Near miss,Low,6.0
+INC-12766,2024-10-23,SEATTLE,Near miss,Moderate,5.7
+INC-10168,2025-08-24, Phoenix ,Access violation,Low,2.0
+INC-10214,2024-09-04,Boston,Access violation,Low,9.7
+INC-12158,2024-07-14, Dallas ,Property damage,Critical,16.6
+INC-12227,2024-11-10,Boston,,Low,
+INC-13554,2024-06-29,Dallas,Access violation,Moderate,8.5
+INC-11881,2025-02-01,Atlanta,Near miss,Low,13.9
+INC-12611,2024-12-24,Seattle,Near miss,Moderate,5.9
+INC-10901,2025-05-04,Seattle,Slip or fall,Low,10.9
+INC-12825,2024-10-30,Oakland,Near miss,Moderate,11.1
+INC-10110,2025-02-02,Denver,Access violation,Low,6.9
+INC-13579,2025-07-22,Dallas,Access violation,Moderate,10.9
+INC-12050,2025-04-02,Boston,Property damage,Low,4.1
+INC-12969,2024-01-16,Phoenix,Property damage,High,6.5
+INC-11321,2025-11-07,Atlanta DC,Slip or fall,Moderate,4.9
+INC-13183,2024-06-22,Boston,Property damage,High,2.9
+INC-13126,2024-07-31,Oakland,Access violation,Critical,4.4
+INC-13337,2025-05-12,Chicago,Near miss,Moderate,12.4
+INC-12670,2024-12-14,Oakland,Property damage,Moderate,3.7
+INC-12103,2025-08-25,Dallas,Near miss,High,11.9
+INC-10062,2024-05-21,Phoenix,Slip or fall,High,8.1
+INC-12439,2025-04-19,Phoenix,Medical aid,Moderate,9.7
+INC-12482,2025-01-13,Boston DC,Slip or fall,Moderate,18.0
+INC-13335,2024-05-23,Phoenix,Near miss,Low,4.3
+INC-12921,2025-07-28,Dallas,Medical aid,Moderate,13.7
+INC-11295,2025-07-10,Atlanta,Medical aid,High,4.4
+INC-10977,2025-11-28,Atlanta,Slip or fall,Low,19.2
+INC-11558,2024-03-26,Oakland,Slip or fall,High,9.2
+INC-10529,2025-04-17,Dallas,Access violation,Low,20.7
+INC-13156,2024-06-17,Phoenix,Theft,Low,5.6
+INC-11615,2024-01-25, Atlanta ,Near miss,High,6.3
+INC-11425,2025-04-07,Chicago,Access violation,High,
+INC-11797,2024-04-17,Oakland,Medical aid,Low,12.9
+INC-10565,2025-06-01,Denver,Medical aid,Moderate,4.4
+INC-10053,2024-07-07,Chicago,Slip or fall,Low,3.2
+INC-13484,2025-09-03,Seattle,Property damage,Moderate,5.6
+INC-10300,2025-08-27, Chicago ,Property damage,,5.0
+INC-10703,2024-09-06,Dallas DC,Access violation,Moderate,10.9
+INC-10535,2024-10-01,Chicago,Near miss,Low,10.9
+INC-12253,2025-01-05,Dallas,Property damage,Moderate,12.9
+INC-10454,2025-07-25,Oakland,Near miss,Moderate,7.6
+INC-12114,2024-11-22,Boston,Access violation,Low,6.0
+INC-13480,2025-11-08,Chicago,Access violation,Low,8.5
+INC-12212,2024-06-16,DALLAS,Property damage,Moderate,22.5
+INC-11421,2025-07-23, Oakland ,Access violation,,8.9
+INC-11409,2025-04-26,DALLAS,Slip or fall,Low,10.5
+INC-10039,2025-06-23,Phoenix,Access violation,Low,4.7
+INC-13259,2025-06-21, Dallas ,Property damage,Low,20.1
+INC-10773,2025-11-08,Chicago,Theft,Critical,6.9
+INC-11862,2024-02-29,Atlanta,,High,5.7
+INC-10277,2025-05-10,Phoenix,Near miss,Moderate,3.7
+INC-13587,2025-07-26,Dallas,Slip or fall,Moderate,9.5
+INC-11430,2024-10-09,Denver,Property damage,Low,6.0
+INC-12631,2024-01-14,Oakland,Near miss,Moderate,5.7
+INC-10071,2024-06-12,Phoenix,Medical aid,Low,10.7
+INC-12478,2025-10-06,Phoenix,Near miss,Moderate,5.5
+INC-10283,2024-03-25,Dallas,Access violation,Low,6.6
+INC-12660,2025-09-01,Denver,Slip or fall,Moderate,14.8
+INC-10139,2025-09-09,Dallas,Medical aid,High,9.3
+INC-10103,2024-08-20,Atlanta,Medical aid,Low,6.7
+INC-13095,2025-08-12,Phoenix,Access violation,High,5.1
+INC-12537,2025-02-12,Oakland,Access violation,High,4.0
+INC-13581,2025-05-02,Dallas,Property damage,Low,10.1
+INC-13222,2024-10-16,Dallas,Access violation,Low,13.8
+INC-10929,2025-05-20,Chicago,Access violation,Moderate,4.1
+INC-12595,2025-05-13,Dallas,Near miss,Low,11.4
+INC-12033,2025-12-18,Phoenix,Slip or fall,Low,6.2
+INC-10711,2025-02-22,PHOENIX,Theft,High,5.9
+INC-11345,2024-11-14,Dallas,Property damage,Low,17.6
+INC-13048,2024-08-08,Phoenix DC,Access violation,Low,9.7
+INC-12703,2025-03-15,Denver,Near miss,High,24.0
+INC-11526,2024-12-20,Boston,Near miss,Moderate,2.8
+INC-10007,2025-08-10,Boston,Property damage,Moderate,6.8
+INC-12728,2025-08-19,Seattle DC,Property damage,Low,3.8
+INC-12656,2024-10-13,Denver,Slip or fall,Moderate,24.2
+INC-13166,2024-08-31,Boston DC,Property damage,Low,3.2
+INC-11085,2024-12-09,Atlanta,Slip or fall,Moderate,9.8
+INC-13564,2025-12-01,Dallas,Access violation,Low,18.0
+INC-10607,2025-06-14,Chicago,Near miss,Moderate,6.5
+INC-11390,2025-08-29,Seattle,Near miss,Critical,10.7
+INC-11266,2024-07-28,Denver,Property damage,Low,10.0
+INC-10844,2025-05-21,Phoenix,Slip or fall,Low,6.0
+INC-13196,2025-05-05,Dallas,Access violation,High,14.0
+INC-13086,2024-10-02,Atlanta,Near miss,Critical,7.2
+INC-12956,2025-05-09,Atlanta,Access violation,Moderate,8.9
+INC-13264,2024-09-16,Oakland,Access violation,Moderate,6.7
+INC-12553,2025-08-07,Atlanta,Access violation,,6.1
+INC-11427,2024-11-04,Oakland,Near miss,Low,9.0
+INC-10913,2025-01-28,Seattle DC,Theft,Moderate,9.5
+INC-12859,2025-04-14,Atlanta,Slip or fall,High,10.3
+INC-13050,2024-06-08,Chicago,Access violation,Low,14.2
+INC-10665,2024-04-21,Phoenix,Property damage,,8.3
+INC-10068,2024-09-26,Oakland,Access violation,Low,3.5
+INC-11254,2024-07-28,Phoenix,Access violation,High,9.9
+INC-12486,2025-07-26,PHOENIX,Access violation,Moderate,10.0
+INC-12380,2025-05-08,Boston,Slip or fall,Moderate,13.0
+INC-10107,2025-01-22, Dallas ,Near miss,Low,9.7
+INC-11081,2025-05-07,Atlanta,Near miss,High,10.1
+INC-12741,2025-05-24,Dallas,Near miss,Low,9.1
+INC-11493,2025-01-09,Seattle,Slip or fall,Critical,8.9
+INC-12769,2025-08-02,Dallas,Slip or fall,Low,15.9
+INC-11631,2024-02-12,Atlanta,Theft,Low,13.4
+INC-10031,2024-03-31,Oakland,Slip or fall,Low,5.8
+INC-12866,2025-10-25,OAKLAND,Access violation,Low,5.3
+INC-10313,2025-10-27,Phoenix,Access violation,Low,4.2
+INC-11928,2024-05-29,Atlanta,Near miss,Low,10.9
+INC-11443,2025-08-13,Chicago,Near miss,Moderate,2.7
+INC-13193,2025-12-06,Seattle,Near miss,Low,9.9
+INC-10069,2025-08-26,Seattle,Medical aid,Low,5.0
+INC-13105,2025-12-13,Seattle,Property damage,Moderate,20.1
+INC-10477,2025-04-16,Chicago,Access violation,Low,7.6
+INC-11075,2024-11-03,Dallas,Property damage,High,8.5
+INC-11874,2024-01-24,Denver,Slip or fall,Moderate,3.0
+INC-13009,2024-05-16,Oakland,Property damage,Low,
+INC-11003,2025-11-25,Dallas,Access violation,Low,10.5
+INC-11579,2025-11-23,Phoenix,Near miss,High,10.7
+INC-11814,2025-11-07, Atlanta ,Near miss,Low,7.3
+INC-10354,2024-01-22,Dallas,Medical aid,Moderate,7.6
+INC-13039,2024-01-15, Denver ,Near miss,Low,
+INC-10764,2025-07-18,Chicago,Property damage,Moderate,4.6
+INC-10782,2024-02-08,Phoenix,Access violation,High,5.6
+INC-12535,2024-06-19,Atlanta,Medical aid,Moderate,12.3
+INC-11204,2024-12-15,Chicago,Access violation,Low,3.7
+INC-10740,2024-12-15,Seattle,Access violation,Low,11.0
+INC-13441,2024-02-26,Oakland,Access violation,Moderate,4.1
+INC-11246,2024-01-10,Atlanta DC,Property damage,High,13.1
+INC-13223,2025-06-18,Phoenix,Near miss,Low,12.1
+INC-12284,2025-10-17,PHOENIX,Property damage,Low,18.1
+INC-13204,2025-03-03,Dallas,Access violation,Low,10.5
+INC-11027,2025-02-16,Atlanta,Near miss,Moderate,5.6
+INC-12011,2024-11-06,Chicago,Access violation,Low,13.4
+INC-10258,2024-03-12,OAKLAND,Near miss,Low,9.1
+INC-10923,2025-10-04,Chicago,Near miss,Low,7.6
+INC-13286,2025-03-26,Atlanta,Access violation,Moderate,9.5
+INC-11678,2025-08-16,Atlanta,Slip or fall,Low,5.5
+INC-12385,2024-01-27,Dallas,Access violation,Low,15.4
+INC-12869,2024-07-03,Seattle DC,Slip or fall,Moderate,6.1
+INC-10034,2024-10-15,Denver,Access violation,High,4.0
+INC-12213,2024-04-29,Boston,Access violation,Low,7.7
+INC-13517,2024-11-09,Dallas,Theft,Moderate,16.0
+INC-10108,2024-09-06,BOSTON,Access violation,High,12.1
+INC-10872,2024-04-12,Boston,Access violation,Low,6.5
+INC-12792,2025-12-16,Phoenix,Slip or fall,Low,2.4
+INC-12884,2025-10-09,Oakland DC,Near miss,Moderate,10.5
+INC-12235,2024-07-06,Boston,Near miss,Low,13.3
+INC-13288,2024-10-01,Oakland,Slip or fall,Low,4.2
+INC-10550,2024-11-29,Seattle,Near miss,Low,3.2
+INC-10073,2025-10-16,Oakland,Access violation,Low,1.8
+INC-13052,2025-01-15,Phoenix,Near miss,Low,4.7
+INC-10587,2025-06-14,Oakland,Theft,Moderate,11.2
+INC-11673,2025-07-01,Phoenix DC,Property damage,Low,8.6
+INC-12004,2025-11-04,Dallas,Slip or fall,Low,7.8
+INC-10962,2024-12-10,Chicago,Medical aid,Low,6.2
+INC-10501,2024-03-31, Atlanta ,Access violation,Moderate,4.2
+INC-11918,2025-03-12,Atlanta,Property damage,Moderate,7.0
+INC-10262,2024-08-18,Dallas,Slip or fall,Low,9.5
+INC-10888,2025-10-22,Dallas,Near miss,High,6.1
+INC-12819,2025-09-30, Oakland ,Slip or fall,Low,5.0
+INC-11008,2024-12-02,Phoenix,Near miss,Low,5.0
+INC-10017,2025-04-18,Dallas,Near miss,Moderate,11.5
+INC-11534,2024-11-08,Atlanta,Property damage,Moderate,16.0
+INC-10049,2025-06-02,Phoenix,Property damage,Critical,9.4
+INC-11422,2025-04-17,Seattle,Slip or fall,Low,10.9
+INC-12473,2024-01-04, Dallas ,Near miss,Moderate,8.8
+INC-10129,2024-01-04,Chicago,Theft,Low,6.3
+INC-11106,2025-08-12, Phoenix ,Near miss,Low,4.8
+INC-11614,2024-04-16,Chicago,Access violation,Low,4.3
+INC-13218,2025-01-14,Chicago,Slip or fall,Low,11.6
+INC-11231,2024-02-14,Chicago,,Low,10.6
+INC-12862,2025-07-15,Chicago,Near miss,Low,
+INC-13219,2024-12-27,Dallas,Theft,Moderate,9.0
+INC-12757,2025-12-01,Seattle DC,Medical aid,Low,10.0
+INC-11978,2025-10-29,Oakland,Slip or fall,Moderate,2.4
+INC-12554,2024-03-16,Boston,,Critical,
+INC-12280,2024-07-30,ATLANTA,Slip or fall,Low,8.1
+INC-11670,2024-02-23,Boston,Access violation,Moderate,4.9
+INC-11388,2025-07-27,Phoenix,Near miss,High,4.8
+INC-12701,2024-11-20,Chicago,Near miss,Moderate,8.2
+INC-10010,2025-04-03,Phoenix,Medical aid,Low,3.5
+INC-12768,2025-03-05,Chicago,Slip or fall,Low,
+INC-12255,2025-06-15,Chicago,Slip or fall,Moderate,6.8
+INC-10818,2024-07-20,Seattle,Slip or fall,Low,
+INC-11827,2024-10-26,Seattle,Medical aid,Low,10.3
+INC-11999,2024-09-14,Denver,Property damage,Low,4.6
+INC-10623,2024-11-03,Atlanta,Near miss,Low,17.9
+INC-12830,2024-07-30,Denver,Access violation,Low,4.3
+INC-11785,2024-05-04,Phoenix,Slip or fall,,7.2
+INC-11988,2024-03-11,OAKLAND,Slip or fall,Moderate,11.0
+INC-13296,2024-04-22,SEATTLE,Medical aid,Low,8.3
+INC-12109,2024-08-31,Atlanta,Near miss,Low,10.0
+INC-10566,2025-10-01,Dallas,Theft,Low,
+INC-10223,2024-07-26,Oakland,Slip or fall,Moderate,8.0
+INC-10969,2025-07-10,Denver,Access violation,Low,5.5
+INC-11181,2025-08-01,CHICAGO,Property damage,Low,3.7
+INC-12962,2024-09-07,Chicago,Slip or fall,Moderate,4.8
+INC-10337,2024-07-08,Atlanta,Theft,Low,7.8
+INC-12468,2024-04-30,Seattle,Access violation,High,7.2
+INC-11144,2024-12-10,Denver,Access violation,Moderate,13.9
+INC-11666,2025-11-07,Denver,Property damage,Critical,9.3
+INC-11474,2025-05-11,Denver,Near miss,Moderate,4.1
+INC-13528,2024-03-27,Atlanta,Theft,Low,9.0
+INC-12349,2025-08-09,Dallas,Slip or fall,Moderate,5.7
+INC-12500,2024-11-08,Oakland,Near miss,Low,3.2
+INC-10286,2024-09-10,Chicago,Access violation,Moderate,
+INC-12085,2025-05-15,Phoenix,Property damage,Moderate,4.6
+INC-10959,2025-03-01,OAKLAND,Property damage,Low,
+INC-12712,2024-09-18,Dallas,Near miss,Low,15.1
+INC-11234,2024-09-25,OAKLAND,Slip or fall,Low,9.5
+INC-12074,2024-04-28,Oakland,Slip or fall,Low,5.9
+INC-12496,2025-11-08, Atlanta ,Slip or fall,Low,7.3
+INC-12545,2024-07-01, Seattle ,Near miss,Moderate,9.6
+INC-12512,2025-08-21,Chicago,Theft,Low,5.1
+INC-13262,2024-06-03,Oakland,Theft,Moderate,4.8
+INC-11115,2024-11-11,Oakland,Medical aid,Low,
+INC-10544,2025-06-26,Seattle,Slip or fall,Low,8.7
+INC-13136,2025-05-26,Dallas,Near miss,Low,5.6
+INC-10701,2025-12-08,Atlanta,Property damage,Moderate,6.9
+INC-10182,2024-03-03,Chicago,Access violation,Low,7.0
+INC-11815,2024-04-30,Phoenix,Access violation,Low,7.5
+INC-10164,2024-02-21,Chicago,Near miss,Low,4.8
+INC-12923,2024-11-02,Oakland,Access violation,Moderate,13.4
+INC-12064,2025-02-09,Phoenix,Access violation,Low,9.4
+INC-12059,2024-03-07, Phoenix ,Medical aid,,2.6
+INC-10905,2025-06-22,Chicago,Access violation,Moderate,8.3
+INC-10511,2025-08-02,Seattle,Slip or fall,Low,6.6
+INC-10659,2025-05-31,Oakland,Medical aid,Low,23.3
+INC-12697,2024-07-16,Boston,Property damage,Moderate,10.7
+INC-12575,2025-08-04,Dallas,Slip or fall,Moderate,13.5
+INC-11873,2024-05-07,Chicago,Medical aid,Low,
+INC-11750,2025-09-04,Chicago,Slip or fall,Low,
+INC-11775,2024-01-14,Oakland DC,Access violation,Moderate,4.5
+INC-12427,2025-02-17, Dallas ,Near miss,Moderate,11.6
+INC-11876,2025-03-19, Phoenix ,Access violation,Low,12.6
+INC-12335,2025-05-02,Atlanta,Near miss,Low,15.0

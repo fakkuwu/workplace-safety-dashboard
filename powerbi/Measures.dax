@@ -1,0 +1,27 @@
+Incident count = COUNTROWS(Incidents)
+
+Incidents per site = DIVIDE([Incident count], DISTINCTCOUNT(Sites[site_id]))
+
+Avg response (min) = AVERAGE(Incidents[minutes])
+
+High or critical = CALCULATE([Incident count], KEEPFILTERS(Severities[severity_id] >= 3)) + 0
+
+High severity % = DIVIDE([High or critical], [Incident count])
+
+Rolling 90 days = VAR Cutoff = MAX('Calendar'[day])
+RETURN CALCULATE([Incident count], FILTER(ALL('Calendar'), 'Calendar'[day] > Cutoff - 90 && 'Calendar'[day] <= Cutoff))
+
+MoM % = VAR Cutoff = EOMONTH(MAX('Calendar'[day]), 0)
+VAR ThisMonth = CALCULATE([Incident count], FILTER(ALL('Calendar'), 'Calendar'[day] > EOMONTH(Cutoff,-1) && 'Calendar'[day] <= Cutoff))
+VAR LastMonth = CALCULATE([Incident count], FILTER(ALL('Calendar'), 'Calendar'[day] > EOMONTH(Cutoff,-2) && 'Calendar'[day] <= EOMONTH(Cutoff,-1)))
+RETURN DIVIDE(ThisMonth - LastMonth, LastMonth)
+
+Audit rows = SUM(Quality[records])
+
+Raw reports = CALCULATE([Audit rows], Quality[action] = "Raw reports")
+
+Duplicate rows removed = CALCULATE([Audit rows], Quality[action] = "Duplicate rows removed")
+
+Unique incidents = CALCULATE([Audit rows], Quality[action] = "Unique incidents")
+
+Missing response retained = CALCULATE([Audit rows], Quality[action] = "Missing response retained")
